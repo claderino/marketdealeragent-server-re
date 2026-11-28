@@ -44,3 +44,14 @@ lessons:
 
 Deliverables: `SUMMARY.md`, `analysis/verification.md`, `analysis/e2e_result.md`,
 `release/` (EXE + DLLs + configs), and a pushed GitHub repo.
+
+## General reusable techniques for the next sibling
+
+The shared playbook `C:\serverside_re\SUGGESTIONS.md` now ends with a section titled
+"General techniques from the marketdealeragent module (reuse checklist)". Start there before
+unpacking a sibling EXE. It covers: hashing binaries across installs to reuse an identical
+sibling's RE work; not trusting a sibling's verification claims; private-copy differential
+harnesses with connection-holding fake peers; wire-field traps (`Q`/`c` are u8, `s` prefixes
+are UTF-16 character counts, `PacketBuffer::size` includes the size word and command); log
+fidelity and async-connect ordering; i64 varargs; double-click window capture with
+`PrintWindow`; and the full verification/delivery/safety checklist.
