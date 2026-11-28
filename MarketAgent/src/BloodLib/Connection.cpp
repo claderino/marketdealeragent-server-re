@@ -80,7 +80,7 @@ SOCKET Connection::CreateConnectSocket(bool noDelay) {
     return s;
 }
 
-bool Connection::ConnectAndAssociate(ConnectionCtx* ctx, bool noDelay) {
+bool Connection::ConnectAndAssociate(ConnectionCtx* ctx, bool noDelay, bool logTest) {
     if (ctx == NULL) return false;
     if (socket != INVALID_SOCKET) {
         CRASH(0x67, L"== CRASH == ASSERT CRASH", L"connection", L"Connection::ConnectAndAssociate");
@@ -98,9 +98,11 @@ bool Connection::ConnectAndAssociate(ConnectionCtx* ctx, bool noDelay) {
     ctx->context = kOpConnect;
     // Log before posting ConnectEx: on loopback the IOCP completion can run on a
     // worker thread before the caller emits its own connect records otherwise.
-    LOG(1, 0x97, L"[session], test, reconnect, this:%p, addr:(%s:%d)",
-        L"session", L"Connection::ConnectAndAssociate", owner_,
-        IpToWideString(ctx->address.sin_addr.S_un.S_addr), (int)ntohs(ctx->address.sin_port));
+    if (logTest) {
+        LOG(1, 0x97, L"[session], test, reconnect, this:%p, addr:(%s:%d)",
+            L"session", L"Connection::ConnectAndAssociate", owner_,
+            IpToWideString(ctx->address.sin_addr.S_un.S_addr), (int)ntohs(ctx->address.sin_port));
+    }
     DWORD sent = 0;
     BOOL ok = g_connectEx(ctx->socket, (sockaddr*)&ctx->address, sizeof(ctx->address),
                           NULL, 0, &sent, &ctx->overlapped);

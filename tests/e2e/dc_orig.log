@@ -1,0 +1,109 @@
+2026/11/28-20:56:39.515,TransactionJob.cpp,434,(notice),[tranjob],setup transaction log
+2026/11/28-20:56:39.523,Daemon.cpp,483,(debug),[marketA], Starting, daemon: Blade&Soul Market Agent, version: 0.0.210.380, desc: Blade&Soul Market Agent
+2026/11/28-20:56:39.523,Daemon.cpp,484,(debug),[marketA], Network Configuration, daemon: Blade&Soul Market Agent, hostname: WIN-TCL813L8OKK, public: 0.0.0.0, internal: 172.17.86.194
+2026/11/28-20:56:39.523,DaemonConfig.cpp,132,(debug),[marketagent config], ==== path ====
+2026/11/28-20:56:39.523,DaemonConfig.cpp,156,(debug),[marketagent config], root-path : C:\serverside_re\marketdealeragent\tests\orig_run\
+2026/11/28-20:56:39.523,DaemonConfig.cpp,156,(debug),[marketagent config], log-path : C:\serverside_re\marketdealeragent\tests\orig_run\log\
+2026/11/28-20:56:39.523,DaemonConfig.cpp,156,(debug),[marketagent config], config-path : C:\serverside_re\marketdealeragent\tests\orig_run\
+2026/11/28-20:56:39.523,DaemonConfig.cpp,156,(debug),[marketagent config], transaction-log-path : C:\serverside_re\marketdealeragent\tests\orig_run\log\transaction\
+2026/11/28-20:56:39.523,DaemonConfig.cpp,132,(debug),[marketagent config], ==== system configuration ====
+2026/11/28-20:56:39.523,DaemonConfig.cpp,141,(debug),[marketagent config], worker-thread : 1
+2026/11/28-20:56:39.523,DaemonConfig.cpp,141,(debug),[marketagent config], max-world-session-count : 1000
+2026/11/28-20:56:39.523,DaemonConfig.cpp,141,(debug),[marketagent config], max-proxy-session-count : 0
+2026/11/28-20:56:39.523,DaemonConfig.cpp,141,(debug),[marketagent config], transaction-timeout : 30000
+2026/11/28-20:56:39.523,DaemonConfig.cpp,141,(debug),[marketagent config], transaction-hash-count : 64
+2026/11/28-20:56:39.523,DaemonConfig.cpp,141,(debug),[marketagent config], dump-type : 0
+2026/11/28-20:56:39.523,DaemonConfig.cpp,141,(debug),[marketagent config], service-mode : 1
+2026/11/28-20:56:39.523,DaemonConfig.cpp,132,(debug),[marketagent config], ==== marketagent network configuration ====
+2026/11/28-20:56:39.523,DaemonConfig.cpp,141,(debug),[marketagent config], internal-port : 23601
+2026/11/28-20:56:39.523,DaemonConfig.cpp,141,(debug),[marketagent config], manage-port : 33600
+2026/11/28-20:56:39.523,DaemonConfig.cpp,141,(debug),[marketagent config], world-port : 23600
+2026/11/28-20:56:39.523,DaemonConfig.cpp,144,(debug),[marketagent config], proxy-enable : no
+2026/11/28-20:56:39.523,DaemonConfig.cpp,141,(debug),[marketagent config], proxy-port : 21700
+2026/11/28-20:56:39.523,DaemonConfig.cpp,132,(debug),[marketagent config], ==== postoffice network configuration ====
+2026/11/28-20:56:39.523,DaemonConfig.cpp,141,(debug),[marketagent config], postoffice-wid : 10010
+2026/11/28-20:56:39.523,DaemonConfig.cpp,148,(debug),[marketagent config], postoffice-address : 127.0.0.1
+2026/11/28-20:56:39.523,DaemonConfig.cpp,141,(debug),[marketagent config], postoffice-port : 21510
+2026/11/28-20:56:39.523,DaemonConfig.cpp,132,(debug),[marketagent config], ==== cachegate network configuration ====
+2026/11/28-20:56:39.523,DaemonConfig.cpp,141,(debug),[marketagent config], cachegate-wid : 10060
+2026/11/28-20:56:39.524,DaemonConfig.cpp,148,(debug),[marketagent config], cachegate-address : 127.0.0.1
+2026/11/28-20:56:39.524,DaemonConfig.cpp,141,(debug),[marketagent config], cachegate-port : 21610
+2026/11/28-20:56:39.524,DaemonConfig.cpp,132,(debug),[marketagent config], ==== marketdealer network configuration ====
+2026/11/28-20:56:39.524,DaemonConfig.cpp,141,(debug),[marketagent config], marketdealer-wid : 10030
+2026/11/28-20:56:39.525,DaemonConfig.cpp,148,(debug),[marketagent config], marketdealer-address : 127.0.0.1
+2026/11/28-20:56:39.525,DaemonConfig.cpp,141,(debug),[marketagent config], marketdealer-port : 21310
+2026/11/28-20:56:39.525,DaemonConfig.cpp,132,(debug),[marketagent config], ==== marketreader network configuration ====
+2026/11/28-20:56:39.525,DaemonConfig.cpp,141,(debug),[marketagent config], marketreader-wid : 10040
+2026/11/28-20:56:39.525,DaemonConfig.cpp,148,(debug),[marketagent config], marketreader-address : 127.0.0.1
+2026/11/28-20:56:39.525,DaemonConfig.cpp,141,(debug),[marketagent config], marketreader-port : 21410
+2026/11/28-20:56:39.525,DaemonConfig.cpp,132,(debug),[marketagent config], ==== agent configuration ====
+2026/11/28-20:56:39.525,DaemonConfig.cpp,141,(debug),[marketagent config], agent-id : 11030
+2026/11/28-20:56:39.525,MarketAgent.cpp,323,(debug),[agent], initial job-id seed value: 0x01DD7F7295166983
+2026/11/28-20:56:39.525,ObjectPool.cpp,167,(debug),[objpool], initialized, obj-size:304, initial-capacity:1000
+2026/11/28-20:56:39.525,ObjectPool.cpp,394,(notice),[objpool], objpool added to timer, id:10
+2026/11/28-20:56:39.525,ObjectPool.cpp,167,(debug),[objpool], initialized, obj-size:120, initial-capacity:1000
+2026/11/28-20:56:39.525,ObjectPool.cpp,394,(notice),[objpool], objpool added to timer, id:11
+2026/11/28-20:56:39.525,ObjectPool.cpp,167,(debug),[objpool], initialized, obj-size:152, initial-capacity:1000
+2026/11/28-20:56:39.525,ObjectPool.cpp,394,(notice),[objpool], objpool added to timer, id:12
+2026/11/28-20:56:39.525,ObjectPool.cpp,167,(debug),[objpool], initialized, obj-size:128, initial-capacity:1000
+2026/11/28-20:56:39.525,ObjectPool.cpp,394,(notice),[objpool], objpool added to timer, id:13
+2026/11/28-20:56:39.525,ObjectPool.cpp,167,(debug),[objpool], initialized, obj-size:120, initial-capacity:1000
+2026/11/28-20:56:39.525,ObjectPool.cpp,394,(notice),[objpool], objpool added to timer, id:14
+2026/11/28-20:56:39.526,ObjectPool.cpp,167,(debug),[objpool], initialized, obj-size:296, initial-capacity:1000
+2026/11/28-20:56:39.526,ObjectPool.cpp,394,(notice),[objpool], objpool added to timer, id:15
+2026/11/28-20:56:39.526,ObjectPool.cpp,167,(debug),[objpool], initialized, obj-size:128, initial-capacity:1000
+2026/11/28-20:56:39.526,ObjectPool.cpp,394,(notice),[objpool], objpool added to timer, id:16
+2026/11/28-20:56:39.526,ObjectPool.cpp,167,(debug),[objpool], initialized, obj-size:144, initial-capacity:1000
+2026/11/28-20:56:39.526,ObjectPool.cpp,394,(notice),[objpool], objpool added to timer, id:17
+2026/11/28-20:56:39.526,ObjectPool.cpp,167,(debug),[objpool], initialized, obj-size:144, initial-capacity:1000
+2026/11/28-20:56:39.526,ObjectPool.cpp,394,(notice),[objpool], objpool added to timer, id:18
+2026/11/28-20:56:39.527,ObjectPool.cpp,167,(debug),[objpool], initialized, obj-size:128, initial-capacity:1000
+2026/11/28-20:56:39.527,ObjectPool.cpp,394,(notice),[objpool], objpool added to timer, id:19
+2026/11/28-20:56:39.527,ObjectPool.cpp,167,(debug),[objpool], initialized, obj-size:296, initial-capacity:1000
+2026/11/28-20:56:39.527,ObjectPool.cpp,394,(notice),[objpool], objpool added to timer, id:20
+2026/11/28-20:56:39.527,ObjectPool.cpp,167,(debug),[objpool], initialized, obj-size:128, initial-capacity:1000
+2026/11/28-20:56:39.527,ObjectPool.cpp,394,(notice),[objpool], objpool added to timer, id:21
+2026/11/28-20:56:39.527,ObjectPool.cpp,167,(debug),[objpool], initialized, obj-size:144, initial-capacity:1000
+2026/11/28-20:56:39.527,ObjectPool.cpp,394,(notice),[objpool], objpool added to timer, id:22
+2026/11/28-20:56:39.528,ObjectPool.cpp,167,(debug),[objpool], initialized, obj-size:2448, initial-capacity:1000
+2026/11/28-20:56:39.528,ObjectPool.cpp,394,(notice),[objpool], objpool added to timer, id:23
+2026/11/28-20:56:40.542,WorldChannel.cpp,2139,(debug),[worldmgr], world session manager initialized, packet-handler-list:00007FF76D054520, cmd-offset:0
+2026/11/28-20:56:40.542,WorldChannel.cpp,2429,(debug),[worldmgr], world registered, wid:7801, ip:172.17.86.194, port:20100
+2026/11/28-20:56:40.542,WorldChannel.cpp,2313,(notice),[worldmgr], world #7801 added, ip:172.17.86.194, port:20100
+2026/11/28-20:56:40.542,WorldChannel.cpp,2319,(notice),[worldmgr], setup world list complete, world-count:1
+2026/11/28-20:56:40.542,WorldChannel.cpp,2258,(notice),[worldmgr], setup world list with xml complete, xml:C:\serverside_re\marketdealeragent\tests\orig_run\gamed-list.config.xml
+2026/11/28-20:56:40.542,Port.cpp,648,(debug),[session], created, port-id:2, session-id:200000001, session:00000000040A0000
+2026/11/28-20:56:40.545,Connection.cpp,151,(debug),[session], test, reconnect, this:00000000040A0188, addr:(127.0.0.1:57931)
+2026/11/28-20:56:40.545,Session.cpp,431,(debug),[session], connect to, port id: 2, id:200000001, this:00000000040A0000, ip:127.0.0.1, port:21610
+2026/11/28-20:56:40.545,CacheGateChannel.cpp,153,(debug),[channel], 0x0000000200000001, 10060, connect
+2026/11/28-20:56:40.545,CacheGateChannel.cpp,89,(debug),[channel], 0x0000000200000001, 10060, send, cmd:1
+2026/11/28-20:56:40.545,ThreadFreePacketPump.cpp,187,(debug),[packet-pump], post, 1
+2026/11/28-20:56:40.545,ThreadFreePacketPump.cpp,87,(debug),[packet-pump], handle start, 1, session:0x0000000200000001, command:2
+2026/11/28-20:56:40.545,CacheGatePacketHandler.cpp,40,(debug),[channel], 0x0000000200000001, 10060, enable service
+2026/11/28-20:56:40.545,ThreadFreePacketPump.cpp,93,(debug),[packet-pump], handle end, 1, session:0x0000000200000001, command:2
+2026/11/28-20:56:40.545,MarketAgent.cpp,458,(debug),[agent], init cachegate channel ok
+2026/11/28-20:56:40.545,Port.cpp,648,(debug),[session], created, port-id:3, session-id:300000001, session:00000000040D0000
+2026/11/28-20:56:40.545,Connection.cpp,151,(debug),[session], test, reconnect, this:00000000040D0188, addr:(127.0.0.1:57932)
+2026/11/28-20:56:40.545,Session.cpp,431,(debug),[session], connect to, port id: 3, id:300000001, this:00000000040D0000, ip:127.0.0.1, port:21510
+2026/11/28-20:56:40.545,PostOfficeChannel.cpp,47,(debug),[channel], 0x0000000300000001, 10010, connect
+2026/11/28-20:56:40.545,PostOfficeChannel.cpp,188,(debug),[channel], 0x0000000300000001, 10010, send, cmd:1, postoffice-packet-version:15, postofficeagent-packet-version:0, economy-common-packet-version:10, connection-type:0
+2026/11/28-20:56:40.545,ThreadFreePacketPump.cpp,187,(debug),[packet-pump], post, 2
+2026/11/28-20:56:40.545,ThreadFreePacketPump.cpp,87,(debug),[packet-pump], handle start, 2, session:0x0000000300000001, command:2
+2026/11/28-20:56:40.545,PostOfficePacketHandler.cpp,38,(debug),[channel], 0x0000000300000001, 10010, enable service
+2026/11/28-20:56:40.545,ThreadFreePacketPump.cpp,93,(debug),[packet-pump], handle end, 2, session:0x0000000300000001, command:2
+2026/11/28-20:56:40.545,MarketAgent.cpp,474,(debug),[agent], init postoffice channel ok
+2026/11/28-20:56:40.545,Port.cpp,648,(debug),[session], created, port-id:4, session-id:400000001, session:00000000040F0000
+2026/11/28-20:56:40.547,Connection.cpp,151,(debug),[session], test, reconnect, this:00000000040F0188, addr:(127.0.0.1:57933)
+2026/11/28-20:56:40.547,Session.cpp,431,(debug),[session], connect to, port id: 4, id:400000001, this:00000000040F0000, ip:127.0.0.1, port:21310
+2026/11/28-20:56:40.547,MarketDealerChannel.cpp,44,(debug),[channel], 0x0000000400000001, 10030, connect
+2026/11/28-20:56:40.547,MarketDealerChannel.cpp,210,(debug),[channel], 0x0000000400000001, 10030, send, cmd:1, marketdealer-packet-version:14, marketagent-packet-version:8, economy-common-packet-version:10, agent-wid:11030, connectionType:1
+2026/11/28-20:56:40.547,ThreadFreePacketPump.cpp,187,(debug),[packet-pump], post, 3
+2026/11/28-20:56:40.547,ThreadFreePacketPump.cpp,87,(debug),[packet-pump], handle start, 3, session:0x0000000400000001, command:2
+2026/11/28-20:56:40.547,MarketDealerPacketHandler.cpp,32,(debug),[channel], 0x0000000400000001, 10030, hello ok
+2026/11/28-20:56:40.547,ThreadFreePacketPump.cpp,93,(debug),[packet-pump], handle end, 3, session:0x0000000400000001, command:2
+2026/11/28-20:56:40.547,MarketAgent.cpp,490,(debug),[agent], init marketdealer channel ok
+2026/11/28-20:56:40.549,MarketAgent.cpp,500,(debug),[agent], open world port ok
+2026/11/28-20:56:40.549,MarketAgent.cpp,555,(debug),[agent], network initialized
+2026/11/28-20:56:40.549,ObjectPool.cpp,373,(debug),[objpool], objpool timer start, resolution:1000
+2026/11/28-20:56:40.549,MarketAgent.cpp,582,(debug),[agent], ready
+2026/11/28-20:56:40.549,Daemon.cpp,530,(debug),[marketA], start, daemon: Blade&Soul Market Agent, version: 0.0.210.380, loading time: 1047

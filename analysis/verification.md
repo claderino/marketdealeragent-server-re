@@ -65,6 +65,14 @@ fields.
 throughout. No production DB was contacted; no production port was bound by the test runs.
 Test daemons were stopped by their private PIDs after each run.
 
+## Double-click (no-argument) 2-minute run
+
+See `analysis/doubleclick_report.md`: both EXEs launched with no arguments and a visible
+console, left 125 s with fake peers; normalized logs are **identical (109/109 lines)**.
+The window has the same title (`Blade&Soul Market Dealer Agent 0.0.210.380`), size
+(1024×480), controls and log content; only cosmetic control-strip spacing and a ~4 px
+text-row offset differ because of the rebuilt console DLL.
+
 ## Known limitations
 
 * Per-job C++ state machines are not recreated one-for-one; job requests/replies are handled

@@ -28,7 +28,7 @@ public:
     // The original Accept receives the accepted socket as its first argument.
     bool Accept(SOCKET accepted, ULONG_PTR completionKey, HANDLE iocp, u32 ip, u16 port);
     // sub_3CB00 / sub_3CCF0 / sub_3CEB0: outgoing (reconnect) path.
-    bool ConnectAndAssociate(struct ConnectionCtx* ctx, bool noDelay);
+    bool ConnectAndAssociate(struct ConnectionCtx* ctx, bool noDelay, bool logTest = true);
     bool CompleteAsyncConnect(struct ConnectionCtx* ctx);
     static SOCKET CreateConnectSocket(bool noDelay);
     bool AsyncRecv(OVERLAPPED* ov);                                        // sub_3CDB0

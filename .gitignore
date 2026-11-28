@@ -31,6 +31,8 @@ tests/our_run/
 # Keep the release deliverables even though generated binaries are ignored above
 !release/
 !release/*
-# Keep the final differential evidence
+# Keep the final differential / double-click evidence
 !tests/e2e/peers_orig.log
 !tests/e2e/peers_our.log
+!tests/e2e/dc_orig.log
+!tests/e2e/dc_our.log

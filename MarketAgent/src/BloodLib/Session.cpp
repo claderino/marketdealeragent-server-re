@@ -112,10 +112,13 @@ bool Session::ConnectTo(const wchar_t* address, u16 port, bool reconnect,
     state = Connecting;
     impl_->reconnectInProgress = true;
     bool noDelay = port != NULL && this->port != NULL && !this->port->noDelayDisabled;
-    // ConnectAndAssociate emits the original's "test, reconnect" record. Log the
-    // following two records here (before the IOCP completion can be dispatched) so
-    // their order matches the original exactly.
-    bool ok = impl_->connection.ConnectAndAssociate(ctx, noDelay);
+    // Emit all three connect records BEFORE ConnectEx is posted. On loopback the
+    // IOCP completion (which sends the channel hello) can otherwise overtake them
+    // and the log order diverges from the original.
+    blood::LogWrite(1, L"Connection.cpp", 0x97,
+                    L"[session], test, reconnect, this:%p, addr:(%s:%d)",
+                    L"session", L"Connection::ConnectAndAssociate", this,
+                    IpToWideString(peerAddress.S_un.S_addr), (int)port);
     LOG(1, 0x1AF, L"[session], connect to, port id: %u, id:%I64x, this:%p, ip:%s, port:%d",
         L"session", L"Session::ConnectTo", portId, id, this,
         IpToWideString(peerAddress.S_un.S_addr), (int)port);
@@ -123,6 +126,7 @@ bool Session::ConnectTo(const wchar_t* address, u16 port, bool reconnect,
         blood::LogWrite(1, channelFile, connectLine, L"[channel], 0x%.16I64X, %I64d, connect",
                         L"channel", L"Channel::OnConnect", id, channelValue);
     }
+    bool ok = impl_->connection.ConnectAndAssociate(ctx, noDelay, false);
     if (!ok) {
         state = ReconnectWait;
         impl_->reconnectInProgress = false;
