@@ -1,0 +1,34 @@
+<?xml version='1.0' encoding='utf-8'?>
+<!-- Placeholder config shipped with the source: fill in real paths/ports at install.
+     The byte-identical production config lives in release\marketagent.config.xml. -->
+<config module='marketA'>
+	<option name='root-path' value='0'/>
+	<option name='log-path' value='0'/>
+	<option name='config-path' value='0'/>
+	<option name='transaction-log-path' value='0'/>
+	<option name='worker-thread' value='0'/>
+	<option name='max-world-session-count' value='1000'/>
+	<option name='max-proxy-session-count' value='0'/>
+	<option name='transaction-timeout' value='30000'/>
+	<option name='transaction-hash-count' value='64'/>
+	<option name='dump-type' value='1'/>
+	<option name='service-mode' value='1'/>
+	<option name='internal-port' value='0'/>
+	<option name='manage-port' value='0'/>
+	<option name='world-port' value='0'/>
+	<option name='proxy-enable' value='no'/>
+	<option name='proxy-port' value='0'/>
+	<option name='postoffice-wid' value='10010'/>
+	<option name='postoffice-address' value='127.0.0.1'/>
+	<option name='postoffice-port' value='20500'/>
+	<option name='cachegate-wid' value='10060'/>
+	<option name='cachegate-address' value='127.0.0.1'/>
+	<option name='cachegate-port' value='20800'/>
+	<option name='marketdealer-wid' value='10030'/>
+	<option name='marketdealer-address' value='127.0.0.1'/>
+	<option name='marketdealer-port' value='20300'/>
+	<option name='marketreader-wid' value='10040'/>
+	<option name='marketreader-address' value='127.0.0.1'/>
+	<option name='marketreader-port' value='20400'/>
+	<option name='agent-id' value='11030'/>
+</config>

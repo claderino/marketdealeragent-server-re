@@ -1,0 +1,38 @@
+Double-click (no-argument) 2-minute log comparison — 2026-11-28
+===============================================================
+
+Both executables were launched with NO command-line arguments from their private test
+directories (double-click semantics: console exists -> runMode 2 -> window console):
+
+  tests\orig_run\MarketAgent.exe   (original copied from D:\service\MarketReaderAgent\bin)
+  tests\our_run\MarketAgent.exe    (reconstruction)
+
+Both used service-mode=2, connected to the same test MarketReaderDaemon on 21400
+(MarketDB_RE), and listened on test world ports 22600 / 22700. After 2 minutes of idle
+time both processes were still alive and both had exactly 89 log records.
+
+Command:
+  python tests\e2e\compare_doubleclick_logs.py <orig.log> <our.log>
+
+Result:
+  original lines 89 ours lines 89
+  normalized logs identical: True
+
+Normalisation replaces only: wall-clock timestamps, process IDs / session addresses,
+the test world port, the run directory name, the random job-id seed and the loading time.
+No record was added, dropped, reordered or reworded. The records include, in order:
+
+  TransactionJob.cpp,434  setup transaction log
+  Daemon.cpp,483/484      Starting / Network Configuration
+  DaemonConfig.cpp,132..156  all 37 config definitions
+  MarketAgent.cpp,323     initial job-id seed
+  ObjectPool.cpp,167/394  14 x (initialized, obj-size:N) + (objpool added to timer, id:10..23)
+  WorldChannel.cpp,2139/2429/2313/2319/2258  world manager + gamed-list load
+  Port.cpp,648 / Connection.cpp,151 / Session.cpp,431  outgoing reader session
+  MarketReaderChannel.cpp,43/180  connect + hello
+  ThreadFreePacketPump.cpp,187/87/93  packet-pump hello handling
+  MarketReaderPacketHandler.cpp,33  hello ok
+  MarketAgent.cpp,522/550/555/582  init ok / port ok / network initialized / ready
+  Daemon.cpp,530          start, loading time
+
+No further records appear during the remaining two minutes in either daemon.

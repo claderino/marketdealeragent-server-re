@@ -1,0 +1,2561 @@
+; RVA       SEC     TYPE TEXT
+0x00001653  .text    A  fD;I`u
+0x0000166A  .text    A  f9A`u
+0x00001B3A  .text    A  WATAUH
+0x00001BD1  .text    A  t$PH+A8L
+0x00001C03  .text    A   A]A\_
+0x00001C6E  .text    A  H9L8 
+0x00001DAD  .text    A  H+A8H
+0x00001F4D  .text    A  T$@H;
+0x00001F5C  .text    A  t$@H+
+0x00001F66  .text    A  H;CPu
+0x00001F90  .text    A  H;CPu
+0x00002026  .text    A  H+W@H
+0x00002A2F  .text    A  WATAUH
+0x00002C4F  .text    A  @A]A\_
+0x00002C63  .text    A  UVWATAUAVAWH
+0x00002D06  .text    A  D$PfE
+0x00003007  .text    A  A_A^A]A\_^]
+0x00003031  .text    A  |$ ATAUAVH
+0x00003159  .text    A  A^A]A\
+0x0000316F  .text    A  WATAUH
+0x0000327C  .text    A  A]A\_
+0x000032CC  .text    A  D$XH9
+0x000032D2  .text    A  rsffff
+0x0000333F  .text    A  D$XH9
+0x00003397  .text    A  l$ VWATH
+0x00003997  .text    A  H+A8H;CP|8L
+0x00003C47  .text    A  t$ WH
+0x00003C69  .text    A  @8p)u
+0x00003C82  .text    A  @8p)t
+0x00003C8E  .text    A  D$@L;
+0x00003CB0  .text    A  L;G0t
+0x00003D27  .text    A  t$ WH
+0x00003D45  .text    A  @8p)u
+0x00003D62  .text    A  @8p)t
+0x00003D6E  .text    A  D$0L;
+0x00003D90  .text    A  H;G0t
+0x00003E6E  .text    A  H;]0u
+0x00003E83  .text    A  uAfff
+0x000043C1  .text    A  L$ SWH
+0x000043F5  .text    A  UVWATAUH
+0x00004453  .text    A  L$PHcS
+0x00004492  .text    A  l$ Hc
+0x00004553  .text    A  L$`H3
+0x00004569  .text    A  pA]A\_^]
+0x0000458A  .text    A  VWATAUAVH
+0x000047C4  .text    A  @A^A]A\_^
+0x0000480F  .text    A  L$ft\D
+0x0000481E  .text    A  u(fD9
+0x00004F1F  .text    A  D$@L;D$Hu
+0x00005398  .text    A  OHH+O@H;
+0x000056DC  .text    A  |$ ATH
+0x00005A10  .text    A  @SVWH
+0x00005E73  .text    A  WATAUH
+0x00005F21  .text    A  D$`E3
+0x000067B3  .text    A  A]A\_
+0x00006AE0  .text    A  H+A8H
+0x00006CA0  .text    A  L$0E3
+0x000071F0  .text    A  @VATAUH
+0x00007273  .text    A  |$ cH
+0x0000733E  .text    A  PA]A\^
+0x00007481  .text    A  |$ ATAUAVH
+0x00007780  .text    A  A^A]A\
+0x0000779F  .text    A  WATAUH
+0x000079A8  .text    A  PA]A\_
+0x000079BA  .text    A  VWAUAVAWH
+0x00007C3C  .text    A  A_A^A]_^
+0x00007C7F  .text    A  WATAUH
+0x00007E32  .text    A  A]A\_
+0x00008040  .text    A  @VATAUH
+0x000080C3  .text    A  |$ cH
+0x0000818E  .text    A  PA]A\^
+0x000081B1  .text    A  |$ ATH
+0x00008371  .text    A  |$ ATAUAVH
+0x00008666  .text    A  A^A]A\
+0x0000867F  .text    A  WATAUH
+0x0000887E  .text    A  PA]A\_
+0x0000889A  .text    A  VWAUAVAWH
+0x00008B01  .text    A  A_A^A]_^
+0x00008B1F  .text    A  WATAUH
+0x00008CD2  .text    A  A]A\_
+0x00008E30  .text    A  @UVWATAUAVAWH
+0x00009224  .text    A  A_A^A]A\_^]
+0x00009233  .text    A  UWATAUAVH
+0x000094A8  .text    A  A^A]A\_]
+0x000094C0  .text    A  @UVWATAUAVAWH
+0x000097E5  .text    A  A_A^A]A\_^]
+0x00009800  .text    A  @UVWATAUAVAWH
+0x00009B47  .text    A  A_A^A]A\_^]
+0x00009B60  .text    A  @UVWATAUAVAWH
+0x00009EAD  .text    A  A_A^A]A\_^]
+0x00009EC0  .text    A  @UVWATAUAVAWH
+0x0000A1B7  .text    A  A_A^A]A\_^]
+0x0000A1D0  .text    A  @UVWATAUAVAWH
+0x0000A51D  .text    A  A_A^A]A\_^]
+0x0000A530  .text    A  @UVWATAUAVAWH
+0x0000A84F  .text    A  A_A^A]A\_^]
+0x0000A860  .text    A  @UVWATAUAVAWH
+0x0000AB85  .text    A  A_A^A]A\_^]
+0x0000AC02  .text    A  t$ WAUAVH
+0x0000ACD0  .text    A  d$`E3
+0x0000AD8F  .text    A  0A^A]_
+0x0000ADBB  .text    A  0A^A]_
+0x0000AEA3  .text    A  WATAUH
+0x0000B1B8  .text    A  A]A\_
+0x0000B4F7  .text    A  t$0t=H
+0x0000B887  .text    A  t$ WH
+0x0000B960  .text    A  @USVWATAWH
+0x0000BE05  .text    A  A_A\_^[]
+0x0000BE10  .text    A  @USVWAWH
+0x0000C2D5  .text    A  A__^[]
+0x0000C2E0  .text    A  @UVWATAUAVAWH
+0x0000C780  .text    A  A_A^A]A\_^]
+0x0000CAC0  .text    A  @VATAUH
+0x0000CB46  .text    A  |$ cH
+0x0000CC11  .text    A  PA]A\^
+0x0000CC31  .text    A  |$ ATH
+0x0000CDA1  .text    A  |$ ATAUAVH
+0x0000D08C  .text    A  A^A]A\
+0x0000D0AC  .text    A  |$ ATH
+0x0000D365  .text    A  VWAUAVAWH
+0x0000D647  .text    A  `A_A^A]_^
+0x0000D671  .text    A  |$ ATH
+0x0000D9F0  .text    A  @VATAUH
+0x0000DA76  .text    A  |$ cH
+0x0000DB41  .text    A  PA]A\^
+0x0000DB61  .text    A  |$ ATH
+0x0000DCD1  .text    A  |$ ATAUAVH
+0x0000DFBC  .text    A  A^A]A\
+0x0000DFDC  .text    A  |$ ATH
+0x0000E295  .text    A  VWAUAVAWH
+0x0000E583  .text    A  `A_A^A]_^
+0x0000E5A1  .text    A  |$ ATH
+0x0000E910  .text    A  @VATAUH
+0x0000E996  .text    A  |$ cH
+0x0000EA61  .text    A  PA]A\^
+0x0000EA81  .text    A  |$ ATH
+0x0000EC61  .text    A  |$ ATAUAVH
+0x0000EF42  .text    A  A^A]A\
+0x0000EF5C  .text    A  |$ ATH
+0x0000F215  .text    A  VWAUAVAWH
+0x0000F4DF  .text    A  `A_A^A]_^
+0x0000F501  .text    A  |$ ATH
+0x0000F845  .text    A  VATAUH
+0x0000FAA0  .text    A  |$ cH
+0x0000FAA6  .text    A  |$xu:
+0x0000FB63  .text    A  PA]A\^
+0x0000FBE1  .text    A  |$ ATH
+0x0000FE2F  .text    A  WATAUH
+0x00010017  .text    A  PA]A\_
+0x000100EF  .text    A  WATAUH
+0x000101BD  .text    A  PA]A\_
+0x00010292  .text    A  \$ VWATH
+0x0001064F  .text    A  WATAUAVAWH
+0x0001079E  .text    A  A_A^A]A\_
+0x0001088F  .text    A  WATAUH
+0x00010F7F  .text    A  PA]A\_
+0x0001105F  .text    A  WATAUH
+0x0001112D  .text    A  PA]A\_
+0x000112CF  .text    A  WATAUH
+0x0001139D  .text    A  PA]A\_
+0x00011470  .text    A  @SVWATH
+0x000114DF  .text    A  A\_^[
+0x00011901  .text    A  A\_^[
+0x00011921  .text    A  |$ ATH
+0x00011A1F  .text    A  WATAUH
+0x00011B26  .text    A  PA]A\_
+0x00011C0F  .text    A  WATAUH
+0x000122F9  .text    A  PA]A\_
+0x000123CF  .text    A  WATAUH
+0x0001249D  .text    A  PA]A\_
+0x0001263F  .text    A  WATAUH
+0x0001270D  .text    A  PA]A\_
+0x000128AF  .text    A  WATAUH
+0x0001297D  .text    A  PA]A\_
+0x00012BC0  .text    A  @UVWATAUAVAWH
+0x000131B5  .text    A  D$ E3
+0x00013425  .text    A  A_A^A]A\_^]
+0x000137A6  .text    A  t$0t<H
+0x00013831  .text    A  |$ ATH
+0x000139B2  .text    A  t$ WAUAVH
+0x00013A80  .text    A  d$`E3
+0x00013B43  .text    A  0A^A]_
+0x00013B6F  .text    A  0A^A]_
+0x00013CA3  .text    A  VWATAUAVH
+0x00013F50  .text    A  A^A]A\_^
+0x00013F63  .text    A  VWATAUAVH
+0x00014189  .text    A  A^A]A\_^
+0x000141A0  .text    A  @UVWATAUAVAWH
+0x00014865  .text    A  A_A^A]A\_^]
+0x00014883  .text    A  VWATAUAVH
+0x00014AB6  .text    A  A^A]A\_^
+0x00014AC3  .text    A  VWATAUAVH
+0x00014CE9  .text    A  A^A]A\_^
+0x00014D03  .text    A  VWATAUAVH
+0x00014DAA  .text    A  )D$pI
+0x00014F8F  .text    A  A^A]A\_^
+0x00014FA3  .text    A  VWATAUAVH
+0x000151D6  .text    A  A^A]A\_^
+0x000151E3  .text    A  VWATAUAVH
+0x00015423  .text    A  A^A]A\_^
+0x00015433  .text    A  VWATAUAVH
+0x00015686  .text    A  A^A]A\_^
+0x00015693  .text    A  VWATAUAVH
+0x000158C6  .text    A  A^A]A\_^
+0x000158D3  .text    A  VWATAUAVH
+0x0001597A  .text    A  )D$pI
+0x00015B5F  .text    A  A^A]A\_^
+0x00015B73  .text    A  VWATAUAVH
+0x00015DA6  .text    A  A^A]A\_^
+0x00015DB3  .text    A  VWATAUAVH
+0x00015FF3  .text    A  A^A]A\_^
+0x00016003  .text    A  WATAUH
+0x00016226  .text    A  A]A\_
+0x00016233  .text    A  WATAUH
+0x00016456  .text    A  A]A\_
+0x00016463  .text    A  WATAUH
+0x00016686  .text    A  A]A\_
+0x00016693  .text    A  WATAUH
+0x000168B6  .text    A  A]A\_
+0x000168C3  .text    A  VWATAUAVH
+0x00016AE9  .text    A  A^A]A\_^
+0x00016B03  .text    A  WATAUH
+0x00016D26  .text    A  A]A\_
+0x00016D33  .text    A  VWATAUAVH
+0x00016FE8  .text    A  A^A]A\_^
+0x00017003  .text    A  VWATAUAVH
+0x0001727F  .text    A  A^A]A\_^
+0x00017290  .text    A  @USVWATAUAVAWH
+0x0001749B  .text    A  sDHcU 
+0x00017652  .text    A  A_A^A]A\_^[]
+0x00017663  .text    A  VWATAUAVH
+0x000178D6  .text    A  A^A]A\_^
+0x000178E0  .text    A  @USVWATAUAVAWH
+0x00017B4D  .text    A  sHHcUP
+0x00017CE0  .text    A  A_A^A]A\_^[]
+0x00017DD7  .text    A  t$ WH
+0x00017F50  .text    A  @UVATAUH
+0x000180CB  .text    A  A]A\^]
+0x00018203  .text    A  LMHA;
+0x00018493  .text    A  A]A\^]
+0x00018740  .text    A  @UVATAUH
+0x00018898  .text    A  A]A\^]
+0x000189EC  .text    A  LMHA;
+0x00018C62  .text    A  A]A\^]
+0x00018C70  .text    A  @SVWH
+0x00018EF0  .text    A  @UVWATAUH
+0x00019310  .text    A  A]A\_^]
+0x000193D0  .text    A  @USVWATH
+0x000194B8  .text    A  pA\_^[]
+0x00019618  .text    A  pA\_^[]
+0x00019650  .text    A  pA\_^[]
+0x00019663  .text    A  VWATH
+0x000198F0  .text    A  @UVWATAUH
+0x00019B66  .text    A  pA]A\_^]
+0x00019B73  .text    A  VWATH
+0x00019DD0  .text    A  @UVWATAUH
+0x0001A046  .text    A  pA]A\_^]
+0x0001A053  .text    A  VWATH
+0x0001A2B3  .text    A  VWATH
+0x0001A523  .text    A  VWATH
+0x0001A780  .text    A  @UVWATAUH
+0x0001A9F6  .text    A  pA]A\_^]
+0x0001AA03  .text    A  VWATH
+0x0001AC60  .text    A  @UVWATAUH
+0x0001AED6  .text    A  pA]A\_^]
+0x0001AEE3  .text    A  VWATH
+0x0001B170  .text    A  @UVWATAUH
+0x0001B3E6  .text    A  pA]A\_^]
+0x0001B3F3  .text    A  VWATH
+0x0001B650  .text    A  @UVWATAUH
+0x0001B8C6  .text    A  pA]A\_^]
+0x0001B8D3  .text    A  VWATH
+0x0001BB30  .text    A  @UVWATAUH
+0x0001BDA6  .text    A  pA]A\_^]
+0x0001BDB3  .text    A  VWATH
+0x0001C010  .text    A  @UVWATAUH
+0x0001C286  .text    A  pA]A\_^]
+0x0001C293  .text    A  VWATH
+0x0001C4F0  .text    A  @UVWATAUH
+0x0001C766  .text    A  pA]A\_^]
+0x0001C773  .text    A  VWATH
+0x0001CA00  .text    A  @UVWATAUH
+0x0001CC76  .text    A  pA]A\_^]
+0x0001CC83  .text    A  VWATH
+0x0001CEE0  .text    A  @UVWATAUH
+0x0001D156  .text    A  pA]A\_^]
+0x0001D163  .text    A  VWATH
+0x0001D3C0  .text    A  @UVWATAUH
+0x0001D636  .text    A  pA]A\_^]
+0x0001D643  .text    A  VWATH
+0x0001D8A0  .text    A  @UVWATAUH
+0x0001DB16  .text    A  pA]A\_^]
+0x0001DB23  .text    A  VWATH
+0x0001DD80  .text    A  @UVWATAUH
+0x0001DFF6  .text    A  pA]A\_^]
+0x0001E003  .text    A  VWATH
+0x0001E260  .text    A  @UVWATAUH
+0x0001E4D6  .text    A  pA]A\_^]
+0x0001E4E3  .text    A  VWATH
+0x0001E740  .text    A  @UVWATAUH
+0x0001E9B6  .text    A  pA]A\_^]
+0x0001E9C3  .text    A  VWATH
+0x0001EC20  .text    A  @UVWATAUH
+0x0001EE96  .text    A  pA]A\_^]
+0x0001EEA3  .text    A  VWATH
+0x0001F100  .text    A  @UVWATAUH
+0x0001F374  .text    A  pA]A\_^]
+0x0001F380  .text    A  @UWATAUAVH
+0x0001F817  .text    A  A^A]A\_]
+0x0001F900  .text    A  @USVWATH
+0x0001F998  .text    A  D$ fD
+0x0001FB50  .text    A  A\_^[]
+0x0001FB8B  .text    A  A\_^[]
+0x0001FBA0  .text    A  @SUVWH
+0x0001FC2E  .text    A  |$PfD
+0x0001FDD5  .text    A  h_^][
+0x0001FE0B  .text    A  h_^][
+0x0001FE20  .text    A  @USVWATH
+0x0001FEB8  .text    A  D$ fD
+0x00020070  .text    A  A\_^[]
+0x000200AB  .text    A  A\_^[]
+0x000203F6  .text    A  t$0t<H
+0x000205A2  .text    A  t$ WAUAVH
+0x00020670  .text    A  d$`E3
+0x00020733  .text    A  0A^A]_
+0x0002075F  .text    A  0A^A]_
+0x00020873  .text    A  VWATH
+0x00020B03  .text    A  VWATAUAVH
+0x00020D72  .text    A  A^A]A\_^
+0x00020E37  .text    A  t$ WH
+0x00020FB0  .text    A  @USATAUH
+0x00021452  .text    A  IcM\H
+0x000215FA  .text    A  A]A\[]
+0x00021970  .text    A  @USVWH
+0x00021B96  .text    A  L;=;X
+0x00021B9F  .text    A  L;5:X
+0x00021DA6  .text    A  L;=;V
+0x00021DC7  .text    A  L;5"V
+0x00021E0C  .text    A  (t$pH
+0x00021E60  .text    A  @USVWATH
+0x00021F7E  .text    A  pA\_^[]
+0x000220C4  .text    A  pA\_^[]
+0x000220FC  .text    A  pA\_^[]
+0x00022110  .text    A  @USVWATH
+0x000221F7  .text    A  pA\_^[]
+0x00022381  .text    A  pA\_^[]
+0x000223B9  .text    A  pA\_^[]
+0x000223D0  .text    A  @UVWATAUH
+0x00022412  .text    A  l$@E3
+0x00022794  .text    A  A]A\_^]
+0x0002297D  .text    A  L;-\J
+0x000236A0  .text    A  @USAUAWH
+0x000236D9  .text    A  |$`fD
+0x000236DF  .text    A  |$hfD
+0x000236E5  .text    A  |$lfD
+0x00023962  .text    A  D$tA9D$,
+0x00023A45  .text    A  fA9D$0
+0x00023D87  .text    A  A_A][]
+0x00023D90  .text    A  @USVATH
+0x00023DF0  .text    A  xA\^[]
+0x00023E44  .text    A  l$pE3
+0x00023F00  .text    A  xA\^[]
+0x000241B0  .text    A  @USVH
+0x00024530  .text    A  @UVATH
+0x000247E3  .text    A  ~Hfff
+0x00024B50  .text    A  @UVWATAUAVAWH
+0x00025112  .text    A  D$ E3
+0x0002532F  .text    A  A_A^A]A\_^]
+0x00025343  .text    A  UWATAUAVH
+0x000256B2  .text    A  D$ E3
+0x000257C5  .text    A  A^A]A\_]
+0x000257DB  .text    A  UVWATAUAVAWH
+0x00025BCF  .text    A  D$ E3
+0x00025D22  .text    A  A_A^A]A\_^]
+0x00025D33  .text    A  UWATAUAVH
+0x0002604D  .text    A  D$ E3
+0x00026169  .text    A  A^A]A\_]
+0x00026183  .text    A  UWATAUAVH
+0x00026471  .text    A  D$ E3
+0x00026584  .text    A  A^A]A\_]
+0x00026590  .text    A  @UVWATAUAVAWH
+0x00026AB9  .text    A  D$ E3
+0x00026CA7  .text    A  A_A^A]A\_^]
+0x00026CC3  .text    A  UWATAUAVH
+0x00026FDD  .text    A  D$ E3
+0x000270F9  .text    A  A^A]A\_]
+0x00027113  .text    A  UWATAUAVH
+0x00027455  .text    A  D$ E3
+0x0002757A  .text    A  A^A]A\_]
+0x00027593  .text    A  UWATAUAVH
+0x000278FD  .text    A  D$ E3
+0x00027A2B  .text    A  A^A]A\_]
+0x00027A43  .text    A  UWATAUAVH
+0x00027D5D  .text    A  D$ E3
+0x00027E79  .text    A  A^A]A\_]
+0x00027E90  .text    A  @UVWATAUAVAWH
+0x000282AB  .text    A  D$ E3
+0x00028483  .text    A  A_A^A]A\_^]
+0x00028493  .text    A  UWATAUAVH
+0x00028760  .text    A  D$ E3
+0x0002887C  .text    A  A^A]A\_]
+0x00028893  .text    A  UWATAUAVH
+0x00028B7F  .text    A  D$ E3
+0x00028CA4  .text    A  A^A]A\_]
+0x00028CB0  .text    A  @USWH
+0x00029F00  .text    A  @USVH
+0x0002A260  .text    A  @UVAUH
+0x0002A8C0  .text    A  @UVWH
+0x0002AA87  .text    A  E8ujL
+0x0002AD01  .text    A  |$ ATH
+0x0002AFB6  .text    A  t$0t<H
+0x0002B03F  .text    A  WATAUH
+0x0002B0AC  .text    A  LcE8D
+0x0002B0EC  .text    A  LcE I
+0x0002B19B  .text    A  @A]A\_
+0x0002B1B2  .text    A  t$ WAUAVH
+0x0002B280  .text    A  d$`E3
+0x0002B343  .text    A  0A^A]_
+0x0002B36F  .text    A  0A^A]_
+0x0002B38F  .text    A  WATAUH
+0x0002B491  .text    A  A]A\_
+0x0002B4A0  .text    A  @UVWATAUAVAWH
+0x0002BB35  .text    A  A_A^A]A\_^]
+0x0002BC67  .text    A  t$ WH
+0x0002BDA3  .text    A  VWATH
+0x0002C013  .text    A  VWATAUAVH
+0x0002C2CF  .text    A  A^A]A\_^
+0x0002C3E1  .text    A  |$ ATAUAVH
+0x0002C5B4  .text    A  @A^A]A\
+0x0002C5C0  .text    A  @USVWATAUAVAWH
+0x0002CD01  .text    A  A_A^A]A\_^[]
+0x0002CD13  .text    A  VWATAUAVH
+0x0002D094  .text    A  A^A]A\_^
+0x0002D140  .text    A  @VWATH
+0x0002D159  .text    A  l$hHc
+0x0002D283  .text    A  @A\_^
+0x0002D2E0  .text    A  @SUWAWH
+0x0002D323  .text    A  fffff
+0x0002D360  .text    A  L9{(t
+0x0002D382  .text    A  P8D8{1uDH
+0x0002D38E  .text    A  D8x1u
+0x0002D39A  .text    A  D8x1u.H
+0x0002D3A6  .text    A  D8x1t
+0x0002D3B2  .text    A  D8x1u
+0x0002D3C5  .text    A  D8x1t
+0x0002D3F1  .text    A  D8~1u>f
+0x0002D54C  .text    A  (A__][
+0x0002D567  .text    A  |$ ATH
+0x0002D6BC  .text    A  @8i1u*H
+0x0002D6D4  .text    A  H9A r
+0x0002D6E6  .text    A  @8i1t
+0x0002D6F3  .text    A  D$HL;
+0x0002D70B  .text    A  @ H9C
+0x0002D729  .text    A  |$XH;
+0x0002D760  .text    A  @VWATH
+0x0002D81F  .text    A   A\_^
+0x0002D82A  .text    A   A\_^
+0x0002D89D  .text    A  @8i1u*H
+0x0002D8B5  .text    A  H9A r
+0x0002D8D4  .text    A  D$HL;
+0x0002D8EC  .text    A  @ H9C
+0x0002D90A  .text    A  |$XH;
+0x0002D9CF  .text    A  H9A r
+0x0002D9EE  .text    A  D$HL;
+0x0002DA06  .text    A  @ H9C
+0x0002DA90  .text    A  @VWATH
+0x0002DAA9  .text    A  l$hHc
+0x0002DBD3  .text    A  @A\_^
+0x0002DFD2  .text    A  t$ WH
+0x0002E00D  .text    A  HcI 3
+0x0002E0DB  .text    A  HcI 3
+0x0002E126  .text    A  @8h)u
+0x0002E142  .text    A  @8h)t
+0x0002E14E  .text    A  L$HH;
+0x0002E1CB  .text    A  HcI 3
+0x0002E22F  .text    A  L$HH;
+0x0002E2B0  .text    A  @UATAWH
+0x0002E302  .text    A  A_A\]
+0x0002E684  .text    A  A_A\]
+0x0002E7D9  .text    A  H9*u1
+0x0002EB1F  .text    A  I9A r
+0x0002EB56  .text    A  B I9@
+0x0002ECD9  .text    A  H9*u1
+0x0002F14F  .text    A  D$@L;D$Hu
+0x0002F17C  .text    A  t$ WH
+0x0002F1B3  .text    A  A H9G r
+0x0002F25B  .text    A  G H9C r&H
+0x0002F7F0  .text    A  @VATAUH
+0x0002F86E  .text    A  |$ cH
+0x0002F939  .text    A  PA]A\^
+0x0002F951  .text    A  |$ ATH
+0x0002FADC  .text    A  t$ WATAUH
+0x0002FF82  .text    A  A]A\_
+0x0002FF9F  .text    A  WATAUH
+0x00030149  .text    A  PA]A\_
+0x0003015A  .text    A  VWAUAVAWH
+0x00030389  .text    A  A_A^A]_^
+0x000303CF  .text    A  WATAUH
+0x00030582  .text    A  A]A\_
+0x000306F0  .text    A  @VATAUH
+0x0003076E  .text    A  |$ cH
+0x00030839  .text    A  PA]A\^
+0x00030851  .text    A  |$ ATH
+0x000309DC  .text    A  t$ WATAUH
+0x00030E82  .text    A  A]A\_
+0x00030E9F  .text    A  WATAUH
+0x00031049  .text    A  PA]A\_
+0x0003105A  .text    A  VWAUAVAWH
+0x00031289  .text    A  A_A^A]_^
+0x000312CF  .text    A  WATAUH
+0x00031482  .text    A  A]A\_
+0x00031630  .text    A  @VATAUH
+0x000316AE  .text    A  |$ cH
+0x00031779  .text    A  PA]A\^
+0x00031791  .text    A  |$ ATH
+0x0003197C  .text    A  t$ WATAUH
+0x0003203D  .text    A  A]A\_
+0x0003205F  .text    A  WATAUH
+0x00032209  .text    A  PA]A\_
+0x0003221F  .text    A  WATAUAVAWH
+0x00032444  .text    A  A_A^A]A\_
+0x0003247F  .text    A  WATAUH
+0x0003262A  .text    A  A]A\_
+0x00032790  .text    A  @VATAUH
+0x00032816  .text    A  |$ cH
+0x000328E1  .text    A  PA]A\^
+0x00032901  .text    A  |$ ATH
+0x00032A51  .text    A  |$ ATAUAVH
+0x00032D53  .text    A  A^A]A\
+0x00032D71  .text    A  |$ ATAUAVH
+0x00032F9D  .text    A  A^A]A\
+0x00032FC1  .text    A  |$ ATAUAVH
+0x00033238  .text    A  A^A]A\
+0x0003326F  .text    A  WATAUH
+0x00033413  .text    A  PA]A\_
+0x000336B0  .text    A  @VATAUH
+0x00033736  .text    A  |$ cH
+0x00033801  .text    A  PA]A\^
+0x00033821  .text    A  |$ ATH
+0x00033971  .text    A  |$ ATAUAVH
+0x00033C73  .text    A  A^A]A\
+0x00033C91  .text    A  |$ ATAUAVH
+0x00033ED6  .text    A  A^A]A\
+0x00033EEA  .text    A  VWAUAVAWH
+0x00034165  .text    A  A_A^A]_^
+0x0003419F  .text    A  WATAUH
+0x00034352  .text    A  A]A\_
+0x00034600  .text    A  @VATAUH
+0x00034686  .text    A  |$ cH
+0x00034751  .text    A  PA]A\^
+0x00034771  .text    A  |$ ATH
+0x000348B1  .text    A  |$ ATAUAVH
+0x00034BCC  .text    A  A^A]A\
+0x00034BF1  .text    A  |$ ATAUAVH
+0x00034E13  .text    A  A^A]A\
+0x00034E31  .text    A  |$ ATAUAVH
+0x00035075  .text    A  A^A]A\
+0x0003508F  .text    A  WATAUH
+0x00035233  .text    A  PA]A\_
+0x000354F0  .text    A  @VATAUH
+0x00035573  .text    A  |$ cH
+0x0003563E  .text    A  PA]A\^
+0x00035661  .text    A  |$ ATH
+0x000357B1  .text    A  |$ ATAUAVH
+0x00035ACA  .text    A  A^A]A\
+0x00035AEF  .text    A  WATAUH
+0x00035CF8  .text    A  PA]A\_
+0x00035D0A  .text    A  VWAUAVAWH
+0x00035F9A  .text    A  A_A^A]_^
+0x00035FDF  .text    A  WATAUH
+0x00036192  .text    A  A]A\_
+0x000363D0  .text    A  @VATAUH
+0x00036453  .text    A  |$ cH
+0x0003651E  .text    A  PA]A\^
+0x00036541  .text    A  |$ ATH
+0x00036691  .text    A  |$ ATAUAVH
+0x00036990  .text    A  A^A]A\
+0x000369AF  .text    A  WATAUH
+0x00036BAE  .text    A  PA]A\_
+0x00036BCA  .text    A  VWAUAVAWH
+0x00036E31  .text    A  A_A^A]_^
+0x00036E4F  .text    A  WATAUH
+0x00036FF3  .text    A  PA]A\_
+0x000370C3  .text    A  WATAUH
+0x000372E6  .text    A  A]A\_
+0x000372F3  .text    A  WATAUH
+0x0003751B  .text    A  A]A\_
+0x00037533  .text    A  VWATH
+0x00037753  .text    A  WATAUH
+0x0003797B  .text    A  A]A\_
+0x00037993  .text    A  VWATH
+0x00037BB3  .text    A  WATAUH
+0x00037DDB  .text    A  A]A\_
+0x00037DF3  .text    A  VWATH
+0x00038013  .text    A  WATAUH
+0x0003823B  .text    A  A]A\_
+0x00038253  .text    A  VWATH
+0x00038473  .text    A  WATAUH
+0x0003869B  .text    A  A]A\_
+0x000386B3  .text    A  WATAUH
+0x000388D6  .text    A  A]A\_
+0x000388E3  .text    A  WATAUH
+0x00038B0B  .text    A  A]A\_
+0x00038B23  .text    A  VWATH
+0x00038D43  .text    A  WATAUH
+0x00038F6B  .text    A  A]A\_
+0x00038F83  .text    A  VWATH
+0x000391A3  .text    A  WATAUH
+0x000393CB  .text    A  A]A\_
+0x000393E3  .text    A  VWATH
+0x00039603  .text    A  WATAUH
+0x0003982B  .text    A  A]A\_
+0x00039843  .text    A  VWATH
+0x00039A63  .text    A  WATAUH
+0x00039C8B  .text    A  A]A\_
+0x00039CA3  .text    A  WATAUH
+0x00039EC6  .text    A  A]A\_
+0x00039ED3  .text    A  WATAUH
+0x0003A0FB  .text    A  A]A\_
+0x0003A113  .text    A  VWATH
+0x0003A333  .text    A  WATAUH
+0x0003A55B  .text    A  A]A\_
+0x0003A573  .text    A  VWATH
+0x0003A793  .text    A  WATAUH
+0x0003A9BB  .text    A  A]A\_
+0x0003A9D0  .text    A  @USVWATAUAVAWH
+0x0003AF22  .text    A  tKHcUH
+0x0003B0EA  .text    A  A_A^A]A\_^[]
+0x0003B103  .text    A  WATAUAVAWH
+0x0003B37E  .text    A  A_A^A]A\_
+0x0003B390  .text    A  @USVWATAUAVAWH
+0x0003B93A  .text    A  tLHcUH
+0x0003BB07  .text    A  A_A^A]A\_^[]
+0x0003BB23  .text    A  VWATAUAVH
+0x0003BD63  .text    A  A^A]A\_^
+0x0003BD70  .text    A  @USVWATAUAVAWH
+0x0003BFB2  .text    A  sGHcU 
+0x0003C134  .text    A  A_A^A]A\_^[]
+0x0003C153  .text    A  VWATAUAVH
+0x0003C3CB  .text    A  A^A]A\_^
+0x0003C3E0  .text    A  @USVWATAUAVAWH
+0x0003CBF3  .text    A  A_A^A]A\_^[]
+0x0003CC0F  .text    A  UVWATAUAVAWH
+0x0003D0FF  .text    A  A_A^A]A\_^]
+0x0003D110  .text    A  @USVWATAUAVAWH
+0x0003D34D  .text    A  tHHcU0
+0x0003D4BF  .text    A  A_A^A]A\_^[]
+0x0003D4D3  .text    A  VWATAUAVH
+0x0003D72D  .text    A  A^A]A\_^
+0x0003D743  .text    A  WATAUH
+0x0003D990  .text    A  A]A\_
+0x0003D9A3  .text    A  VWATAUAVH
+0x0003DBFD  .text    A  A^A]A\_^
+0x0003DC13  .text    A  VWATAUAVH
+0x0003DE0B  .text    A  A^A]A\_^
+0x0003DE23  .text    A  VWATAUAVH
+0x0003E049  .text    A  A^A]A\_^
+0x0003E22E  .text    A  H;_8u
+0x0003E260  .text    A  @UVWATAUAVAWH
+0x0003E2D7  .text    A  |$@E3
+0x0003E8BC  .text    A  A_A^A]A\_^]
+0x0003E8D5  .text    A  AUAVAWH
+0x0003E90D  .text    A  PA_A^A]
+0x0003EAB1  .text    A  PA_A^A]
+0x0003EB12  .text    A  t$0E3
+0x0003ECEA  .text    A  t$0E3
+0x0003EDEC  .text    A  L$ USVWATAUAVAWH
+0x0003EF9A  .text    A  A_A^A]A\_^[]
+0x0003F01A  .text    A  t$HfD
+0x0003F126  .text    A  @8x)u
+0x0003F142  .text    A  @8x)t
+0x0003F14E  .text    A  D$@L;
+0x0003F171  .text    A  H;F8t
+0x0003F210  .text    A  @8p)u
+0x0003F228  .text    A  @8p)t
+0x0003F234  .text    A  L$XH;
+0x0003F256  .text    A  L;C8t
+0x0003F4DA  .text    A  VWATAUAVH
+0x0003F55B  .text    A  UPJ94
+0x0003F567  .text    A  ;MhuzH
+0x0003F686  .text    A  @A^A]A\_^
+0x0003F7E3  .text    A  TUUUUUU
+0x0003F825  .text    A  UUUUUUU
+0x0003F896  .text    A  UUUUUUU
+0x0004015C  .text    A  L$ SWH
+0x00040217  .text    A  L$ SUVWATAUH
+0x000402F7  .text    A  8A]A\_^][
+0x00040321  .text    A  |$ ATAUAVH
+0x00040407  .text    A  0A^A]A\
+0x0004058C  .text    A  L$ SH
+0x00040627  .text    A  L$ UWH
+0x00040875  .text    A  A<LcY<L
+0x0004093D  .text    A  yxIcP
+0x00040A8C  .text    A  Ic@<3
+0x00040B43  .text    A  HHcQ<
+0x00040DB7  .text    A  t$ ATH
+0x00040E51  .text    A  |$ ATH
+0x00040EE5  .text    A  t1<Cu
+0x00040F85  .text    A   HcA4H
+0x00040FF2  .text    A  P8HcK4
+0x0004116C  .text    A  HcK4f
+0x0004121A  .text    A  VWATH
+0x00041319  .text    A  0A\_^
+0x0004132B  .text    A  L$ SUVWATH
+0x00041345  .text    A  9A@|OL
+0x000413A6  .text    A  d$pHc
+0x000413DC  .text    A  0A\_^][
+0x00041560  .text    A  D$XE3
+0x00041CD2  .text    A  \$ UVWATAUH
+0x0004205D  .text    A  A]A\_^]
+0x00042278  .text    A  f;DL^t
+0x000423F7  .text    A  L$ SWH
+0x000424AA  .text    A  WATAUAVAW
+0x0004299F  .text    A  Mc^<M
+0x00042E3C  .text    A  A_A^A]A\_
+0x00043063  .text    A  t0fff
+0x00043180  .text    A  @SWAV
+0x0004320A  .text    A  D$(E3
+0x00043616  .text    A  t!D9m#uMH
+0x0004363B  .text    A  t!D9m
+0x00043676  .text    A  9~P}N
+0x000436C2  .text    A  P89~P|
+0x00043716  .text    A  P D8n(
+0x0004379C  .text    A  t$ WH
+0x00043858  .text    A  D$@HcG
+0x00043890  .text    A  tDH;S
+0x000438D4  .text    A  u H9+
+0x00043C53  .text    A  SUVATAUH
+0x00043CB7  .text    A  D$@E3
+0x00043DBF  .text    A  A]A\^][
+0x00043DD5  .text    A  H UVWH
+0x00043F20  .text    A  @SUVH
+0x00043F34  .text    A  8^0tgH
+0x00043F40  .text    A  d$HLcaxJ
+0x00044036  .text    A  @8~1t,@
+0x000442F2  .text    A  \$ VWAUH
+0x00044723  .text    A  i(H9-
+0x0004490C  .text    A  |$ ATH
+0x00044AE7  .text    A  |$ ATH
+0x00044CF3  .text    A  WATAUAVAWH
+0x0004561C  .text    A  t%E8{0t
+0x0004566C  .text    A  A_A^A]A\_
+0x00045730  .text    A  @UVWH
+0x000459A3  .text    A  SVWAWH
+0x000459FF  .text    A  T$0@8
+0x00045A22  .text    A  D$@E#
+0x00045A71  .text    A  D$@E#
+0x00045E0C  .text    A  A__^[
+0x00045E27  .text    A  t$ WH
+0x00045EF4  .text    A  H+A8H
+0x00045F20  .text    A  @8x0t
+0x00045F51  .text    A  L$PH3
+0x00045F70  .text    A  @SUVWATAVAWH
+0x0004606B  .text    A  A_A^A\_^][
+0x000460D6  .text    A  H+A8H
+0x00046109  .text    A  t$XE3
+0x0004617B  .text    A  \$hM;
+0x00046198  .text    A  D8`0t
+0x0004623E  .text    A  \$0Hc
+0x000466F5  .text    A  VWATH
+0x0004687E  .text    A  0A\_^
+0x00046ADF  .text    A  WATAUH
+0x00046C78  .text    A   A]A\_
+0x00046C82  .text    A  l$ VWATH
+0x00046CB3  .text    A  PA\_^
+0x00046EBB  .text    A  PA\_^
+0x00046ED5  .text    A  VWATH
+0x00046F05  .text    A  `A\_^
+0x00047022  .text    A  H+A8H
+0x0004710B  .text    A  `A\_^
+0x0004722D  .text    A  H+A8L
+0x0004752E  .text    A  8QYt5H
+0x00047A28  .text    A  H+A8H
+0x00047DEB  .text    A  HHD9Ix
+0x00047E0D  .text    A  D+RHH
+0x000480F3  .text    A  VWATH
+0x00048815  .text    A  UVWATAUH
+0x00048B15  .text    A  A]A\_^]
+0x00048B2C  .text    A  t$ ATH
+0x00048D09  .text    A  fE;!t(H
+0x00049056  .text    A  )D$0H
+0x0004910D  .text    A  L$pE3
+0x00049260  .text    A  @USVWATAUAVAWH
+0x00049382  .text    A  D$(E3
+0x000494B5  .text    A  A_A^A]A\_^[]
+0x000494E3  .text    A  WATAUAVAWH
+0x0004988D  .text    A  @A_A^A]A\_
+0x00049AD0  .text    A  @VWATH
+0x00049B92  .text    A  D9!vCI
+0x00049BB0  .text    A  d$ E3
+0x00049C44  .text    A  xTM9$
+0x00049DB8  .text    A  @A\_^
+0x00049DC3  .text    A  WATAUAVAWH
+0x0004A01D  .text    A  A_A^A]A\_
+0x0004A372  .text    A  \$ WATAUH
+0x0004A49E  .text    A   A]A\_
+0x0004A4B7  .text    A  |$ UH
+0x0004A9CA  .text    A  u/f93tYf
+0x0004AA63  .text    A  SVWAUH
+0x0004AB00  .text    A  A]_^[
+0x0004AC46  .text    A  L9:tBM
+0x0004AE41  .text    A  |$ ATH
+0x0004B020  .text    A  @SVWH
+0x0004B0FD  .text    A  H+P8L
+0x0004B2A0  .text    A  @SVWAWH
+0x0004B5C0  .text    A  A__^[
+0x0004B5CC  .text    A  T$@E3
+0x0004B69A  .text    A  VWATAUAVH
+0x0004B815  .text    A  fD;)u
+0x0004B8EA  .text    A  A^A]A\_^
+0x0004B985  .text    A  VWATAVAWH
+0x0004BBD1  .text    A  0A_A^A\_^
+0x0004BD15  .text    A  SUVWAVH
+0x0004BFD5  .text    A  D$0fD
+0x0004C00F  .text    A  `A^_^][
+0x0004C19A  .text    A  VWATH
+0x0004C26C  .text    A  @A\_^
+0x0004C5B0  .text    A  @SUWAVH
+0x0004C72C  .text    A  (A^_][
+0x0004C9E1  .text    A  |$ ATH
+0x0004C9F5  .text    A  D9!v$A
+0x0004CA21  .text    A  D9#vXI
+0x0004CB90  .text    A  HcA`H
+0x0004D080  .text    A  @SUWAVH
+0x0004D10A  .text    A  |$ D+
+0x0004D209  .text    A  (A^_][
+0x0004D354  .text    A  P(HcG
+0x0004D3C1  .text    A  |$ ATH
+0x0004D494  .text    A  H9s(u
+0x0004D4F1  .text    A  |$ ATH
+0x0004D51B  .text    A  HcCHI;
+0x0004D527  .text    A  H9s(tN
+0x0004D532  .text    A  S(HcCLI
+0x0004D56F  .text    A  H9s(u
+0x0004D575  .text    A  H9s(u
+0x0004D989  .text    A  \$(fD
+0x0004D9BD  .text    A  L$8H3
+0x0004DBB7  .text    A  ukHcGxH
+0x0004E110  .text    A  t$0fffff
+0x0004E405  .text    A  UWATH
+0x0004E598  .text    A  0A\_]
+0x0004E626  .text    A  D8i(t
+0x0004E792  .text    A  tuffff
+0x0004E8EC  .text    A  L$ SWH
+0x0004E950  .text    A  @WATAUH
+0x0004EA00  .text    A  tGffffff
+0x0004EA86  .text    A  @A]A\_
+0x0004EBC0  .text    A  @SAUAWH
+0x0004EBEF  .text    A  L+j8D8{(
+0x0004EC13  .text    A  d$8ff
+0x0004EC62  .text    A  H+y8D8
+0x0004ED0C  .text    A  9D$`tYH
+0x0004EDF7  .text    A  9L$`u
+0x0004EEF3  .text    A  @A_A][
+0x0004EF0A  .text    A  VWATH
+0x0004F3AF  .text    A  t4fffffff
+0x0004F695  .text    A  WATAUH
+0x0004F6D8  .text    A  D9m8v`A
+0x0004F738  .text    A  D;e8r
+0x0004F7A5  .text    A  0A]A\_H
+0x0004F85A  .text    A  C@9K8v"A
+0x0004F936  .text    A  CXH9CP
+0x0004F954  .text    A  K89O0
+0x0004F983  .text    A  CXH9CPt
+0x0004FA10  .text    A  [XL9[P
+0x0004FC0B  .text    A  +;}8}
+0x0004FD7C  .text    A  D$@H;
+0x0004FD8A  .text    A  T$@H;
+0x0004FD94  .text    A  |$@H+
+0x0004FD9E  .text    A  H;K`u
+0x0004FDC3  .text    A  H;K`u
+0x0004FE16  .text    A  R0A9Q0~
+0x0004FE5D  .text    A  H9APtkH
+0x0004FE9A  .text    A  CXH9CPt
+0x0004FEC1  .text    A  [XL9[Pu
+0x0004FF1A  .text    A  @09A0~
+0x0004FF66  .text    A  K09J0~
+0x000502C0  .text    A  @UVWATAUH
+0x00050459  .text    A  l$HE3
+0x00050579  .text    A  `A]A\_^]
+0x000506A8  .text    A  PpHcF
+0x000506EC  .text    A  |$ ATH
+0x000507A7  .text    A  L$ SH
+0x000507D1  .text    A  L$0E3
+0x00050A12  .text    A  \$ UH
+0x00050A46  .text    A  9\$@~YH
+0x00050A9A  .text    A  ;\$@|
+0x00050BA7  .text    A  L$ SH
+0x00050CF4  .text    A  D$PE3
+0x00050E67  .text    A  T$0fD
+0x00051912  .text    A  l$ WH
+0x00051A01  .text    A  t$HH9
+0x00051AB7  .text    A  t$ WH
+0x00051B83  .text    A  fffff
+0x00051B9B  .text    A  H9<1t
+0x00051DD7  .text    A  |$ ATH
+0x00052145  .text    A  VWATH
+0x00052239  .text    A  0A\_^
+0x000523EC  .text    A  [pL9[hr$H
+0x00052480  .text    A  @SUATH
+0x000524D2  .text    A  PA\][
+0x0005263D  .text    A  PA\][
+0x0005267C  .text    A  PA\][
+0x000528AA  .text    A  D$hE3
+0x00052A39  .text    A  o`H9oPtV
+0x00052A52  .text    A  WPH9,
+0x00052B31  .text    A  |$ ATH
+0x00052BFA  .text    A  VATAUH
+0x00052CF2  .text    A  @A]A\^
+0x00052D11  .text    A  |$ ATH
+0x00052F48  .text    A  t4H9^hu.
+0x00052FF2  .text    A  \$ UH
+0x00053003  .text    A  9A r,L
+0x00053472  .text    A  H9q u
+0x000535F1  .text    A  |$ ATH
+0x00053740  .text    A  @SVWH
+0x0005390E  .text    A  L$XH3
+0x00053B0B  .text    A  D$HE3
+0x00053C57  .text    A  L$HH3
+0x00053D50  .text    A  @SUVWATAUAVH
+0x0005402E  .text    A  0A^A]A\_^][
+0x000540F0  .text    A  @SUVWATAUAVH
+0x000541C9  .text    A  D$8fD
+0x000542D5  .text    A  L$HH3
+0x000542E3  .text    A  PA^A]A\_^][
+0x000545AB  .text    A  D$0E3
+0x00054DF1  .text    A  |$ ATH
+0x00055010  .text    A  @VWATH
+0x00055042  .text    A   A\_^
+0x000552F2  .text    A  ffffff
+0x000553E2  .text    A  ffffff
+0x000554BF  .text    A   A\_^
+0x000554D1  .text    A   A\_^
+0x000554E0  .text    A  @VWAUAVH
+0x00055544  .text    A  l$hIc
+0x000555D8  .text    A  l$hE+
+0x000555FD  .text    A  L$@H3
+0x0005560B  .text    A  xA^A]_^
+0x00055677  .text    A  t$XIc
+0x00055687  .text    A  d$`H+
+0x0005568F  .text    A  l$0ffffff
+0x000556E1  .text    A  t$XD+
+0x00055725  .text    A  VWATH
+0x000557A4  .text    A  0A\_^
+0x0005583C  .text    A  0A\_^
+0x0005585A  .text    A  VWATH
+0x000558FA  .text    A  0A\_^
+0x00055935  .text    A  SUVWATAUAVAWH
+0x00055A6A  .text    A  l$(D3
+0x00056ED3  .text    A  8A_A^A]A\_^][
+0x00056EF0  .text    A  @SVATAUH
+0x00056F7A  .text    A  D$,vT2
+0x00056FA2  .text    A  ffffff
+0x00056FB3  .text    A  fffff
+0x0005719F  .text    A  A]A\^[
+0x000571BF  .text    A  WATAUH
+0x000573F6  .text    A   A]A\_
+0x000575E1  .text    A  |$ ATAUAVAWA
+0x00057B3B  .text    A  A_A^A]A\
+0x00057B61  .text    A  |$ ATAUAVAWA
+0x000580BB  .text    A  A_A^A]A\
+0x00058120  .text    A  @WATAUAVH
+0x00058173  .text    A  l$XIc
+0x00058190  .text    A  |$Hfffff
+0x000581F9  .text    A  l$XA+
+0x00058220  .text    A  L$0H3
+0x0005822E  .text    A  hA^A]A\_
+0x00058242  .text    A  t$ WATAUH
+0x0005827B  .text    A  l$HIc
+0x000582B8  .text    A  l$HA+
+0x000582D8  .text    A   A]A\_
+0x000582F0  .text    A   A]A\_
+0x00058450  .text    A  @WATAUAVH
+0x00058499  .text    A  t$pIc
+0x00058538  .text    A  l$ H;
+0x0005854C  .text    A  t$pA+
+0x00058569  .text    A  8A^A]A\_
+0x0005857E  .text    A  8A^A]A\_
+0x0005876F  .text    A  VWATH
+0x000587A4  .text    A  @A\_^
+0x000587BB  .text    A  SVWATH
+0x00058802  .text    A  8A\_^[
+0x0005881F  .text    A  WATAUH
+0x0005883A  .text    A  \$$A;
+0x00058869  .text    A  0A]A\_
+0x00058BCA  .text    A  D$XE3
+0x00058E00  .text    A  HcH<H
+0x00058E20  .text    A  LcA<E3
+0x00058F37  .text    A  \$8L3
+0x000590A1  .text    A  x ATH
+0x00059135  .text    A  x ATH
+0x0005C768  .rdata   W  == CRASH == ASSERT CRASH
+0x0005C7A0  .rdata   W  e:\dailybuild01\marketagent-garena-0.0.210\depot\branch\210grn\program\server\bloodlib\include\Memory.h
+0x0005C870  .rdata   W  == CRASH == [memory], DO NOT USE THIS DEL OPERATOR
+0x0005C8E0  .rdata   W  e:\dailybuild01\marketagent-garena-0.0.210\depot\branch\210grn\program\server\bloodlib\include\PacketUtil.h
+0x0005C9C0  .rdata   A  e:\dailybuild01\marketagent-garena-0.0.210\depot\branch\210grn\program\server\bloodlib\include\PacketUtil.h
+0x0005CA30  .rdata   W  ..\..\Packet\FragmentPacket.cpp
+0x0005CA70  .rdata   W  == CRASH == [fragment-packet-splitter], add buffer; command is null
+0x0005CB00  .rdata   W  == CRASH == [fragment-packet-splitter], add buffer; newHeader is null
+0x0005CB90  .rdata   W  == CRASH == [fragment-packet-splitter], add buffer; prev header is null
+0x0005CC20  .rdata   W  == CRASH == [fragment-packet-splitter], finalize; command or total size is 0
+0x0005CCC0  .rdata   W  FragmentPacketConcatenater::Add() failed, END_DATA
+0x0005CD30  .rdata   W  FragmentPacketConcatenater::Add() failed, Size != total
+0x0005CDA0  .rdata   W  FragmentPacketConcatenater::Add() failed, Size = 0
+0x0005CE10  .rdata   W  FragmentPacketConcatenater::Add() failed, MORE_DATA
+0x0005CE80  .rdata   W  FragmentPacketConcatenater::Add() failed, add failed
+0x0005CEF0  .rdata   W  FragmentPacketConcatenater::Add() failed, FIRST
+0x0005CF50  .rdata   W  FragmentPacketConcatenater::Add() failed, total < 0
+0x0005CFB8  .rdata   A  ..\..\Packet\FragmentPacket.cpp
+0x0005CFE0  .rdata   W  == CRASH == [network], FragmentPacketConcatenater Clone() failed
+0x0005D100  .rdata   W  DeliverPostFail
+0x0005D120  .rdata   W  DeliverPostOk
+0x0005D140  .rdata   W  DeliverPost
+0x0005D158  .rdata   W  CheckPostCapacityFail
+0x0005D188  .rdata   W  CheckPostCapacityOk
+0x0005D1B0  .rdata   W  CheckPostCapacity
+0x0005D1D8  .rdata   W  RetrieveCharacterInfoFail
+0x0005D210  .rdata   W  RetrieveCharacterInfoOk
+0x0005D240  .rdata   W  RetrieveCharacterInfo
+0x0005D270  .rdata   W  RemovePawnFail
+0x0005D290  .rdata   W  RemovePawnOk
+0x0005D2B0  .rdata   W  RemovePawn
+0x0005D2C8  .rdata   W  PingFail
+0x0005D2E0  .rdata   W  PingOk
+0x0005D2F0  .rdata   W  Ping
+0x0005D300  .rdata   W  Fail
+0x0005D310  .rdata   W  Hello-fail
+0x0005D328  .rdata   W  HelloOk
+0x0005D338  .rdata   W  Hello
+0x0005D348  .rdata   W  FragmentRelay
+0x0005D368  .rdata   W  TheOtherSideListAck
+0x0005D390  .rdata   W  TheOtherSideListReq
+0x0005D3B8  .rdata   W  RelayInvalid
+0x0005D3D8  .rdata   W  RelayFail
+0x0005D3F0  .rdata   W  Relay
+0x0005D400  .rdata   W  HelloFail
+0x0005D418  .rdata   W  ReportFinishDealing
+0x0005D440  .rdata   W  CancelReservationListFail
+0x0005D478  .rdata   W  CancelReservationListOk
+0x0005D4A8  .rdata   W  CancelReservationList
+0x0005D4D8  .rdata   W  RetrieveReservationListFail
+0x0005D510  .rdata   W  RetrieveReservationListOk
+0x0005D548  .rdata   W  RetrieveReservationList
+0x0005D578  .rdata   W  UpdateStatusToRetryReadyFail
+0x0005D5B8  .rdata   W  UpdateStatusToRetryReadyOk
+0x0005D5F0  .rdata   W  UpdateStatusToRetryReady
+0x0005D630  .rdata   W  UpdateStatusToPostRegistrationSuccessFail
+0x0005D690  .rdata   W  UpdateStatusToPostRegistrationSuccessOk
+0x0005D6E0  .rdata   W  UpdateStatusToPostRegistrationSuccess
+0x0005D730  .rdata   W  UpdateStatusToPostRegistrationFailureFail
+0x0005D790  .rdata   W  UpdateStatusToPostRegistrationFailureOk
+0x0005D7E0  .rdata   W  UpdateStatusToPostRegistrationFailure
+0x0005D830  .rdata   W  UpdateStatusToPawnRemovalSuccessFail
+0x0005D880  .rdata   W  UpdateStatusToPawnRemovalSuccessOk
+0x0005D8D0  .rdata   W  UpdateStatusToPawnRemovalSuccess
+0x0005D920  .rdata   W  UpdateStatusToPawnRemovalFailureFail
+0x0005D970  .rdata   W  UpdateStatusToPawnRemovalFailureOk
+0x0005D9C0  .rdata   W  UpdateStatusToPawnRemovalFailure
+0x0005DA10  .rdata   W  UpdateStatusToReportSuccessFail
+0x0005DA50  .rdata   W  UpdateStatusToReportSuccessOk
+0x0005DA90  .rdata   W  UpdateStatusToReportSuccess
+0x0005DAC8  .rdata   W  RegisterPurchaseFail
+0x0005DAF8  .rdata   W  RegisterPurchaseOk
+0x0005DB20  .rdata   W  RegisterPurchase
+0x0005DB48  .rdata   W  CancelPurchaseReservationFail
+0x0005DB88  .rdata   W  CancelPurchaseReservationOk
+0x0005DBC0  .rdata   W  CancelPurchaseReservation
+0x0005DBF8  .rdata   W  ReservePurchaseFail
+0x0005DC20  .rdata   W  ReservePurchaseOk
+0x0005DC48  .rdata   W  ReservePurchase
+0x0005DC68  .rdata   W  AbandonBidFail
+0x0005DC88  .rdata   W  AbandonBidOk
+0x0005DCA8  .rdata   W  AbandonBid
+0x0005DCC0  .rdata   W  UpdateBidPriceFail
+0x0005DCE8  .rdata   W  UpdateBidPriceOk
+0x0005DD10  .rdata   W  UpdateBidPrice
+0x0005DD30  .rdata   W  RegisterBidFail
+0x0005DD50  .rdata   W  RegisterBidOk
+0x0005DD70  .rdata   W  RegisterBid
+0x0005DD88  .rdata   W  CancelBidReservationFail
+0x0005DDC0  .rdata   W  CancelBidReservationOk
+0x0005DDF0  .rdata   W  CancelBidReservation
+0x0005DE20  .rdata   W  ReserveBidFail
+0x0005DE40  .rdata   W  ReserveBidOk
+0x0005DE60  .rdata   W  ReserveBid
+0x0005DE78  .rdata   W  AbandonSaleFail
+0x0005DE98  .rdata   W  AbandonSaleOk
+0x0005DEB8  .rdata   W  AbandonSale
+0x0005DED0  .rdata   W  UpdateSalePriceFail
+0x0005DEF8  .rdata   W  UpdateSalePriceOk
+0x0005DF20  .rdata   W  UpdateSalePrice
+0x0005DF40  .rdata   W  RegisterSaleFail
+0x0005DF68  .rdata   W  RegisterSaleOk
+0x0005DF88  .rdata   W  RegisterSale
+0x0005DFA8  .rdata   W  CancelSaleReservationFail
+0x0005DFE0  .rdata   W  CancelSaleReservationOk
+0x0005E010  .rdata   W  CancelSaleReservation
+0x0005E040  .rdata   W  ReserveSaleFail
+0x0005E060  .rdata   W  ReserveSaleOk
+0x0005E080  .rdata   W  ReserveSale
+0x0005E098  .rdata   W  RetrieveBidRankStatusFail
+0x0005E0D0  .rdata   W  RetrieveBidRankStatusOk
+0x0005E100  .rdata   W  RetrieveBidRankStatus
+0x0005E130  .rdata   W  RetrieveBidListFail
+0x0005E158  .rdata   W  RetrieveBidListOk
+0x0005E180  .rdata   W  RetrieveBidList
+0x0005E1A0  .rdata   W  RetrieveSaleListFail
+0x0005E1D0  .rdata   W  RetrieveSaleListOk
+0x0005E1F8  .rdata   W  RetrieveSaleList
+0x0005E220  .rdata   W  RetrieveInstantSaleItemLowestPriceFail
+0x0005E270  .rdata   W  RetrieveInstantSaleItemLowestPriceOk
+0x0005E2C0  .rdata   W  RetrieveInstantSaleItemLowestPrice
+0x0005E308  .rdata   W  SearchItemFail
+0x0005E328  .rdata   W  SearchItemOk
+0x0005E348  .rdata   W  SearchItem
+0x0005E360  .rdata   W  RegisterPostFail
+0x0005E388  .rdata   W  RegisterPostOk
+0x0005E3A8  .rdata   W  RegisterPost
+0x0005E3D0  .rdata   W  == CRASH == [ref obj], destructring with not zero reference count, this:0x%p, ref:%d, tag:0x%08x
+0x0005E4A0  .rdata   W  E:\DailyBuild01\MarketAgent-GARENA-0.0.210\depot\Branch\210GRN\Program\Server\BloodLib\include\RefCntObject.h
+0x0005E580  .rdata   W  [objpool], initialize fail; already initialized
+0x0005E5E0  .rdata   W  ..\Shared\ObjectPool.cpp
+0x0005E620  .rdata   W  [objpool], initialized, obj-size:%d, initial-capacity:%d
+0x0005E6A0  .rdata   W  [objpool], finalized, obj-size:%d, total-count:%d, object-count:%d
+0x0005E730  .rdata   W  [objpool], checkin failed; null memory
+0x0005E780  .rdata   W  == CRASH == object memory overrun occurs, node:%p, checkout-file:%s, checkout-line:%d, checkout-time:%I64d, checkin-file:%s, checkin-line:%d
+0x0005E8A0  .rdata   W  [objpool], objpool timer stopped, uptime:%I64d
+0x0005E900  .rdata   W  == CRASH == [objpool], objpool timer already started
+0x0005E970  .rdata   W  [objpool], objpool timer start, resolution:%d
+0x0005E9D0  .rdata   W  [objpool], objpool added to timer, id:%I64d
+0x0005EA28  .rdata   A  vector<T> too long
+0x0005EA40  .rdata   W  e:\dailybuild01\marketagent-garena-0.0.210\depot\branch\210grn\program\server\bloodlib\include\StlMemory.h
+0x0005EBE0  .rdata   W  e:\dailybuild01\marketagent-garena-0.0.210\depot\branch\210grn\program\server\bloodlib\include\RefCntObject.h
+0x0005ECC0  .rdata   W  == CRASH == [ref obj], DO NOT USE DELETE on RefCntObject, file:%s, line:%d
+0x0005ED60  .rdata   W  == CRASH == [ref obj], cannot add reference count, this:0x%p, ref:%d, tag:0x%08x, file:%s, line:%d
+0x0005EE30  .rdata   W  == CRASH == [ref obj], cannot remove reference count, this:0x%p, ref:%d, tag:0x%08x, file:%s, line:%d
+0x0005EF00  .rdata   W  ..\Shared\ThreadFreePacketPump.cpp
+0x0005EF50  .rdata   W  == CRASH == [packet-pump], 0x%016I64X, invalid parameter, session:0x%p, handler:0x%p
+0x0005F000  .rdata   W  == CRASH == [packet-pump], 0x%016I64X, invalid parameter, session:0x%p, packet:0x%p, handler:0x%p
+0x0005F0D0  .rdata   W  [packet-pump], handle start, %I64u, session:0x%016I64X, command:%d
+0x0005F160  .rdata   W  [packet-pump], handle end, %I64u, session:0x%016I64X, command:%d
+0x0005F1F0  .rdata   W  == CRASH == [packet-pump], 0x%016I64X, invalid parameter, session:0x%p, fpc:0x%p, handler:0x%p
+0x0005F2B0  .rdata   W  [packet-pump], pump packet fail; init pump fail, event-id:%u, iocp:%I64u, session:0x%016I64X, cmd:%d
+0x0005F380  .rdata   W  [packet-pump], post, %I64u
+0x0005F3C0  .rdata   W  [packet-pump], post packet pump fail; switch to dedicated thread handing, event-id:%u, iocp:%I64u, session:0x%016I64X, cmd:%d
+0x0005F4C0  .rdata   W  [packet-pump], concatenate fragment packet fail, event-id:%u, iocp:%I64u, session:0x%016I64X, cmd:%d
+0x0005F590  .rdata   W  [packet-pump], fragment packet concatenater copy fail, event-id:%u, iocp:%I64u, session:0x%016I64X, cmd:%d
+0x0005F670  .rdata   W  [packet-pump], pump fragment packet fail; init pump fail, event-id:%u, iocp:%I64u, session:0x%016I64X, cmd:%d
+0x0005F750  .rdata   W  [packet-pump], post fragment packet pump fail; switch to dedicated thread handing, event-id:%u, iocp:%I64u, session:0x%016I64X, cmd:%d
+0x0005F860  .rdata   W  == CRASH == [packet-pump], invalid parameter, event-id:%u, iocp:%I64u, session:0x%p, packet:0x%p, cmd:%d, offset:%d, PH:0x%p, fragmentPH:0x%p
+0x0005F980  .rdata   W  == CRASH == [packet-pump], invalid parameter, event-id:%u, iocp:%I64u, session:0x%p, packet:0x%p, cmd:%d, offset:%d, PH:0x%p, fragmentFlags:0x%p
+0x0005FB50  .rdata   W  [time-based-id-generator], generate id fail, not initialized
+0x0005FBD0  .rdata   W  ..\Shared\TimeBaseIDGenerator.cpp
+0x0005FC20  .rdata   W  [time-based-id-generator], id overflow, sleep:%d(msec), id:0x%016I64X, time:0x%016I64X
+0x0005FCD0  .rdata   W  [tranjob],0x%016I64X, %d(%s), %d,try to transit invalid state, to:%d
+0x0005FD60  .rdata   W  ..\Shared\TransactionJob.cpp
+0x0005FDA0  .rdata   W  [tranjob],0x%016I64X, %d(%s), %d,try to transit unknown state, to:%d
+0x0005FE30  .rdata   W  [tranjob],0x%016I64X, %d(%s), %d,try to roll back state, from:%d(%s), to:%d(%s)
+0x0005FED0  .rdata   W  [tranjob],0x%016I64X, %d(%s), %d,transit, from:%d(%s), to:%d(%s)
+0x0005FF60  .rdata   W  [tranjob], start reporter fail; invalid parameter
+0x0005FFD0  .rdata   W  [tranjob], start reporter fail; add timer fail
+0x00060030  .rdata   W  == CRASH == [tranjob], try to handle not stated reporter
+0x000600B0  .rdata   W  [tranjob], remain job count, count:%d
+0x00060100  .rdata   W  [tranjob], reporter finished
+0x00060140  .rdata   W  [tranjob], start next reporter fail; add timer fail
+0x000601B0  .rdata   W  == CRASH == [tranjob], register transaction job fail; null parameter
+0x00060240  .rdata   W  [tranjob], job deregistered, id:0x%016I64X
+0x000602A0  .rdata   W  == CRASH == [tranjob], invalid parameter, job:%p, event:%p
+0x00060320  .rdata   W  == CRASH == [tranjob],cannot setup transaction log,already initialized
+0x000603B0  .rdata   W  [tranjob],cannot setup transaction log,invalid parameter
+0x00060430  .rdata   W  %s(%04d%02d%02d-%02d%02d%02d,%05d)
+0x00060480  .rdata   W  [tranjob],cannot setup transaction log,make file name fail
+0x00060500  .rdata   W  [tranjob],cannot setup transaction log,make directory fail
+0x00060580  .rdata   W  [tranjob],setup transaction log
+0x000605C0  .rdata   W  %04d/%02d/%02d-%02d:%02d:%02d,
+0x00060610  .rdata   W  == CRASH == [tranjob],write transaction log fail,fail to translate unicode to mbcs after buffer growing,error-code:%d
+0x00060700  .rdata   W  == CRASH == [tranjob],write transaction log fail,fail to translate unicode to mbcs,error-code:%d
+0x000607D0  .rdata   W  [tranjob],write transaction log fail
+0x00060820  .rdata   W  [tranjob],write transaction log exception,incomplete write,req:%d,written:%d
+0x000608C0  .rdata   W  %s\%s.%04d%02d%02d-%02d%02d%02d.%s
+0x00060908  .rdata   W  %s\%s.%04d%02d%02d-%02d.%s
+0x00060940  .rdata   W  %s\%s.%04d%02d%02d.%s
+0x00060970  .rdata   W  == CRASH == [tranjob],undefined split-period,split-period:%d
+0x000609F0  .rdata   W  [tranjob],retrieve current file fail,make directory fail,error:%d
+0x00060A80  .rdata   W  [tranjob],retrieve current file fail,create file fail,error:%d
+0x00060B00  .rdata   A  invalid map/set<T> iterator
+0x00060B20  .rdata   A  map/set<T> too long
+0x00060C18  .rdata   W  gamed-list.config.xml
+0x00060C48  .rdata   W  marketA
+0x00060C58  .rdata   W  MarketAgent
+0x00060C70  .rdata   W  BnS MarketA
+0x00060C88  .rdata   W  Blade&Soul Market Agent
+0x00065D91  .rdata   A   iciNWq
+0x00065DEB  .rdata   A  x`\`U
+0x00065EA2  .rdata   A  Qjh/T
+0x00065F3A  .rdata   A  \^c$j
+0x00066161  .rdata   A  pzKD)
+0x00066187  .rdata   A  ilRdV
+0x00066293  .rdata   A  U$qk.
+0x000663EE  .rdata   A  Ze2Zh@
+0x000664ED  .rdata   A  ;"lY7
+0x0006653A  .rdata   A  _g@Cg
+0x0006660C  .rdata   A  B*k@5
+0x00066632  .rdata   A  n:2C[
+0x000666BF  .rdata   A  A4x{%`
+0x00066744  .rdata   A  7,gm;
+0x00066781  .rdata   A  .97yY
+0x00066792  .rdata   A  Bh;+j
+0x000667E9  .rdata   A  {x`M`
+0x00066819  .rdata   A  BFUa.X
+0x00066851  .rdata   A  YnFpW
+0x0006687A  .rdata   A  -f3F2
+0x00066A75  .rdata   A  W;()f
+0x00066A82  .rdata   A  _xU`u
+0x00066D1B  .rdata   A  w``u N
+0x000678D0  .rdata   W  == CRASH == [agent], generate id fail
+0x00067920  .rdata   W  MarketAgent\MarketAgent.cpp
+0x00067958  .rdata   W  packet economycommon %d.0
+0x00067990  .rdata   W  packet postoffice %d.0
+0x000679C0  .rdata   W  packet marketdealer %d.0
+0x000679F8  .rdata   W  packet marketreader %d.0
+0x00067A30  .rdata   W  packet marketagent %d.0
+0x00067A68  .rdata   W  packet marketservice %d.0
+0x00067AA0  .rdata   W  packet cachegate %d.0
+0x00067AD0  .rdata   W  packet cacheeconomy %d.0
+0x00067B10  .rdata   W  packet marketsearchservice %d.0
+0x00067B58  .rdata   W  packet proxyservice %d.0
+0x00067B98  .rdata   W  lib xmlreader %s.0
+0x00067BC0  .rdata   W  [agent], unknown event object id, id: %d, object: %p
+0x00067C40  .rdata   W  [agent], initialize service mode fail, servicemode:%d
+0x00067CB0  .rdata   W  [agent], initialize job-id generator fail
+0x00067D10  .rdata   W  [agent], initial job-id seed value: 0x%016I64X
+0x00067D70  .rdata   W  [agent], failed to initialize proxy auth manager
+0x00067DE0  .rdata   W  [agent], failed to initialize proxy transaction manager
+0x00067E50  .rdata   W  [agent], failed to initialize network.
+0x00067EA0  .rdata   W  [agent], failed to make world config file path, configPath:%s, configFileName:%s
+0x00067F50  .rdata   W  [agent], setup world list fail, worldConfigFileName:%s
+0x00067FC0  .rdata   W  [agent], failed to open cachegate channel port
+0x00068020  .rdata   W  [agent], init cachegate channel fail
+0x00068070  .rdata   W  [agent], init cachegate channel ok
+0x000680C0  .rdata   W  [agent], failed to open postoffice channel port
+0x00068120  .rdata   W  [agent], init postoffice channel fail
+0x00068170  .rdata   W  [agent], init postoffice channel ok
+0x000681C0  .rdata   W  [agent], failed to open marketdealer channel port
+0x00068230  .rdata   W  [agent], init marketdealer channel fail
+0x00068280  .rdata   W  [agent], init marketdealer channel ok
+0x000682D0  .rdata   W  [agent], open world port fail
+0x00068310  .rdata   W  [agent], open world port ok
+0x00068350  .rdata   W  [agent], failed to open marketreader channel port
+0x000683C0  .rdata   W  [agent], init marketreader channel fail
+0x00068410  .rdata   W  [agent], init marketreader channel ok
+0x00068460  .rdata   W  [agent], open proxy port fail
+0x000684A0  .rdata   W  [agent], open proxy port ok
+0x000684D8  .rdata   W  [agent], network initialized
+0x00068518  .rdata   W  Blade&Soul Market Agent %s
+0x00068550  .rdata   W  Blade&Soul Market Dealer Agent %s
+0x000685A0  .rdata   W  Blade&Soul Market Reader Agent %s
+0x000685E8  .rdata   W  [agent], ready
+0x00068608  .rdata   W  [agent], shutdown
+0x00068630  .rdata   W  [agent], reload fail; fail to make world config file path, configPath:%s, configFileName:%s
+0x000686F0  .rdata   W  [agent], reload fail; setup world list fail, worldConfigFileName:%s
+0x00068778  .rdata   W  [agent], reload ok
+0x000687A0  .rdata   W  [agent], report transaction job success
+0x000687F0  .rdata   W  [agent], report transaction job finished abnormally...
+0x00068860  .rdata   W  [agent], there is no remain job. u may SHUTDOWN SAFELY
+0x000688D0  .rdata   W  [agent], there are %d remain job. u may SHUTDOWN UNSAFELY or retry COOLDOWN
+0x00068968  .rdata   W  [agent], already cooldown
+0x000689A0  .rdata   W  [agent], cooldown
+0x000689D0  .rdata   W  [agent], waiting remain transaction job
+0x00068A20  .rdata   W  [agent], waiting remain transaction job fail
+0x00068D20  .rdata   W  path
+0x00068D30  .rdata   W  127.0.0.1
+0x00068D48  .rdata   W  dump-type
+0x00068D60  .rdata   W  agent-id
+0x00068D78  .rdata   W  marketreader-port
+0x00068DA0  .rdata   W  marketreader-address
+0x00068DD0  .rdata   W  marketreader-wid
+0x00068DF8  .rdata   W  marketdealer-port
+0x00068E20  .rdata   W  marketdealer-address
+0x00068E50  .rdata   W  marketdealer-wid
+0x00068E78  .rdata   W  cachegate-port
+0x00068E98  .rdata   W  cachegate-address
+0x00068EC0  .rdata   W  cachegate-wid
+0x00068EE0  .rdata   W  postoffice-port
+0x00068F00  .rdata   W  postoffice-address
+0x00068F28  .rdata   W  postoffice-wid
+0x00068F48  .rdata   W  service-mode
+0x00068F68  .rdata   W  proxy-port
+0x00068F80  .rdata   W  proxy-enable
+0x00068FA0  .rdata   W  world-port
+0x00068FB8  .rdata   W  manage-port
+0x00068FD0  .rdata   W  internal-port
+0x00068FF0  .rdata   W  transaction-hash-count
+0x00069020  .rdata   W  transaction-timeout
+0x00069048  .rdata   W  max-proxy-session-count
+0x00069078  .rdata   W  max-world-session-count
+0x000690A8  .rdata   W  worker-thread
+0x000690C8  .rdata   W  transaction-log-path
+0x000690F8  .rdata   W  config-path
+0x00069110  .rdata   W  log-path
+0x00069128  .rdata   W  root-path
+0x00069140  .rdata   W  marketagent.config.xml
+0x00069170  .rdata   W  marketagent predefined agent id
+0x000691B0  .rdata   W  agent configuration
+0x000691D8  .rdata   W  marketreader port
+0x00069200  .rdata   W  marketreader address
+0x00069230  .rdata   W  marketreader world id
+0x00069260  .rdata   W  marketreader network configuration
+0x000692A8  .rdata   W  marketdealer port
+0x000692D0  .rdata   W  marketdealer address
+0x00069300  .rdata   W  marketdealer world id
+0x00069330  .rdata   W  marketdealer network configuration
+0x00069378  .rdata   W  cachegate port
+0x00069398  .rdata   W  cachegate address
+0x000693C0  .rdata   W  cachegate world id
+0x000693F0  .rdata   W  cachegate network configuration
+0x00069430  .rdata   W  postoffice port
+0x00069450  .rdata   W  postoffice address
+0x00069478  .rdata   W  postoffice world id
+0x000694A0  .rdata   W  postoffice network configuration
+0x000694E8  .rdata   W  proxy search service port
+0x00069520  .rdata   W  proxy session enable
+0x00069550  .rdata   W  service port
+0x00069570  .rdata   W  manage port
+0x00069588  .rdata   W  internal port
+0x000695B0  .rdata   W  marketagent network configuration
+0x000695F8  .rdata   W  1: only dealer, 2: only reader
+0x00069640  .rdata   W  0: no dump, 1: minimal dump(default), 2: full dump
+0x000696B0  .rdata   W  transaction hash count. 1 : default
+0x00069700  .rdata   W  transaction timeout(msec). 0 means no timeout on transactoin
+0x00069780  .rdata   W  0 is default
+0x000697A0  .rdata   W  0 is system recommend
+0x000697D0  .rdata   W  system configuration
+0x00069800  .rdata   W  fully qualified transaction log directory
+0x00069858  .rdata   W  full config path
+0x00069880  .rdata   W  full log path
+0x000698A0  .rdata   W  full root path
+0x000698C0  .rdata   W  marketagent config
+0x000698F0  .rdata   W  ABANDON_BID
+0x00069908  .rdata   W  START
+0x00069918  .rdata   W  Source\AbandonBidJob.cpp
+0x00069950  .rdata   W  0x%016I64X,%d,%d,%d,
+0x00069980  .rdata   W  [tranjob],0x%016I64X, %d(%s), %d,unhandled event occurs, event:0x%.8X
+0x00069A10  .rdata   W  == CRASH == [tranjob],0x%016I64X, %d(%s), %d,check param fail; request world is null
+0x00069AC0  .rdata   W  [tranjob],0x%016I64X, %d(%s), %d,send fail, to:marketdealer(%d), cmd:%d
+0x00069B50  .rdata   W  [tranjob],0x%016I64X, %d(%s), %d,send, to:world(%I64d), cmd:%d
+0x00069BD0  .rdata   W  [tranjob],0x%016I64X, %d(%s), %d,send fail, to:world(%I64d), cmd:%d
+0x00069C60  .rdata   W  [tranjob],0x%016I64X, %d(%s), %d,send, to:marketdealer(%d), cmd:%d
+0x00069CF0  .rdata   W  [tranjob],0x%016I64X, %d(%s), %d,abandon bid ok
+0x00069D50  .rdata   W  [tranjob],0x%016I64X, %d(%s), %d,get, sale-id:0x%.16I64X, bid-id:0x%.16I64X
+0x00069DF0  .rdata   W  [tranjob],0x%016I64X, %d(%s), %d,abandon bid fail
+0x00069E60  .rdata   W  [tranjob],0x%016I64X, %d(%s), %d,get, abandon bid fail reason:%d
+0x00069EF0  .rdata   W  [tranjob],0x%016I64X, %d(%s), %d,send fail, to:world(%I64d), cmd:%d, reason:%d
+0x00069F90  .rdata   W  0x%016I64X,%d,%d,%d,reason=%d
+0x00069FD0  .rdata   W  [tranjob],0x%016I64X, %d(%s), %d,send, to:world(%I64d), cmd:%d, reason:%d
+0x0006A070  .rdata   W  [tranjob],0x%016I64X, %d(%s), %d,abandon bid timeout
+0x0006A0E0  .rdata   W  0x%016I64X,%d,%d,%d,timeout
+0x0006A120  .rdata   W  [tranjob],0x%016I64X, %d(%s), %d,get, abandon bid data
+0x0006A210  .rdata   W  ABANDON_SALE
+0x0006A230  .rdata   W  Source\AbandonSaleJob.cpp
+0x0006A270  .rdata   W  0x%016I64X,%d,%d,%d,game-tid=0x%016I64X
+0x0006A2C0  .rdata   W  [tranjob],0x%016I64X, %d(%s), %d,abandon sale ok
+0x0006A330  .rdata   W  [tranjob],0x%016I64X, %d(%s), %d,get, sale-id:0x%.16I64X
+0x0006A3B0  .rdata   W  [tranjob],0x%016I64X, %d(%s), %d,abandon sale fail
+0x0006A420  .rdata   W  [tranjob],0x%016I64X, %d(%s), %d,get, abandon sale fail reason:%d
+0x0006A4B0  .rdata   W  [tranjob],0x%016I64X, %d(%s), %d,abandon sale timeout
+0x0006A520  .rdata   W  [tranjob],0x%016I64X, %d(%s), %d,get, abandon sale data
+0x0006A5C0  .rdata   W  [channel], 0x%.16I64X, %I64d, invalid call
+0x0006A620  .rdata   W  Source\CacheEconomyPacketHandler.cpp
+0x0006A670  .rdata   A  hhhqhqhhhqEh
+0x0006A680  .rdata   W  [channel], 0x%.16I64X, %I64d, decompose fail, e-cmd:%d, e-from:%d, e-to:%d, e-tid:0x%.16I64X, reason:%d, req-cmd:%d
+0x0006A770  .rdata   W  [channel], 0x%.16I64X, %I64d, recv, e-cmd:%d, e-from:%d, e-to:%d, e-tid:0x%.16I64X, reason:%d, req-cmd:%d
+0x0006A850  .rdata   W  [channel], 0x%.16I64X, %I64d, no such job, job-id:0x%.16I64X
+0x0006A8D0  .rdata   W  == CRASH == [channel], 0x%.16I64X, %I64d, unhandled cacheeconomy fail occurs, req-cmd:%d
+0x0006A988  .rdata   A  hhhqhqhhhq
+0x0006A9A0  .rdata   W  [channel], 0x%.16I64X, %I64d, decompose fail, e-cmd:%d, e-from:%d, e-to:%d, e-tid:0x%.16I64X
+0x0006AA60  .rdata   W  [channel], 0x%.16I64X, %I64d, recv, e-cmd:%d, e-from:%d, e-to:%d, e-tid:0x%.16I64X
+0x0006AB08  .rdata   A  hhhqhqhhhqE
+0x0006AB20  .rdata   W  [channel], 0x%.16I64X, %I64d, decompose fail, e-cmd:%d, e-from:%d, e-to:%d, e-tid:0x%.16I64X, reason:%d
+0x0006ABF0  .rdata   W  [channel], 0x%.16I64X, %I64d, recv, e-cmd:%d, e-from:%d, e-to:%d, e-tid:0x%.16I64X, reason:%d
+0x0006ACB0  .rdata   W  [tranjob],0x%016I64X, %d(%s), %d,recv, e-cmd:%d, e-from:%d, e-to:%d, e-tid:0x%.16I64X, reason:%d
+0x0006AD78  .rdata   A  hhhqhqhhhqqq
+0x0006AD90  .rdata   W  [channel], 0x%.16I64X, %I64d, decompose fail, e-cmd:%d, e-from:%d, e-to:%d, e-tid:0x%.16I64X, tid:0x%.16I64X, pcdbid:0x%.16I64X
+0x0006AE90  .rdata   W  [channel], 0x%.16I64X, %I64d, recv, e-cmd:%d, e-from:%d, e-to:%d, e-tid:0x%.16I64X, tid:0x%.16I64X, pcdbid:0x%.16I64X
+0x0006AF80  .rdata   W  [tranjob],0x%016I64X, %d(%s), %d,recv, e-cmd:%d, e-from:%d, e-to:%d, e-tid:0x%.16I64X, tid:0x%.16I64X, pcdbid:0x%.16I64X
+0x0006B078  .rdata   A  hhhqhqhhhqqE
+0x0006B090  .rdata   W  [channel], 0x%.16I64X, %I64d, decompose fail, e-cmd:%d, e-from:%d, e-to:%d, e-tid:0x%.16I64X, tid:0x%.16I64X, reason:%d
+0x0006B180  .rdata   W  [channel], 0x%.16I64X, %I64d, recv, e-cmd:%d, e-from:%d, e-to:%d, e-tid:0x%.16I64X, tid:0x%.16I64X, reason:%d
+0x0006B260  .rdata   W  [tranjob],0x%016I64X, %d(%s), %d,recv, e-cmd:%d, e-from:%d, e-to:%d, e-tid:0x%.16I64X, tid:0x%.16I64X, reason:%d
+0x0006B348  .rdata   A  hhhqhqhhhqq
+0x0006B360  .rdata   W  [tranjob],0x%016I64X, %d(%s), %d,recv, e-cmd:%d, e-from:%d, e-to:%d, e-tid:0x%.16I64X
+0x0006B410  .rdata   W  [channel], 0x%.16I64X, %I64d, decompose fail, e-cmd:%d, e-from:%d, e-to:%d, e-tid:0x%.16I64X, receipt-id:0x%.16I64X
+0x0006B500  .rdata   W  [channel], 0x%.16I64X, %I64d, recv, e-cmd:%d, e-from:%d, e-to:%d, e-tid:0x%.16I64X, receipt-id:0x%.16I64X
+0x0006B5E0  .rdata   W  [tranjob],0x%016I64X, %d(%s), %d,recv, e-cmd:%d, e-from:%d, e-to:%d, e-tid:0x%.16I64X, receipt-id:0x%.16I64X
+0x0006B6C0  .rdata   W  not support packet command
+0x0006B740  .rdata   W  E:\DailyBuild01\MarketAgent-GARENA-0.0.210\depot\Branch\210GRN\Program\Server\BloodLib\include\Channel.h
+0x0006B820  .rdata   W  cache-gate disconnected %d(%s:%d)
+0x0006B868  .rdata   W  make hello event fail
+0x0006B898  .rdata   W  Source\CacheGateChannel.cpp
+0x0006B8D0  .rdata   W  make session fail
+0x0006B8F8  .rdata   W  wait hello event fail
+0x0006B928  .rdata   W  service not available
+0x0006B954  .rdata   A  hhhqhq
+0x0006B970  .rdata   W  [channel], 0x%.16I64X, %I64d, send, cmd:%d
+0x0006B9D0  .rdata   W  [channel], 0x%.16I64X, %I64d, send fail, not connected, cmd:%d
+0x0006BA50  .rdata   W  [channel], 0x%.16I64X, %I64d, send fail, compose fail, cmd:%d
+0x0006BAD0  .rdata   A  hhhqhqqcq
+0x0006BAE0  .rdata   W  == CRASH == [channel], 0x%.16I64X, %I64d, accept, invalid call
+0x0006BB60  .rdata   W  [channel], 0x%.16I64X, %I64d, connect without channel
+0x0006BBD0  .rdata   W  [channel], 0x%.16I64X, %I64d, connect
+0x0006BC20  .rdata   W  [channel], 0x%.16I64X, %I64d, reconnect
+0x0006BC70  .rdata   W  [channel], 0x%.16I64X, %I64d, close
+0x0006BCC0  .rdata   W  [channel], 0x%.16I64X, %I64d, disable service
+0x0006BD20  .rdata   W  [channel], 0x%.16I64X, %I64d, try reconnect
+0x0006BD80  .rdata   W  [channel], 0x%.16I64X, %I64d, handle fail, no such cmd, cmd:%d
+0x0006BE00  .rdata   W  == CRASH == [channel], 0x%.16I64X, %I64d, invalid cmd, cmd:%d
+0x0006BE80  .rdata   W  Source\CacheGatePacketHandler.cpp
+0x0006BED0  .rdata   W  [channel], 0x%.16I64X, %I64d, enable service
+0x0006BF30  .rdata   W  [channel], 0x%.16I64X, %I64d, hello fail, reason:%d
+0x0006BFA0  .rdata   W  [channel], 0x%.16I64X, %I64d, decompose fail, r-cmd:%d, r-from:%d, r-to:%d, r-tid:0x%.16I64X, r-hint:%d, r-reserved:0x%I64d, e-cmd:%d, e-from:%d, e-to:%d, e-tid:0x%.16I64X
+0x0006C100  .rdata   W  [channel], 0x%.16I64X, %I64d, recv, r-cmd:%d, r-from:%d, r-to:%d, r-tid:0x%.16I64X, r-hint:%d, r-reserved:0x%I64d, e-cmd:%d, e-from:%d, e-to:%d, e-tid:0x%.16I64X
+0x0006C250  .rdata   W  == CRASH == [channel], 0x%.16I64X, %I64d, wrong destination, r-cmd:%d, r-from:%d, r-to:%d, r-tid:0x%.16I64X, r-hint:%d, r-reserved:0x%I64d, e-cmd:%d, e-from:%d, e-to:%d, e-tid:0x%.16I64X
+0x0006C3D0  .rdata   W  [channel], 0x%.16I64X, %I64d, handle start, e-cmd:%d
+0x0006C440  .rdata   W  [channel], 0x%.16I64X, %I64d, handle end, e-cmd:%d
+0x0006C4B0  .rdata   W  [channel], 0x%.16I64X, %I64d, handle fail, no such e-cmd, e-cmd:%d
+0x0006C538  .rdata   A  hihhqhqhhhq
+0x0006C548  .rdata   A  hhhqhqE
+0x0006C54E  .rdata   W  E[channel], 0x%.16I64X, %I64d, decompose fail, r-cmd:%d, r-from:%d, r-to:%d, r-tid:0x%.16I64X, r-hint:%d, r-reserved:0x%I64d, reason:%d
+0x0006C660  .rdata   W  [channel], 0x%.16I64X, %I64d, recv, r-cmd:%d, r-from:%d, r-to:%d, r-tid:0x%.16I64X, r-hint:%d, r-reserved:0x%I64d, reason:%d
+0x0006C760  .rdata   W  [channel], 0x%.16I64X, %I64d, find job failed; no such job, job-id:0x%.16I64X
+0x0006C800  .rdata   W  [tranjob],0x%016I64X, %d(%s), %d,recv, r-cmd:%d, r-from:%d, r-to:%d, r-tid:0x%.16I64X, r-hint:%d, r-reserved:0x%I64d, reason:%d
+0x0006C900  .rdata   W  [tranjob],0x%016I64X, %d(%s), %d,relay fail unhandled, r-hint:%d
+0x0006C990  .rdata   W  [channel], 0x%.16I64X, %I64d, not support
+0x0006C9F0  .rdata   W  [channel], 0x%.16I64X, %I64d, not supprot
+0x0006CA48  .rdata   W  CANCEL_BID_RESERVATION
+0x0006CA80  .rdata   W  Source\CancelBidReservationJob.cpp
+0x0006CAD0  .rdata   W  [tranjob],0x%016I64X, %d(%s), %d,evnet is null
+0x0006CB30  .rdata   W  [tranjob],0x%016I64X, %d(%s), %d,check event id fail
+0x0006CBA0  .rdata   W  [tranjob],0x%016I64X, %d(%s), %d,get, reason:%d
+0x0006CC00  .rdata   W  [tranjob],0x%016I64X, %d(%s), %d,get, cancellation data
+0x0006CCA0  .rdata   W  CANCEL_PURCHASE_RESERVATION
+0x0006CCE0  .rdata   W  Source\CancelPurchaseReservationJob.cpp
+0x0006CD60  .rdata   W  CANCEL_SALE_RESERVATION
+0x0006CD90  .rdata   W  Source\CancelSaleReservationJob.cpp
+0x0006CE08  .rdata   W  COMPLETE_AUCTION
+0x0006CE30  .rdata   W  UPDATE_REGISTER_POST_RESULT
+0x0006CE68  .rdata   W  REGISTER_POST
+0x0006CE88  .rdata   W  UPDATE_REMOVE_PAWN_RESULT
+0x0006CEC0  .rdata   W  REMOVE_PAWN
+0x0006CED8  .rdata   W  UPDATE_REPORT_SUCCESS
+0x0006CF08  .rdata   W  ACK_FAIL
+0x0006CF20  .rdata   W  RLY_FAIL
+0x0006CF38  .rdata   W  HND_FAIL
+0x0006CF58  .rdata   W  Source\CompleteAuctionJob.cpp
+0x0006CFA0  .rdata   W  [tranjob],0x%016I64X, %d(%s), %d,check param fail
+0x0006D010  .rdata   W  [tranjob],0x%016I64X, %d(%s), %d,check param ok
+0x0006D070  .rdata   W  0x%016I64X,%d,%d,%d,delivery-id=0x%016I64X, sale-id=0x%016I64X
+0x0006D0F0  .rdata   W  [tranjob],0x%016I64X, %d(%s), %d,update state to 'report success' ok
+0x0006D180  .rdata   W  [tranjob],0x%016I64X, %d(%s), %d,update status to 'report success' fail, reason:%d
+0x0006D230  .rdata   W  [tranjob],0x%016I64X, %d(%s), %d,update status to 'report success' timeout
+0x0006D2D0  .rdata   W  [tranjob],0x%016I64X, %d(%s), %d,remove pawn already tried
+0x0006D350  .rdata   W  [tranjob],0x%016I64X, %d(%s), %d,send fail, to:cache(%d), cmd:%d
+0x0006D3E0  .rdata   W  [tranjob],0x%016I64X, %d(%s), %d,send, to:cache(%d), cmd:%d
+0x0006D460  .rdata   W  [tranjob],0x%016I64X, %d(%s), %d,remove pawn ok
+0x0006D4C0  .rdata   W  [tranjob],0x%016I64X, %d(%s), %d,remove pawn fail, fail-type:%s, reason:%d
+0x0006D560  .rdata   W  0x%016I64X,%d,%d,%d,fail-type=%s;reason=%d
+0x0006D5C0  .rdata   W  [tranjob],0x%016I64X, %d(%s), %d,remove pawn timeout
+0x0006D630  .rdata   W  [tranjob],0x%016I64X, %d(%s), %d,invalid remove pawn result, result:%d
+0x0006D6C0  .rdata   W  [tranjob],0x%016I64X, %d(%s), %d,update auction state as 'pawn removed' ok
+0x0006D760  .rdata   W  [tranjob],0x%016I64X, %d(%s), %d,update auction state as 'pawn removed' fail, reason:%d
+0x0006D810  .rdata   W  [tranjob],0x%016I64X, %d(%s), %d,update auction state as 'pawn removed' timeout
+0x0006D8B0  .rdata   W  [tranjob],0x%016I64X, %d(%s), %d,update auction state as 'pawn not removed' ok
+0x0006D950  .rdata   W  [tranjob],0x%016I64X, %d(%s), %d,update auction state as 'pawn not removed' fail, reason:%d
+0x0006DA10  .rdata   W  [tranjob],0x%016I64X, %d(%s), %d,update auction state as 'pawn not removed' timeout
+0x0006DAC0  .rdata   W  [tranjob],0x%016I64X, %d(%s), %d,register post already tried
+0x0006DB40  .rdata   W  [tranjob],0x%016I64X, %d(%s), %d,send fail, to:post-office(%d), cmd:%d
+0x0006DBD0  .rdata   W  [tranjob],0x%016I64X, %d(%s), %d,send, to:post-office(%d), cmd:%d
+0x0006DC60  .rdata   W  [tranjob],0x%016I64X, %d(%s), %d,register post ok, receipt-id:0x%.16I64X
+0x0006DD00  .rdata   W  0x%016I64X,%d,%d,%d,receipt-id=0x%016I64X
+0x0006DD60  .rdata   W  [tranjob],0x%016I64X, %d(%s), %d,register post fail, receipt-id:0x%.16I64X, reason:%d
+0x0006DE10  .rdata   W  0x%016I64X,%d,%d,%d,receipt-id=0x%016I64X, reason=%d
+0x0006DE80  .rdata   W  [tranjob],0x%016I64X, %d(%s), %d,register post timeout
+0x0006DEF0  .rdata   W  [tranjob],0x%016I64X, %d(%s), %d,invalid register post result, result:%d
+0x0006DF90  .rdata   W  [tranjob],0x%016I64X, %d(%s), %d,update auction state as 'post registered' ok
+0x0006E030  .rdata   W  [tranjob],0x%016I64X, %d(%s), %d,update auction state as 'post registered' fail, reason:%d
+0x0006E0F0  .rdata   W  [tranjob],0x%016I64X, %d(%s), %d,update auction state as 'post registered' timeout
+0x0006E1A0  .rdata   W  [tranjob],0x%016I64X, %d(%s), %d,update auction state as 'post not registered' ok
+0x0006E250  .rdata   W  [tranjob],0x%016I64X, %d(%s), %d,update auction state as 'post not registered' fail, reason:%d
+0x0006E310  .rdata   W  [tranjob],0x%016I64X, %d(%s), %d,update auction state as 'post not registered' timeout
+0x0006E3C0  .rdata   W  [tranjob],0x%016I64X, %d(%s), %d,update auction state as 'retry ready' ok
+0x0006E460  .rdata   W  [tranjob],0x%016I64X, %d(%s), %d,update auction state as 'retry ready' fail, reason:%d
+0x0006E510  .rdata   W  [tranjob],0x%016I64X, %d(%s), %d,update auction state as 'retry ready' timeout
+0x0006E5B0  .rdata   W  [tranjob],0x%016I64X, %d(%s), %d,get, auction completion data
+0x0006E670  .rdata   W  [channel], 0x%.16I64X, %I64d, not authed session
+0x0006E6E0  .rdata   W  Source\MarketAgentPacketHandler.cpp
+0x0006E728  .rdata   A  hiqccqcqqhqhqsssQQqihqs
+0x0006E73E  .rdata   W  s[channel], 0x%.16I64X, %I64d, decompose packet fail, cmd:%d, delivery-id:0x%.16I64X, post-type:%d, delivery-reason:%d, sale-id:0x%.16I64X, service-world-type:%d, pawn-id:0x%.16I64X, pawn-service-id:0x%.16I64X, pawn-owner-wid:%d, pawn-owner-pcdbid:0x%.16I64X,  recipient-wid:%d, recipient-pcdbid:0x%.16I64X, recipient-name:%s, post-title:%s, post-message:%s
+0x0006EA10  .rdata   W  [channel], 0x%.16I64X, %I64d, invalid parameter, 
+0x0006EA80  .rdata   W  [channel], 0x%.16I64X, %I64d, recv, cmd:%d, delivery-id:0x%.16I64X, post-type:%d, delivery-reason:%d, sale-id:0x%.16I64X, service-world-type:%d, pawn-id:0x%.16I64X, pawn-service-id:0x%.16I64X, pawn-owner-wid:%d, pawn-owner-pcdbid:0x%.16I64X,  recipient-wid:%d, recipient-pcdbid:0x%.16I64X, recipient-name:%s, post-title:%s, post-message:%s
+0x0006ED30  .rdata   W  [channel], 0x%.16I64X, %I64d, spawn job fail,cmd:%d, delivery-id:0x%.16I64X, post-type:%d, delivery-reason:%d, sale-id:0x%.16I64X, service-world-type:%d, pawn-id:0x%.16I64X, pawn-service-id:0x%.16I64X, pawn-owner-wid:%d, pawn-owner-pcdbid:0x%.16I64X,  recipient-wid:%d, recipient-pcdbid:0x%.16I64X, recipient-name:%s, post-title:%s, post-message:%s
+0x0006EFF0  .rdata   W  [tranjob],0x%016I64X, %d(%s), %d,spawn, job-id:0x%.16I64X, cmd:%d, delivery-id:0x%.16I64X, post-type:%d, delivery-reason:%d, sale-id:0x%.16I64X, service-world-type:%d, pawn-id:0x%.16I64X, pawn-service-id:0x%.16I64X, pawn-owner-wid:%d, pawn-owner-pcdbid:0x%.16I64X,  recipient-wid:%d, recipient-pcdbid:0x%.16I64X, recipient-name:%s, post-title:%s, post-message:%s
+0x0006F2C8  .rdata   W  Source\MarketDealerChannel.cpp
+0x0006F310  .rdata   W  [channel], 0x%.16I64X, %I64d, marketDealer connect without channel
+0x0006F3A0  .rdata   W  [channel], 0x%.16I64X, %I64d, marketDealer disable service
+0x0006F420  .rdata   W  [channel], 0x%.16I64X, %I64d, marketDealer try reconnect
+0x0006F4A0  .rdata   W  marketdealerd disconnected %d(%s:%d)
+0x0006F4EC  .rdata   A  hhhhhQ
+0x0006F500  .rdata   W  [channel], 0x%.16I64X, %I64d, send, cmd:%d, marketdealer-packet-version:%d, marketagent-packet-version:%d, economy-common-packet-version:%d, agent-wid:%d, connectionType:%d
+0x0006F660  .rdata   A  hqQhqossqii
+0x0006F680  .rdata   W  [channel], 0x%.16I64X, %I64d, send fail, sale_item is NULL, cmd:%d
+0x0006F708  .rdata   A  hiqqqqiQcccQqihiiccs
+0x0006F720  .rdata   A  hqqqq
+0x0006F728  .rdata   A  hqqhqossq
+0x0006F734  .rdata   A  hqqqqq
+0x0006F740  .rdata   A  hqqqqqq
+0x0006F750  .rdata   A  hqhqQQqc
+0x0006F768  .rdata   A  hqhqCq;
+0x0006F76E  .rdata   W  ;[channel], 0x%.16I64X, %I64d, send ok, cmd:%d, tid:0x%.16I64X, wid:%d, pc-id:0x%.16I64X
+0x0006F820  .rdata   A  hqhqCQqq;
+0x0006F830  .rdata   W  [channel], 0x%.16I64X, %I64d, send fail, compose reservation-list fail, cmd:%d
+0x0006F8D0  .rdata   W  [channel], 0x%.16I64X, %I64d, send ok, cmd:%d, tid:0x%.16I64X, wid:%d, pc-id:0x%.16I64X, reservation-list-count:%d
+0x0006F9C0  .rdata   W  [channel], 0x%.16I64X, %I64d, hello ok
+0x0006FA10  .rdata   W  Source\MarketDealerPacketHandler.cpp
+0x0006FA60  .rdata   W  [channel], 0x%.16I64X, %I64d, hello fail invalid channel
+0x0006FAE0  .rdata   W  [channel], 0x%.16I64X, %I64d, hello fail packet decompose fail
+0x0006FB60  .rdata   A  hiqhqQQqcCqQqqqiQihiis;
+0x0006FB80  .rdata   W  [channel], 0x%.16I64X, %I64d, decompose packet fail, cmd:%d, tid:0x%.16I64X, wid:%d, seller-pcdbid:0x%.16I64X, sale-info-count:%d
+0x0006FC90  .rdata   W  [channel], 0x%.16I64X, %I64d, saleInfo decompose fail
+0x0006FD00  .rdata   W  [channel], 0x%.16I64X, %I64d, saleItem decompose fail
+0x0006FD70  .rdata   W  [channel], 0x%.16I64X, %I64d, recv, cmd:%d, tid:0x%.16I64X, wid:%d, seller-pcdbid:0x%.16I64X, sale-info-count:%d
+0x0006FE60  .rdata   W  [channel], 0x%.16I64X, %I64d, ack to world fail
+0x0006FEC0  .rdata   W  [channel], 0x%.16I64X, %I64d, find world fail
+0x0006FF20  .rdata   A  hqhqQQqcE
+0x0006FF30  .rdata   W  [channel], 0x%.16I64X, %I64d, decompose fail
+0x0006FF90  .rdata   W  [channel], 0x%.16I64X, %I64d, recv, cmd:%d, tid:0x%.16I64X, wid:%d, seller-pcdbid:0x%.16I64X, fail-reason:%d
+0x00070070  .rdata   W  [channel], 0x%.16I64X, %I64d, cmd:%d send fail
+0x000700D0  .rdata   W  [channel], 0x%.16I64X, %I64d, find world fail, cmd:%d, wid:%d
+0x00070150  .rdata   A  hiqhqCqqqhsqqiQihiis;
+0x00070170  .rdata   W  [channel], 0x%.16I64X, %I64d, decompose packet fail, cmd:%d, tid:0x%.16I64X, wid:%d, bidder-pcdbid:0x%.16I64X, bid-info-count:%d
+0x00070280  .rdata   W  [channel], 0x%.16I64X, %I64d, bidInfo decompose fail
+0x000702F0  .rdata   W  [channel], 0x%.16I64X, %I64d, recv, cmd:%d, tid:0x%.16I64X, wid:%d, bidder-pcdbid:0x%.16I64X, bid-info-count:%d
+0x000703D0  .rdata   A  hqhqE
+0x000703D8  .rdata   A  hqhqCqQ;
+0x000703F0  .rdata   W  [channel], 0x%.16I64X, %I64d, recv, cmd:%d, tid:0x%.16I64X, wid:%d, bidder-pcdbid:0x%.16I64X, bid-rank-status-count:%d
+0x000704E0  .rdata   W  [channel], 0x%.16I64X, %I64d, recv, cmd:%d, tid:0x%.16I64X, wid:%d, bidder-pcdbid:0x%.16I64X, fail-reason:%d
+0x000705C0  .rdata   W  [channel], 0x%.16I64X, %I64d, decompose fail, cmd:%d, ok, service-tid:0x%.16I64X, sale-id:0x%.16I64X
+0x00070690  .rdata   W  [channel], 0x%.16I64X, %I64d, no such job, ok, service-tid:0x%.16I64X, sale-id:0x%.16I64X
+0x00070750  .rdata   W  [tranjob],0x%016I64X, %d(%s), %d,recv, ok, service-tid:0x%.16I64X, sale-id:0x%.16I64X
+0x000707FE  .rdata   W  E[channel], 0x%.16I64X, %I64d, decompose fail, cmd:%d, fail, service-tid:0x%.16I64X, fail-reason:%d
+0x000708D0  .rdata   W  [channel], 0x%.16I64X, %I64d, no such job, fail, service-tid:0x%.16I64X, fail-reason:%d
+0x00070980  .rdata   W  [tranjob],0x%016I64X, %d(%s), %d,recv, fail, service-tid:0x%.16I64X, fail-reason:%d
+0x00070A30  .rdata   W  [channel], 0x%.16I64X, %I64d, decompose fail, cmd:%d, ok, service-tid:0x%.16I64X
+0x00070AE0  .rdata   W  [channel], 0x%.16I64X, %I64d, no such job, ok, service-tid:0x%.16I64X
+0x00070B70  .rdata   W  [tranjob],0x%016I64X, %d(%s), %d,recv, ok, service-tid:0x%.16I64X
+0x00070C00  .rdata   W  [channel], 0x%.16I64X, %I64d, decompose fail, cmd:%d, fail, service-tid:0x%.16I64X
+0x00070CB0  .rdata   W  [channel], 0x%.16I64X, %I64d, no such job, fail, service-tid:0x%.16I64X
+0x00070D40  .rdata   W  [tranjob],0x%016I64X, %d(%s), %d,recv, fail, service-tid:0x%.16I64X
+0x00070DD0  .rdata   W  [channel], 0x%.16I64X, %I64d, decompose fail, cmd:%d, ok, service-tid:0x%.16I64X, bid-id:0x%.16I64X
+0x00070EA0  .rdata   W  [channel], 0x%.16I64X, %I64d, no such job, ok, service-tid:0x%.16I64X, bid-id:0x%.16I64X
+0x00070F60  .rdata   W  [tranjob],0x%016I64X, %d(%s), %d,recv, ok, service-tid:0x%.16I64X, bid-id:0x%.16I64X
+0x00071010  .rdata   W  [channel], 0x%.16I64X, %I64d, decompose fail, cmd:%d, ok, service-tid:0x%.16I64X, purchase-id:0x%.16I64X
+0x000710F0  .rdata   W  [channel], 0x%.16I64X, %I64d, no such job, ok, service-tid:0x%.16I64X, purchase-id:0x%.16I64X
+0x000711B0  .rdata   W  [tranjob],0x%016I64X, %d(%s), %d,recv, ok, service-tid:0x%.16I64X, purchase-id:0x%.16I64X
+0x00071270  .rdata   W  [channel], 0x%.16I64X, %I64d, decompose fail, cmd:%d, service-tid:0x%.16I64X
+0x00071310  .rdata   W  [channel], 0x%.16I64X, %I64d, no such job, service-tid:0x%.16I64X
+0x000713A0  .rdata   W  [tranjob],0x%016I64X, %d(%s), %d,recv, service-tid:0x%.16I64X
+0x00071420  .rdata   W  [channel], 0x%.16I64X, %I64d, decompose fail, cmd:%d, service-tid:0x%.16I64X, fail-reason:%d
+0x000714E0  .rdata   W  [channel], 0x%.16I64X, %I64d, no such job, service-tid:0x%.16I64X, fail-reason:%d
+0x00071590  .rdata   W  [tranjob],0x%016I64X, %d(%s), %d,recv, service-tid:0x%.16I64X, fail-reason:%d
+0x00071630  .rdata   W  [channel], 0x%.16I64X, %I64d, decompose fail, cmd:%d, service-tid:0x%.16I64X, reason:%d
+0x000716E0  .rdata   W  [channel], 0x%.16I64X, %I64d, no such job, service-tid:0x%.16I64X, reason:%d
+0x00071780  .rdata   W  [tranjob],0x%016I64X, %d(%s), %d,recv, service-tid:0x%.16I64X, reason:%d
+0x00071820  .rdata   W  [channel], 0x%.16I64X, %I64d, decompose fail, cmd:%d, tid:0x%.16I64X, wid:%d, pcdbid:0x%.16I64X, reservation-count:%d
+0x00071910  .rdata   W  [channel], 0x%.16I64X, %I64d, world not available, cmd:%d, tid:0x%.16I64X, wid:%d, pcdbid:0x%.16I64X, reservation-count:%d
+0x00071A10  .rdata   W  [channel], 0x%.16I64X, %I64d, decompose repeat fail, cmd:%d, tid:0x%.16I64X, wid:%d, pcdbid:0x%.16I64X, reservation-count:%d
+0x00071B10  .rdata   W  [channel], 0x%.16I64X, %I64d, recv, cmd:%d, tid:0x%.16I64X, wid:%d, pcdbid:0x%.16I64X, reservation-count:%d
+0x00071BF0  .rdata   W  [channel], 0x%.16I64X, %I64d, decompose fail, cmd:%d, tid:0x%.16I64X, wid:%d, pcdbid:0x%.16I64X, fail-reason:%d
+0x00071CD0  .rdata   W  [channel], 0x%.16I64X, %I64d, world not available, cmd:%d, tid:0x%.16I64X, wid:%d, pcdbid:0x%.16I64X, fail-reason:%d
+0x00071DC0  .rdata   W  [channel], 0x%.16I64X, %I64d, recv, cmd:%d, tid:0x%.16I64X, wid:%d, pcdbid:0x%.16I64X, fail-reason:%d
+0x00071E90  .rdata   W  [channel], 0x%.16I64X, %I64d, decompose fail, cmd:%d, tid:0x%.16I64X, wid:%d, pcdbid:0x%.16I64X
+0x00071F50  .rdata   W  [channel], 0x%.16I64X, %I64d, world not available, cmd:%d, tid:0x%.16I64X, wid:%d, pcdbid:0x%.16I64X
+0x00072020  .rdata   W  [channel], 0x%.16I64X, %I64d, recv, cmd:%d, tid:0x%.16I64X, wid:%d, pcdbid:0x%.16I64X
+0x00072110  .rdata   W  Source\MarketReaderChannel.cpp
+0x00072150  .rdata   W  [channel], 0x%.16I64X, %I64d, marketReader connect without channel
+0x000721E0  .rdata   W  [channel], 0x%.16I64X, %I64d, marketReader disable service
+0x00072260  .rdata   W  [channel], 0x%.16I64X, %I64d, marketReader try reconnect
+0x000722E0  .rdata   W  marketreaderd disconnected %d(%s:%d)
+0x00072330  .rdata   W  [channel], 0x%.16I64X, %I64d, send, cmd:%d, marketreader-packet-version:%d, economy-common-packet-version:%d, agent-wid:%d
+0x00072428  .rdata   A  hqhqQQQQiqqq
+0x00072440  .rdata   W  Source\MarketReaderPacketHandler.cpp
+0x00072490  .rdata   A  hiqhQiqqqQiqqqCqQhsqqqqQqiQiis;
+0x000724AE  .rdata   W  ;[channel], 0x%.16I64X, %I64d, decompose packet fail, cmd:%d, tid:0x%.16I64X, wid:%d, search-data-id:%d, search-item-count:%d
+0x000725B0  .rdata   W  [channel], 0x%.16I64X, %I64d, get proxyTran fail, cmd:%d, tid:0x%.16I64X, wid:%d, search-data-id:%d, search-item-count:%d
+0x000726B0  .rdata   W  [channel], 0x%.16I64X, %I64d, invalid parameter, ack to proxy failcmd:%d, tid:0x%.16I64X, wid:%d, search-data-id:%d, search-item-count:%d
+0x000727D0  .rdata   W  [channel], 0x%.16I64X, %I64d, decompose fail packet bodycmd:%d, tid:0x%.16I64X, wid:%d, search-data-id:%d, search-item-count:%d
+0x000728D0  .rdata   W  [channel], 0x%.16I64X, %I64d, send searchitemfail fail, cmd:%d, tid:0x%.16I64X, wid:%d, search-data-id:%d, search-item-count:%d
+0x000729D0  .rdata   W  [channel], 0x%.16I64X, %I64d, recv, cmd:%d, tid:0x%.16I64X, wid:%d, search-data-id:%d, search-item-count:%d
+0x00072AB0  .rdata   W  [channel], 0x%.16I64X, %I64d, send searchitemok fail, cmd:%d, tid:0x%.16I64X, wid:%d, search-data-id:%d, search-item-count:%d
+0x00072BB0  .rdata   W  [channel], 0x%.16I64X, %I64d, failed to get channel world, cmd:%d, tid:0x%.16I64X, wid:%d, search-data-id:%d, search-item-count:%d
+0x00072CC0  .rdata   W  [channel], 0x%.16I64X, %I64d, searchitemok send, gameaccountid:0x%.16I64Xcmd:%d, tid:0x%.16I64X, wid:%d, search-data-id:%d, search-item-count:%d
+0x00072DF0  .rdata   W  [channel], 0x%.16I64X, %I64d, recv, cmd:%d, tid:0x%.16I64X, wid:%d, fail-reason:%d
+0x00072EA0  .rdata   W  [channel], 0x%.16I64X, %I64d, can not find transaction, cmd:%d, tid:0x%.16I64X, wid:%d, fail-reason:%d
+0x00072F70  .rdata   W  [channel], 0x%.16I64X, %I64d, invalid proxy tran info, cmd:%d, tid:0x%.16I64X, wid:%d, fail-reason:%d
+0x00073040  .rdata   W  [channel], 0x%.16I64X, %I64d, failed to get worldchannel, cmd:%d, tid:0x%.16I64X, wid:%d, fail-reason:%d
+0x00073120  .rdata   W  [channel], 0x%.16I64X, %I64d, failed to send search item fail, cmd:%d, tid:0x%.16I64X, wid:%d, fail-reason:%d
+0x00073200  .rdata   W  [channel], 0x%.16I64X, %I64d, send ok, cmd:%d, tid:0x%.16I64X, wid:%d, fail-reason:%d
+0x000732AC  .rdata   A  hqhiq
+0x000732C0  .rdata   W  [channel], 0x%.16I64X, %I64d, decompose fail, cmd:%d, cmd:%d, tid:0x%.16I64X, wid:%d, item-data-id:%d, lowest-price:%I64d
+0x000733C0  .rdata   W  [channel], 0x%.16I64X, %I64d, recv, cmd:%d, tid:0x%.16I64X, wid:%d, item-data-id:%d, lowest-price:%I64d
+0x00073490  .rdata   A  hqhiE
+0x000734A0  .rdata   W  [channel], 0x%.16I64X, %I64d, recv, cmd:%d, tid:0x%.16I64X, wid:%d, item-data-id:%d, fail-reason:%d
+0x00073570  .rdata   W  e:\dailybuild01\marketagent-garena-0.0.210\depot\branch\210grn\program\server\economy\agent\source\ProxyTransaction.h
+0x0007365E  .rdata   W  q[proxy], decompose fail, cmd:%d, 
+0x000736B0  .rdata   W  Source\MarketSearchServicePacketHandler.cpp
+0x00073710  .rdata   W  [proxy], invalid parameter, cmd:%d, 
+0x00073760  .rdata   W  [proxy], mismatch proxyservice-packet-version, recv:%d, req:%d, 
+0x000737F0  .rdata   W  [proxy], recv, cmd:%d, proxy-service-version:%d, service-id:0x%.16I64X
+0x00073880  .rdata   A  hqhChc;
+0x00073890  .rdata   W  [proxy], packet compose fail, cmd:%d
+0x000738E0  .rdata   W  [proxy], repeat packet compose fail, cmd:%d
+0x00073940  .rdata   W  [proxy], send ok, cmd:%d, service-id:0x%.16I64X, marketsearchservice-packet-version:%d
+0x000739F0  .rdata   W  [proxy], invalid session
+0x00073A28  .rdata   A  hoqiQQQQiiiq
+0x00073A40  .rdata   W  [proxy], packet decompose fail, unknown error, cmd:%d, game-account-id:%08X-%04X-%04X-%02X%02X-%02X%02X%02X%02X%02X%02X, searcher-pcid:0x%.16I64X, search-type:%d, order-type:%d, price-type:%d, data-id:%d, sale-price:%I64d, unit-price:%I64d, index-id:0x%.16I64X
+0x00073C50  .rdata   W  [proxy], invalid parameter, cmd:%d, game-account-id:%08X-%04X-%04X-%02X%02X-%02X%02X%02X%02X%02X%02X, searcher-pcid:0x%.16I64X, search-type:%d, order-type:%d, price-type:%d, data-id:%d, sale-price:%I64d, unit-price:%I64d, index-id:0x%.16I64X
+0x00073E40  .rdata   W  [proxy], recv, cmd:%d, game-account-id:%08X-%04X-%04X-%02X%02X-%02X%02X%02X%02X%02X%02X, searcher-pcid:0x%.16I64X, search-type:%d, order-type:%d, price-type:%d, data-id:%d, sale-price:%I64d, unit-price:%I64d, index-id:0x%.16I64X
+0x00074010  .rdata   W  [proxy], service not available, cmd:%d, game-account-id:%08X-%04X-%04X-%02X%02X-%02X%02X%02X%02X%02X%02X, searcher-pcid:0x%.16I64X, search-type:%d, order-type:%d, price-type:%d, data-id:%d, sale-price:%I64d, unit-price:%I64d, index-id:0x%.16I64X
+0x00074200  .rdata   W  [proxy], failed to allocate ProxyTran, cmd:%d, game-account-id:%08X-%04X-%04X-%02X%02X-%02X%02X%02X%02X%02X%02X, searcher-pcid:0x%.16I64X, search-type:%d, order-type:%d, price-type:%d, data-id:%d, sale-price:%I64d, unit-price:%I64d, index-id:0x%.16I64X
+0x00074400  .rdata   W  [proxy], failed to add transaction manager, cmd:%d, game-account-id:%08X-%04X-%04X-%02X%02X-%02X%02X%02X%02X%02X%02X, searcher-pcid:0x%.16I64X, search-type:%d, order-type:%d, price-type:%d, data-id:%d, sale-price:%I64d, unit-price:%I64d, index-id:0x%.16I64X
+0x00074610  .rdata   W  [proxy], failed to allocate ProxyAuthInfo, cmd:%d, game-account-id:%08X-%04X-%04X-%02X%02X-%02X%02X%02X%02X%02X%02X, searcher-pcid:0x%.16I64X, search-type:%d, order-type:%d, price-type:%d, data-id:%d, sale-price:%I64d, unit-price:%I64d, index-id:0x%.16I64X
+0x00074820  .rdata   W  [proxy], failed to add ProxyAuthManager, cmd:%d, game-account-id:%08X-%04X-%04X-%02X%02X-%02X%02X%02X%02X%02X%02X, searcher-pcid:0x%.16I64X, search-type:%d, order-type:%d, price-type:%d, data-id:%d, sale-price:%I64d, unit-price:%I64d, index-id:0x%.16I64X
+0x00074A20  .rdata   W  [proxy], send ok, cmd:%d, fail-reason:%d
+0x00074A80  .rdata   W  [proxy], get marketreader fail, cmd:%d, game-account-id:%08X-%04X-%04X-%02X%02X-%02X%02X%02X%02X%02X%02X, searcher-pcid:0x%.16I64X, search-type:%d, order-type:%d, price-type:%d, data-id:%d, sale-price:%I64d, unit-price:%I64d, index-id:0x%.16I64X
+0x00074C70  .rdata   W  [proxy], send fail, to:marketreader, search item req, cmd:%d, game-account-id:%08X-%04X-%04X-%02X%02X-%02X%02X%02X%02X%02X%02X, searcher-pcid:0x%.16I64X, search-type:%d, order-type:%d, price-type:%d, data-id:%d, sale-price:%I64d, unit-price:%I64d, index-id:0x%.16I64X
+0x00074E90  .rdata   W  [proxy], fail to delete in authmgr, cmd:%d, game-account-id:%08X-%04X-%04X-%02X%02X-%02X%02X%02X%02X%02X%02X, searcher-pcid:0x%.16I64X, search-type:%d, order-type:%d, price-type:%d, data-id:%d, sale-price:%I64d, unit-price:%I64d, index-id:0x%.16I64X
+0x00075090  .rdata   W  [proxy], marketreader send fail, rollback_tran, cmd:%d, game-account-id:%08X-%04X-%04X-%02X%02X-%02X%02X%02X%02X%02X%02X, searcher-pcid:0x%.16I64X, search-type:%d, order-type:%d, price-type:%d, data-id:%d, sale-price:%I64d, unit-price:%I64d, index-id:0x%.16I64X
+0x000752A0  .rdata   W  [world], already authed session, session:0x%016I64X
+0x00075310  .rdata   W  Source\MarketServicePacketHandler.cpp
+0x0007535C  .rdata   A  hhhhih
+0x00075370  .rdata   W  [world], hello req; packet decompose fail
+0x000753D0  .rdata   W  cmd:%d, wid:%d, marketServicePacketVer:%d, economyCommonPacketVer:%d, addr:%s, port:%d, 
+0x00075490  .rdata   W  [world], hello fail; market-service packet version mismatch, require:%d, 
+0x00075530  .rdata   W  [world], hello fail; economy-common packet version mismatch, require:%d, 
+0x000755D0  .rdata   W  [world], hello fail; not capable world, cmd:%d, wid:%d, marketServicePacketVer:%d, economyCommonPacketVer:%d, addr:%s, port:%d, 
+0x000756E0  .rdata   W  [world], hello fail; ip mismatch, require:%s, cmd:%d, wid:%d, marketServicePacketVer:%d, economyCommonPacketVer:%d, addr:%s, port:%d, 
+0x000757F0  .rdata   W  [world], hello fail; port mismatch, require:%d, cmd:%d, wid:%d, marketServicePacketVer:%d, economyCommonPacketVer:%d, addr:%s, port:%d, 
+0x00075910  .rdata   W  [world], hello fail; session already exists, old:0x%016I64X, new:0x%016I64X, cmd:%d, wid:%d, marketServicePacketVer:%d, economyCommonPacketVer:%d, addr:%s, port:%d, 
+0x00075A60  .rdata   W  == CRASH == [world], replace world channel fail, wid:%d
+0x00075AD0  .rdata   W  [world], close old session, old-session:0x%016I64X
+0x00075B40  .rdata   W  [world], hello success, wid:%d, ip:%s, port:%d
+0x00075BA0  .rdata   W  [world], handle fail, not allowed, service-mode:%d, cmd:%d
+0x00075C20  .rdata   W  [world], not authed session, session:0x%.16I64X
+0x00075C80  .rdata   A  hqqQQqc
+0x00075C90  .rdata   W  [world], packet decompose fail, cmd:%d, game-tid:0x%.16I64X, wid:%d, seller-pcdbid:0x%.16I64X
+0x00075D50  .rdata   W  [world], invalid parameter, cmd:%d, game-tid:0x%.16I64X, wid:%d, seller-pcdbid:0x%.16I64X
+0x00075E08  .rdata   A  hqqQQqcE
+0x00075E20  .rdata   W  [world], service not available, cmd:%d, game-tid:0x%.16I64X, wid:%d, seller-pcdbid:0x%.16I64X
+0x00075EE0  .rdata   W  [world], recv, from:world(%d), cmd:%d, game-tid:0x%.16I64X, wid:%d, seller-pcdbid:0x%.16I64X
+0x00075FA0  .rdata   W  [world], send fail, to:marketdealer, retrieve sale list reqcmd:%d, game-tid:0x%.16I64X, wid:%d, seller-pcdbid:0x%.16I64X
+0x000760A0  .rdata   W  [world], packet decompose fail, cmd:%d, game-tid:0x%.16I64X, wid:%d, bidder-pcdbid:0x%.16I64X
+0x00076170  .rdata   W  [world], invalid parameter, cmd:%d, game-tid:0x%.16I64X, wid:%d, bidder-pcdbid:0x%.16I64X
+0x00076230  .rdata   W  [world], service not available, cmd:%d, game-tid:0x%.16I64X, wid:%d, bidder-pcdbid:0x%.16I64X
+0x000762F0  .rdata   W  [world], recv, from:world(%d), cmd:%d, game-tid:0x%.16I64X, wid:%d, bidder-pcdbid:0x%.16I64X
+0x000763B0  .rdata   W  [world], send fail, to:marketdealer, retrieve bid list reqcmd:%d, game-tid:0x%.16I64X, wid:%d, bidder-pcdbid:0x%.16I64X
+0x000764A0  .rdata   A  hqqCq;
+0x000764B0  .rdata   W  [world], send fail, to:marketdealer, retrieve bid rank status req, cmd:%d, game-tid:0x%.16I64X, wid:%d, bidder-pcdbid:0x%.16I64X
+0x000765C0  .rdata   W  [world], decompose packet fail, cmd:%d, game-tid:0x%.16I64X, sale-type:%d, seller-wid:%d, seller-pcdbid:0x%.16I64X, seller-account:%08X-%04X-%04X-%02X%02X-%02X%02X%02X%02X%02X%02X, seller-world-name:%s, seller-name:%s, sale-price:%I64d, concurrent-sale-count-bonus:%d, accumulated-sale-count-bonus:%d
+0x00076820  .rdata   W  [world], service not available, cmd:%d, game-tid:0x%.16I64X, sale-type:%d, seller-wid:%d, seller-pcdbid:0x%.16I64X, seller-account:%08X-%04X-%04X-%02X%02X-%02X%02X%02X%02X%02X%02X, seller-world-name:%s, seller-name:%s, sale-price:%I64d, concurrent-sale-count-bonus:%d, accumulated-sale-count-bonus:%d
+0x00076A80  .rdata   W  [world], spawn job fail,cmd:%d, game-tid:0x%.16I64X, sale-type:%d, seller-wid:%d, seller-pcdbid:0x%.16I64X, seller-account:%08X-%04X-%04X-%02X%02X-%02X%02X%02X%02X%02X%02X, seller-world-name:%s, seller-name:%s, sale-price:%I64d, concurrent-sale-count-bonus:%d, accumulated-sale-count-bonus:%d
+0x00076CD0  .rdata   W  [tranjob],0x%016I64X, %d(%s), %d,spawn, cmd:%d, game-tid:0x%.16I64X, sale-type:%d, seller-wid:%d, seller-pcdbid:0x%.16I64X, seller-account:%08X-%04X-%04X-%02X%02X-%02X%02X%02X%02X%02X%02X, seller-world-name:%s, seller-name:%s, sale-price:%I64d, concurrent-sale-count-bonus:%d, accumulated-sale-count-bonus:%d
+0x00076F40  .rdata   W  [world], decompose packet fail, cmd:%d, game-tid:0x%.16I64X, sale-id:0x%.16I64X, seller-pcdbid:0x%.16I64X, 
+0x00077020  .rdata   W  [world], invalid parameter, cmd:%d, game-tid:0x%.16I64X, sale-id:0x%.16I64X, seller-pcdbid:0x%.16I64X, 
+0x000770F0  .rdata   W  [world], service not available, cmd:%d, game-tid:0x%.16I64X, sale-id:0x%.16I64X, seller-pcdbid:0x%.16I64X, 
+0x000771D0  .rdata   W  [world], spawn job fail,cmd:%d, game-tid:0x%.16I64X, sale-id:0x%.16I64X, seller-pcdbid:0x%.16I64X, 
+0x000772A0  .rdata   W  [tranjob],0x%016I64X, %d(%s), %d,spawn, cmd:%d, game-tid:0x%.16I64X, sale-id:0x%.16I64X, seller-pcdbid:0x%.16I64X, 
+0x00077390  .rdata   W  [world], registersalereq decompose packet fail,
+0x000773F0  .rdata   W  [world], sale-item-list of registersalereq decompose packet fail,
+0x00077480  .rdata   W  [world], decompose packet success, cmd:%d, game-tid:0x%.16I64X, sale-id:0x%.16I64X, seller-pcdbid:0x%.16I64X, pawn-id:0x%.16I64X, sale-duration:%d, 
+0x000775B0  .rdata   W  [world], service not available, cmd:%d, game-tid:0x%.16I64X, sale-id:0x%.16I64X, seller-pcdbid:0x%.16I64X, pawn-id:0x%.16I64X, sale-duration:%d, 
+0x000776E0  .rdata   W  [world], spawn job fail,cmd:%d, game-tid:0x%.16I64X, sale-id:0x%.16I64X, seller-pcdbid:0x%.16I64X, pawn-id:0x%.16I64X, sale-duration:%d, 
+0x00077800  .rdata   W  [tranjob],0x%016I64X, %d(%s), %d,spawn, cmd:%d, game-tid:0x%.16I64X, sale-id:0x%.16I64X, seller-pcdbid:0x%.16I64X, pawn-id:0x%.16I64X, sale-duration:%d, 
+0x00077940  .rdata   W  [world], decompose packet fail, cmd:%d, game-tid:0x%.16I64X, sale-id:0x%.16I64X, seller-pcdbid:0x%.16I64X, new-sale-price:%I64d
+0x00077A40  .rdata   W  [world], service not available, cmd:%d, game-tid:0x%.16I64X, sale-id:0x%.16I64X, seller-pcdbid:0x%.16I64X, new-sale-price:%I64d
+0x00077B40  .rdata   W  [world], spawn job fail,cmd:%d, game-tid:0x%.16I64X, sale-id:0x%.16I64X, seller-pcdbid:0x%.16I64X, new-sale-price:%I64d
+0x00077C30  .rdata   W  [tranjob],0x%016I64X, %d(%s), %d,spawn, cmd:%d, game-tid:0x%.16I64X, sale-id:0x%.16I64X, seller-pcdbid:0x%.16I64X, new-sale-price:%I64d
+0x00077D40  .rdata   W  [world], decompose packet fail, cmd:%d, game-tid:0x%.16I64X, sale-id:0x%.16I64X, seller-pcdbid:0x%.16I64X
+0x00077E20  .rdata   W  [world], service not available, cmd:%d, game-tid:0x%.16I64X, sale-id:0x%.16I64X, seller-pcdbid:0x%.16I64X
+0x00077F00  .rdata   W  [world], spawn job fail,cmd:%d, game-tid:0x%.16I64X, sale-id:0x%.16I64X, seller-pcdbid:0x%.16I64X
+0x00077FD0  .rdata   W  [tranjob],0x%016I64X, %d(%s), %d,spawn, cmd:%d, game-tid:0x%.16I64X, sale-id:0x%.16I64X, seller-pcdbid:0x%.16I64X
+0x000780C0  .rdata   W  [world], decompose packet fail, cmd:%d, game-tid:0x%.16I64X, sale-id:0x%.16I64X, bidder-wid:%d, bidder-pcdbid:0x%.16I64, bidder-account:%08X-%04X-%04X-%02X%02X-%02X%02X%02X%02X%02X%02X, bidder-world-name:%s, bidder-name:%s, bidder-price:%I64d
+0x000782B0  .rdata   W  [world], service not available, cmd:%d, game-tid:0x%.16I64X, sale-id:0x%.16I64X, bidder-wid:%d, bidder-pcdbid:0x%.16I64, bidder-account:%08X-%04X-%04X-%02X%02X-%02X%02X%02X%02X%02X%02X, bidder-world-name:%s, bidder-name:%s, bidder-price:%I64d
+0x000784A0  .rdata   W  [world], spawn job fail,cmd:%d, game-tid:0x%.16I64X, sale-id:0x%.16I64X, bidder-wid:%d, bidder-pcdbid:0x%.16I64, bidder-account:%08X-%04X-%04X-%02X%02X-%02X%02X%02X%02X%02X%02X, bidder-world-name:%s, bidder-name:%s, bidder-price:%I64d
+0x00078680  .rdata   W  [tranjob],0x%016I64X, %d(%s), %d,spawn, cmd:%d, game-tid:0x%.16I64X, sale-id:0x%.16I64X, bidder-wid:%d, bidder-pcdbid:0x%.16I64, bidder-account:%08X-%04X-%04X-%02X%02X-%02X%02X%02X%02X%02X%02X, bidder-world-name:%s, bidder-name:%s, bidder-price:%I64d
+0x00078880  .rdata   W  [world], decompose packet fail, cmd:%d, game-tid:0x%.16I64X, sale-id:0x%.16I64X, bid-id:0x%.16I64X, bidder-pcid:0x%.16I64X
+0x00078980  .rdata   W  [world], service not available, cmd:%d, game-tid:0x%.16I64X, sale-id:0x%.16I64X, bid-id:0x%.16I64X, bidder-pcid:0x%.16I64X
+0x00078A80  .rdata   W  [world], spawn job fail,cmd:%d, game-tid:0x%.16I64X, sale-id:0x%.16I64X, bid-id:0x%.16I64X, bidder-pcid:0x%.16I64X
+0x00078B70  .rdata   W  [tranjob],0x%016I64X, %d(%s), %d,spawn, cmd:%d, game-tid:0x%.16I64X, sale-id:0x%.16I64X, bid-id:0x%.16I64X, bidder-pcid:0x%.16I64X
+0x00078C80  .rdata   W  [world], decompose packet fail, cmd:%d, game-tid:0x%.16I64X, sale-id:0x%.16I64X, bid-id:0x%.16I64X, bidder-pcid:0x%.16I64X, pawn-id:0x%.16I64X
+0x00078DA0  .rdata   W  [world], service not available, cmd:%d, game-tid:0x%.16I64X, sale-id:0x%.16I64X, bid-id:0x%.16I64X, bidder-pcid:0x%.16I64X, pawn-id:0x%.16I64X
+0x00078EC0  .rdata   W  [world], spawn job fail,cmd:%d, game-tid:0x%.16I64X, sale-id:0x%.16I64X, bid-id:0x%.16I64X, bidder-pcid:0x%.16I64X, pawn-id:0x%.16I64X
+0x00078FD0  .rdata   W  [tranjob],0x%016I64X, %d(%s), %d,spawn, cmd:%d, game-tid:0x%.16I64X, sale-id:0x%.16I64X, bid-id:0x%.16I64X, bidder-pcid:0x%.16I64X, pawn-id:0x%.16I64X
+0x00079100  .rdata   W  [world], decompose packet fail, cmd:%d, game-tid:0x%.16I64X, sale-id:0x%.16I64X, bid-id:0x%.16I64X, bidder-pcid:0x%.16I64X, max-dealing-price:%I64d, extra-bid-price:%I64d
+0x00079260  .rdata   W  [world], service not available, cmd:%d, game-tid:0x%.16I64X, sale-id:0x%.16I64X, bid-id:0x%.16I64X, bidder-pcid:0x%.16I64X, max-dealing-price:%I64d, extra-bid-price:%I64d
+0x000793C0  .rdata   W  [world], spawn job fail,cmd:%d, game-tid:0x%.16I64X, sale-id:0x%.16I64X, bid-id:0x%.16I64X, bidder-pcid:0x%.16I64X, max-dealing-price:%I64d, extra-bid-price:%I64d
+0x00079510  .rdata   W  [tranjob],0x%016I64X, %d(%s), %d,spawn, cmd:%d, game-tid:0x%.16I64X, sale-id:0x%.16I64X, bid-id:0x%.16I64X, bidder-pcid:0x%.16I64X, max-dealing-price:%I64d, extra-bid-price:%I64d
+0x00079680  .rdata   W  [world], decompose packet fail, cmd:%d, game-tid:0x%.16I64X, sale-id:0x%.16I64X, purchaser-wid:%d, purchaser-pcdbid:0x%.16I64X, purchaser-account:%08X-%04X-%04X-%02X%02X-%02X%02X%02X%02X%02X%02X, 
+0x00079810  .rdata   W  [world], spawn job fail,cmd:%d, game-tid:0x%.16I64X, sale-id:0x%.16I64X, purchaser-wid:%d, purchaser-pcdbid:0x%.16I64X, purchaser-account:%08X-%04X-%04X-%02X%02X-%02X%02X%02X%02X%02X%02X, 
+0x00079990  .rdata   W  [tranjob],0x%016I64X, %d(%s), %d,spawn, cmd:%d, game-tid:0x%.16I64X, sale-id:0x%.16I64X, purchaser-wid:%d, purchaser-pcdbid:0x%.16I64X, purchaser-account:%08X-%04X-%04X-%02X%02X-%02X%02X%02X%02X%02X%02X, 
+0x00079B30  .rdata   W  [world], decompose packet fail, cmd:%d, game-tid:0x%.16I64X, sale-id:0x%.16I64X, purchase-id:0x%.16I64X, purchaser-pcdbid:0x%.16I64X
+0x00079C40  .rdata   W  [world], spawn job fail,cmd:%d, game-tid:0x%.16I64X, sale-id:0x%.16I64X, purchase-id:0x%.16I64X, purchaser-pcdbid:0x%.16I64X
+0x00079D40  .rdata   W  [tranjob],0x%016I64X, %d(%s), %d,spawn, cmd:%d, game-tid:0x%.16I64X, sale-id:0x%.16I64X, purchase-id:0x%.16I64X, purchaser-pcdbid:0x%.16I64X
+0x00079E60  .rdata   W  [world], decompose packet fail, cmd:%d, game-tid:0x%.16I64X, sale-id:0x%.16I64X, purchase-id:0x%.16I64X, purchaser-pcdbid:0x%.16I64X, pawn-id:0x%.16I64X
+0x00079FA0  .rdata   W  [world], spawn job fail,cmd:%d, game-tid:0x%.16I64X, sale-id:0x%.16I64X, purchase-id:0x%.16I64X, purchaser-pcdbid:0x%.16I64X, pawn-id:0x%.16I64X
+0x0007A0D0  .rdata   W  [tranjob],0x%016I64X, %d(%s), %d,spawn, cmd:%d, game-tid:0x%.16I64X, sale-id:0x%.16I64X, purchase-id:0x%.16I64X, purchaser-pcdbid:0x%.16I64X, pawn-id:0x%.16I64X
+0x0007A218  .rdata   A  hoqQQQQiqqq
+0x0007A230  .rdata   W  [world], packet decompose fail, cmd:%d, game-account-id:%08X-%04X-%04X-%02X%02X-%02X%02X%02X%02X%02X%02X, searcher-pcid:0x%.16I64X, search-type:%d, order-type:%d, price-type:%d, sale-type:%d, data-id:%d, sale-price:%I64d, unit-price:%I64d, index-id:%d
+0x0007A430  .rdata   W  [world], invalid parameter, cmd:%d, game-account-id:%08X-%04X-%04X-%02X%02X-%02X%02X%02X%02X%02X%02X, searcher-pcid:0x%.16I64X, search-type:%d, order-type:%d, price-type:%d, sale-type:%d, data-id:%d, sale-price:%I64d, unit-price:%I64d, index-id:%d
+0x0007A620  .rdata   W  [world], recv ok, from:world(%I64d), cmd:%d, game-account-id:%08X-%04X-%04X-%02X%02X-%02X%02X%02X%02X%02X%02X, searcher-pcid:0x%.16I64X, search-type:%d, order-type:%d, price-type:%d, sale-type:%d, data-id:%d, sale-price:%I64d, unit-price:%I64d, index-id:%d
+0x0007A830  .rdata   W  [world], service not available, cmd:%d, game-account-id:%08X-%04X-%04X-%02X%02X-%02X%02X%02X%02X%02X%02X, searcher-pcid:0x%.16I64X, search-type:%d, order-type:%d, price-type:%d, sale-type:%d, data-id:%d, sale-price:%I64d, unit-price:%I64d, index-id:%d
+0x0007AA30  .rdata   W  [world], already requested, tid:0x%.16I64X, cmd:%d, game-account-id:%08X-%04X-%04X-%02X%02X-%02X%02X%02X%02X%02X%02X, searcher-pcid:0x%.16I64X, search-type:%d, order-type:%d, price-type:%d, sale-type:%d, data-id:%d, sale-price:%I64d, unit-price:%I64d, index-id:%d
+0x0007AC40  .rdata   W  [world], failed to allocate ProxyAuthInfo, cmd:%d, game-account-id:%08X-%04X-%04X-%02X%02X-%02X%02X%02X%02X%02X%02X, searcher-pcid:0x%.16I64X, search-type:%d, order-type:%d, price-type:%d, sale-type:%d, data-id:%d, sale-price:%I64d, unit-price:%I64d, index-id:%d
+0x0007AE50  .rdata   W  [world], failed to add ProxyAuthManager, cmd:%d, game-account-id:%08X-%04X-%04X-%02X%02X-%02X%02X%02X%02X%02X%02X, searcher-pcid:0x%.16I64X, search-type:%d, order-type:%d, price-type:%d, sale-type:%d, data-id:%d, sale-price:%I64d, unit-price:%I64d, index-id:%d
+0x0007B060  .rdata   W  [world], failed to allocate ProxyTran, cmd:%d, game-account-id:%08X-%04X-%04X-%02X%02X-%02X%02X%02X%02X%02X%02X, searcher-pcid:0x%.16I64X, search-type:%d, order-type:%d, price-type:%d, sale-type:%d, data-id:%d, sale-price:%I64d, unit-price:%I64d, index-id:%d
+0x0007B270  .rdata   W  [world], failed to add transaction manager, cmd:%d, game-account-id:%08X-%04X-%04X-%02X%02X-%02X%02X%02X%02X%02X%02X, searcher-pcid:0x%.16I64X, search-type:%d, order-type:%d, price-type:%d, sale-type:%d, data-id:%d, sale-price:%I64d, unit-price:%I64d, index-id:%d
+0x0007B480  .rdata   W  [world], failed to update ProxyAuthManager, cmd:%d, game-account-id:%08X-%04X-%04X-%02X%02X-%02X%02X%02X%02X%02X%02X, searcher-pcid:0x%.16I64X, search-type:%d, order-type:%d, price-type:%d, sale-type:%d, data-id:%d, sale-price:%I64d, unit-price:%I64d, index-id:%d
+0x0007B690  .rdata   W  [world], get marketreader fail, cmd:%d, game-account-id:%08X-%04X-%04X-%02X%02X-%02X%02X%02X%02X%02X%02X, searcher-pcid:0x%.16I64X, search-type:%d, order-type:%d, price-type:%d, sale-type:%d, data-id:%d, sale-price:%I64d, unit-price:%I64d, index-id:%d
+0x0007B890  .rdata   W  [world], send fail, to:marketreader, search item req, cmd:%d, game-account-id:%08X-%04X-%04X-%02X%02X-%02X%02X%02X%02X%02X%02X, searcher-pcid:0x%.16I64X, search-type:%d, order-type:%d, price-type:%d, sale-type:%d, data-id:%d, sale-price:%I64d, unit-price:%I64d, index-id:%d
+0x0007BAC0  .rdata   W  [world], packet decompose fail, cmd:%d, game-tid:0x%.16I64X, wid:%d, pcdbid:0x%.16I64X
+0x0007BB70  .rdata   W  [world], invalid parameter, cmd:%d, game-tid:0x%.16I64X, wid:%d, pcdbid:0x%.16I64X
+0x0007BC20  .rdata   W  [world], service not available, cmd:%d, game-tid:0x%.16I64X, wid:%d, pcdbid:0x%.16I64X
+0x0007BCD0  .rdata   W  [world], recv, from:world(%d), cmd:%d, game-tid:0x%.16I64X, wid:%d, pcdbid:0x%.16I64X
+0x0007BD80  .rdata   W  [world], send fail, to:marketdealer, retrieve sale list reqcmd:%d, game-tid:0x%.16I64X, wid:%d, pcdbid:0x%.16I64X
+0x0007BE68  .rdata   A  hqqCQqq;
+0x0007BE80  .rdata   W  [world], packet decompose fail, cmd:%d, game-tid:0x%.16I64X, wid:%d, pcdbid:0x%.16I64X, reservation-list-count:%d
+0x0007BF70  .rdata   W  [world], invalid parameter, cmd:%d, game-tid:0x%.16I64X, wid:%d, pcdbid:0x%.16I64X, reservation-list-count:%d
+0x0007C050  .rdata   W  [world], service not available, cmd:%d, game-tid:0x%.16I64X, wid:%d, pcdbid:0x%.16I64X, reservation-list-count:%d
+0x0007C140  .rdata   W  [world], repeat packet decompose fail, cmd:%d, game-tid:0x%.16I64X, wid:%d, pcdbid:0x%.16I64X, reservation-list-count:%d
+0x0007C240  .rdata   W  [world], recv, from:world(%d), cmd:%d, game-tid:0x%.16I64X, wid:%d, pcdbid:0x%.16I64X, reservation-list-count:%d
+0x0007C330  .rdata   W  [world], send fail, to:marketdealer, cancel reservation list req, cmd:%d, game-tid:0x%.16I64X, wid:%d, pcdbid:0x%.16I64X, reservation-list-count:%d
+0x0007C460  .rdata   W  [world], packet decompose fail, cmd:%d, game-tid:0x%.16I64X, wid:%d, item-data-id:%d
+0x0007C520  .rdata   W  [world], service not available, cmd:%d, game-tid:0x%.16I64X, wid:%d, item-data-id:%d
+0x0007C5D0  .rdata   W  [world], get marketreader fail, cmd:%d, game-tid:0x%.16I64X, wid:%d, item-data-id:%d
+0x0007C680  .rdata   W  [world], recv, from:world(%d), cmd:%d, game-tid:0x%.16I64X, wid:%d, item-data-id:%d
+0x0007C730  .rdata   W  [world], send fail, to:marketreader, retrieve instant sale item lowest price req, cmd:%d, game-tid:0x%.16I64X, wid:%d, item-data-id:%d
+0x0007C880  .rdata   W  Source\PostOfficeChannel.cpp
+0x0007C8C0  .rdata   W  postofficed disconnected %d(%s:%d)
+0x0007C910  .rdata   W  [channel], 0x%.16I64X, %I64d, send, cmd:%d, postoffice-packet-version:%d, postofficeagent-packet-version:%d, economy-common-packet-version:%d, connection-type:%d
+0x0007CA58  .rdata   A  hiqqQcqoQhqosshqsssCQQqihqs;
+0x0007CA80  .rdata   W  == CRASH == [channel], 0x%.16I64X, %I64d, not authed session
+0x0007CB00  .rdata   W  Source\PostOfficePacketHandler.cpp
+0x0007CB50  .rdata   W  [channel], 0x%.16I64X, %I64d, decompose fail, cmd:%d, service-tid:0x%.16I64X, receipt-id:0x%.16I64X
+0x0007CC20  .rdata   W  [channel], 0x%.16I64X, %I64d, no such job, service-tid:0x%.16I64X, receipt-id:0x%.16I64X
+0x0007CCE0  .rdata   W  [tranjob],0x%016I64X, %d(%s), %d,recv, service-tid:0x%.16I64X, receipt-id:0x%.16I64X
+0x0007CD90  .rdata   W  [channel], 0x%.16I64X, %I64d, decompose fail, cmd:%d, service-tid:0x%.16I64X, receipt-id:0x%.16I64X, reason:%d
+0x0007CE70  .rdata   W  [channel], 0x%.16I64X, %I64d, no such job, cmd:%d, service-tid:0x%.16I64X, receipt-id:0x%.16I64X, reason:%d
+0x0007CF50  .rdata   W  [tranjob],0x%016I64X, %d(%s), %d,recv, cmd:%d, service-tid:0x%.16I64X, receipt-id:0x%.16I64X, reason:%d
+0x0007D020  .rdata   W  Source\ProxyChannel.cpp
+0x0007D050  .rdata   W  [channel], 0x%.16I64X, %I64d, [proxy], proxy session handler initialized, proxy-packet-handler:%p, market-search-handler:%p, market-search-fragment-flags:%p
+0x0007D190  .rdata   W  [channel], 0x%.16I64X, %I64d, accept
+0x0007D1E0  .rdata   W  == CRASH == [channel], 0x%.16I64X, %I64d, connect, invalid call
+0x0007D260  .rdata   W  [channel], 0x%.16I64X, %I64d, handle fail, no such market search cmd, cmd:%d
+0x0007D300  .rdata   W  [channel], 0x%.16I64X, %I64d, handle fail, no such proxy service cmd, cmd:%d
+0x0007D3A0  .rdata   W  [channel], 0x%.16I64X, %I64d, handle start, cmd:%d
+0x0007D410  .rdata   W  [channel], 0x%.16I64X, %I64d, handle end, cmd:%d
+0x0007D478  .rdata   W  send fail, cmd:%d
+0x0007D4A0  .rdata   A  hioqiiiqiiiqCqQQhsiiiiQqiiib;
+0x0007D4C0  .rdata   W  send ok, cmd:%d, game-account-id:%08X-%04X-%04X-%02X%02X-%02X%02X%02X%02X%02X%02X
+0x0007D570  .rdata   W  send fail, compose fail, cmd:%d
+0x0007D5B0  .rdata   W  send fail, invalid session, cmd:%d, game-account-id:%08X-%04X-%04X-%02X%02X-%02X%02X%02X%02X%02X%02X, pcdbid:0x%.16I64X, reason:%d
+0x0007D6C0  .rdata   W  send fail, compose fail, cmd:%d, game-account-id:%08X-%04X-%04X-%02X%02X-%02X%02X%02X%02X%02X%02X, pcdbid:0x%.16I64X, reason:%d
+0x0007D7C0  .rdata   W  send ok, cmd:%d, game-account-id:%08X-%04X-%04X-%02X%02X-%02X%02X%02X%02X%02X%02X, pcdbid:0x%.16I64X, reason:%d
+0x0007D8A0  .rdata   W  Source\ProxyTransaction.cpp
+0x0007D8E0  .rdata   W  == CRASH == [proxy transaction manager], list already exists.
+0x0007D960  .rdata   W  [ProxyTranManager], Remain Tran tid:%I64d gameaccountid:%08X-%04X-%04X-%02X%02X-%02X%02X%02X%02X%02X%02X, Session:0x%.16I64X, send searchitemfail
+0x0007DA90  .rdata   W  [SearchTranTimer], timer expired, invalid proxy tran info, tid:0x%.16I64X, gameAccountid:%08X-%04X-%04X-%02X%02X-%02X%02X%02X%02X%02X%02X. pcdbid:0x%I64X
+0x0007DBD0  .rdata   W  [SearchTranTimer], timer expired, failed to get worldchannel, tid:0x%.16I64X, gameAccountid:%08X-%04X-%04X-%02X%02X-%02X%02X%02X%02X%02X%02X. pcdbid:0x%I64X
+0x0007DD10  .rdata   W  [SearchTranTimer], timer expired, failed to send search item fail, tid:0x%.16I64X, gameAccountid:%08X-%04X-%04X-%02X%02X-%02X%02X%02X%02X%02X%02X. pcdbid:0x%I64X
+0x0007DE60  .rdata   W  [SearchTranTimer], timer expired, send ok, tid:0x%.16I64X, gameAccountid:%08X-%04X-%04X-%02X%02X-%02X%02X%02X%02X%02X%02X. pcdbid:0x%I64X
+0x0007DFE8  .rdata   W  REGISTER_BID
+0x0007E008  .rdata   W  Source\RegisterBidJob.cpp
+0x0007E040  .rdata   W  [tranjob],0x%016I64X, %d(%s), %d,check param fail, null request world
+0x0007E0D0  .rdata   W  0x%016I64X,%d,%d,%d,game-tid=0x%016I64X;sale-id=0x%016I64X;bid-id=0x%016I64X
+0x0007E170  .rdata   W  [tranjob],0x%016I64X, %d(%s), %d,check register bid already requested
+0x0007E200  .rdata   W  [tranjob],0x%016I64X, %d(%s), %d,send fail, to:world(%d), cmd:%d, reason:%d
+0x0007E2A0  .rdata   W  [tranjob],0x%016I64X, %d(%s), %d,send, to:world(%d), cmd:%d, reason:%d
+0x0007E330  .rdata   W  [tranjob],0x%016I64X, %d(%s), %d,send fail, to:world(%d), cmd:%d
+0x0007E3C0  .rdata   W  [tranjob],0x%016I64X, %d(%s), %d,send, to:world(%d), cmd:%d
+0x0007E440  .rdata   W  [tranjob],0x%016I64X, %d(%s), %d,register bid ok, game_tid:0x%.16I64X
+0x0007E4D0  .rdata   W  [tranjob],0x%016I64X, %d(%s), %d,register bid fail, reason:%d
+0x0007E550  .rdata   W  [tranjob],0x%016I64X, %d(%s), %d,register bid timeout
+0x0007E5F0  .rdata   W  REGISTER_PURCHASE
+0x0007E618  .rdata   W  Source\RegisterPurchaseJob.cpp
+0x0007E660  .rdata   W  0x%016I64X,%d,%d,%d,game-tid=0x%016I64X;sale-id=0x%016I64X;purchase-id=0x%016I64X
+0x0007E710  .rdata   W  [tranjob],0x%016I64X, %d(%s), %d,check register purchase already requested
+0x0007E7B0  .rdata   W  [tranjob],0x%016I64X, %d(%s), %d,register purchase ok, game_tid:0x%.16I64X
+0x0007E850  .rdata   W  [tranjob],0x%016I64X, %d(%s), %d,register purchase fail, reason:%d
+0x0007E8E0  .rdata   W  [tranjob],0x%016I64X, %d(%s), %d,register purchase timeout
+0x0007E988  .rdata   W  REGISTER_SALE
+0x0007E9A8  .rdata   W  Source\RegisterSaleJob.cpp
+0x0007E9E0  .rdata   W  [tranjob],0x%016I64X, %d(%s), %d,check param fail, sale item is NULL
+0x0007EA70  .rdata   W  0x%016I64X,%d,%d,%d,game-tid=0x%016I64X;sale-id=0x%016I64X
+0x0007EAF0  .rdata   W  [tranjob],0x%016I64X, %d(%s), %d,check register sale already requested
+0x0007EB80  .rdata   W  [tranjob],0x%016I64X, %d(%s), %d,sale_item is NULL
+0x0007EBF0  .rdata   W  [tranjob],0x%016I64X, %d(%s), %d,register sale ok, game_tid:0x%.16I64X
+0x0007EC80  .rdata   W  [tranjob],0x%016I64X, %d(%s), %d,register sale fail, reason:%d
+0x0007ED00  .rdata   W  [tranjob],0x%016I64X, %d(%s), %d,register sale timeout
+0x0007EDA0  .rdata   W  RESERVE_BID
+0x0007EDB8  .rdata   W  Source\ReserveBidJob.cpp
+0x0007EDF0  .rdata   W  [tranjob],0x%016I64X, %d(%s), %d,reserve ok
+0x0007EE50  .rdata   W  0x%016I64X,%d,%d,%d,bid-id=0x%016I64X
+0x0007EEA0  .rdata   W  [tranjob],0x%016I64X, %d(%s), %d,reserve fail
+0x0007EF00  .rdata   W  [tranjob],0x%016I64X, %d(%s), %d,get, reserve fail reason:%d
+0x0007EF80  .rdata   W  [tranjob],0x%016I64X, %d(%s), %d,reserve timeout
+0x0007EFF0  .rdata   W  [tranjob],0x%016I64X, %d(%s), %d,get, reservation data
+0x0007F090  .rdata   W  RESERVE_PURCHASE
+0x0007F0B8  .rdata   W  RESERVE_SALE
+0x0007F0D8  .rdata   W  Source\ReservePurchaseJob.cpp
+0x0007F120  .rdata   W  [tranjob],0x%016I64X, %d(%s), %d,send, to:craft(%d), cmd:%d
+0x0007F1A0  .rdata   W  [tranjob],0x%016I64X, %d(%s), %d,get, sale-id:0x%.16I64X, purchase-id:0x%.16I64X
+0x0007F250  .rdata   W  [tranjob],0x%016I64X, %d(%s), %d,send fail, to:world(%I64d), cmd:%d, purchaseid:0x%.16I64X
+0x0007F310  .rdata   W  0x%016I64X,%d,%d,%d,puchase-id=0x%016I64X
+0x0007F370  .rdata   W  [tranjob],0x%016I64X, %d(%s), %d,send, to:world(%I64d), cmd:%d, purchaseid:0x%.16I64X
+0x0007F450  .rdata   W  Source\ReserveSaleJob.cpp
+0x0007F490  .rdata   W  0x%016I64X,%d,%d,%d,sale-id=0x%016I64X
+0x0007F510  .rdata   W  UPDATE_BID_PRICE
+0x0007F538  .rdata   W  Source\UpdateBidPriceJob.cpp
+0x0007F580  .rdata   W  [tranjob],0x%016I64X, %d(%s), %d,update bid price ok
+0x0007F5F0  .rdata   W  [tranjob],0x%016I64X, %d(%s), %d,update bid price fail
+0x0007F660  .rdata   W  [tranjob],0x%016I64X, %d(%s), %d,get, update bid price fail reason:%d
+0x0007F6F0  .rdata   W  [tranjob],0x%016I64X, %d(%s), %d,update bid price timeout
+0x0007F770  .rdata   W  [tranjob],0x%016I64X, %d(%s), %d,get, update bid price data
+0x0007F818  .rdata   W  UPDATE_SALE_PRICE
+0x0007F840  .rdata   W  Source\UpdateSalePriceJob.cpp
+0x0007F880  .rdata   W  [tranjob],0x%016I64X, %d(%s), %d,update sale price ok
+0x0007F8F0  .rdata   W  [tranjob],0x%016I64X, %d(%s), %d,update sale price fail
+0x0007F960  .rdata   W  [tranjob],0x%016I64X, %d(%s), %d,get, update sale price fail reason:%d
+0x0007F9F0  .rdata   W  [tranjob],0x%016I64X, %d(%s), %d,update sale price timeout
+0x0007FA70  .rdata   W  [tranjob],0x%016I64X, %d(%s), %d,get, update sale price data
+0x0007FB20  .rdata   W  Source\WorldChannel.cpp
+0x0007FB50  .rdata   W  [channel], 0x%.16I64X, %I64d, send fail, cmd:%d
+0x0007FBB0  .rdata   W  [channel], 0x%.16I64X, %I64d, send, cmd:%d, game-tid:%I64d
+0x0007FC28  .rdata   A  hiqqQQqcCqQqqqiQihiis;
+0x0007FC40  .rdata   W  [channel], 0x%.16I64X, %I64d, packet compose fail, cmd:%d
+0x0007FCC0  .rdata   W  [channel], 0x%.16I64X, %I64d, send fail, compose fail, cmd:%d, seller-pcdbid:0x%.16I64X
+0x0007FD70  .rdata   W  [channel], 0x%.16I64X, %I64d, send, cmd:%d, seller-pcdbid:0x%.16I64X, reason:%d
+0x0007FE10  .rdata   A  hiqqCqqqhsqqiQihiis;
+0x0007FE30  .rdata   W  [channel], 0x%.16I64X, %I64d, send fail, compose fail, cmd:%d, bidder-pcdbid:0x%.16I64X
+0x0007FEE0  .rdata   W  [channel], 0x%.16I64X, %I64d, send, cmd:%d, bidder-pcdbid:0x%.16I64X, reason:%d
+0x0007FF80  .rdata   A  hqqCqQ;
+0x0007FF90  .rdata   W  [channel], 0x%.16I64X, %I64d, send, cmd:%d, bidder-pcdbid:0x%.16I64X
+0x00080020  .rdata   W  [channel], 0x%.16I64X, %I64d, send fail, compose fail, cmd:%d, bidder-pcdbid:0x%.16I64X, fail-reason:%d
+0x000800F0  .rdata   W  [channel], 0x%.16I64X, %I64d, send, cmd:%d, bidder-pcdbid:0x%.16I64X, fail-reason:%d
+0x000801A0  .rdata   A  hioqQiqqqQiqqqCqQhsqqqqQqiQiis;
+0x000801BE  .rdata   W  ;[channel], 0x%.16I64X, %I64d, send fail, invalid session, cmd:%d, game-account-id:%08X-%04X-%04X-%02X%02X-%02X%02X%02X%02X%02X%02X, pcdbid:0x%.16I64X, reason:%d
+0x00080310  .rdata   W  [channel], 0x%.16I64X, %I64d, send fail, not connected, cmd:%d, game-account-id:%08X-%04X-%04X-%02X%02X-%02X%02X%02X%02X%02X%02X, pcdbid:0x%.16I64X, reason:%d
+0x00080450  .rdata   W  send fail, compose reservation-list fail, cmd:%d
+0x000804C0  .rdata   W  [channel], 0x%.16I64X, %I64d, send ok, cmd:%d, game-tid:%I64d, pcdbid:0x%.16I64X, reservation-count:%d
+0x00080590  .rdata   W  [channel], 0x%.16I64X, %I64d, send ok, cmd:%d, game-tid:%I64d, pcdbid:0x%.16I64X, fail-reason:%d
+0x00080660  .rdata   W  [channel], 0x%.16I64X, %I64d, send ok, cmd:%d, game-tid:%I64d, pcdbid:0x%.16I64X
+0x00080710  .rdata   W  [channel], 0x%.16I64X, %I64d, send, cmd:%d, lowest-price:%I64d
+0x00080790  .rdata   W  [channel], 0x%.16I64X, %I64d, send fail, compose fail, cmd:%d, fail-reason:%d
+0x00080830  .rdata   W  [channel], 0x%.16I64X, %I64d, send, cmd:%d, fail-reason:%d
+0x000808B0  .rdata   W  [worldmgr], world session manager initialized, packet-handler-list:%p, cmd-offset:%d
+0x00080960  .rdata   W  [worldmgr], world session manager finalized
+0x000809C0  .rdata   W  [worldmgr], setup world list fail, invalid xmlfile
+0x00080A28  .rdata   W  XmlReader_sv64.dll
+0x00080A50  .rdata   A  GetInterfaceVersion
+0x00080A68  .rdata   A  CreateXmlReader
+0x00080A78  .rdata   A  DestroyXmlReader
+0x00080A90  .rdata   W  [worldmgr], setup world list fail, %s missing
+0x00080AF0  .rdata   W  [worldmgr], setup world list fail, create xmlreader fail
+0x00080B70  .rdata   W  [worldmgr], setup world list fail, xml version mismatch, current-version:%s, load-version:%s
+0x00080C30  .rdata   W  [worldmgr], setup world list fail, init xmlreader fail
+0x00080CA0  .rdata   W  [worldmgr], setup world list fail, read xml file fail
+0x00080D10  .rdata   W  gamed
+0x00080D28  .rdata   W  ip-address
+0x00080D40  .rdata   W  [worldmgr], setup world list exception, invalid attribute value, line:%d
+0x00080DE0  .rdata   W  [worldmgr], setup world list exception, unknown element '%s', line:%d
+0x00080E70  .rdata   W  [worldmgr], setup world list with xml complete, xml:%s
+0x00080EE0  .rdata   W  [worldmgr], setup world list fail, null list
+0x00080F40  .rdata   W  [worldmgr], world #%d's ip/port changed, ip:%s, port:%d
+0x00080FB0  .rdata   W  [worldmgr], world #%d added, ip:%s, port:%d
+0x00081010  .rdata   W  [worldmgr], setup world list complete, world-count:%d
+0x00081080  .rdata   W  == CRASH == [worldmgr], create world list xml fail, invalid parameter
+0x00081110  .rdata   W  [worldmgr], create world list xml fail, create file fail
+0x00081190  .rdata   W  [worldmgr], create world list xml fail, analyze path fail
+0x00081210  .rdata   W  [worldmgr], create world list xml fail, not fully qualified file name, xml:%s
+0x000812B0  .rdata   W  [worldmgr], create world list xml fail, make path fail
+0x00081320  .rdata   W  [worldmgr], create world list xml fail, make directory fail
+0x000813A0  .rdata   W  <?xml version='1.0' encoding='UTF-8'?>
+0x000813F8  .rdata   W  <gamed-list>
+0x00081420  .rdata   W      <!-- <gamed wid='[world-id]' ip-address='[internal-IP]' internal-port='[internal-port]'/> -->
+0x000814E8  .rdata   W  </gamed-list>
+0x00081510  .rdata   W  [worldmgr], register world fail; null world parameter
+0x00081580  .rdata   W  [worldmgr], world registered, wid:%d, ip:%s, port:%d
+0x000815F0  .rdata   W  [worldmgr], register world fail; already exists, req-wid:%d, req-ip:%s, req-port:%d
+0x000816A0  .rdata   W  [worldmgr], replace world fail; null parameter
+0x00081700  .rdata   W  [channel], 0x%.16I64X, %I64d, close without channel
+0x000817A0  .rdata   W  source\Packet.cpp
+0x000817C8  .rdata   A  source\Packet.cpp
+0x000817E0  .rdata   W  == CRASH == [packet], invalid pdr
+0x00081830  .rdata   W  == CRASH == [packet], invalid CurHeader
+0x00081880  .rdata   W  [packet], pdr->offset %d >= CurHeader->size %d - HEADER_SIZE %d
+0x00081900  .rdata   W  source\PacketUtil.cpp
+0x00081930  .rdata   A  source\PacketUtil.cpp
+0x00081950  .rdata   W  [packet], packet is null pointer
+0x000819A0  .rdata   W  [packet], not enough free size in packet, free size:%d, format:%s
+0x00081A30  .rdata   W  [packet], too many nested Repeat Format, current depth:%d, format:%s
+0x00081AC0  .rdata   W  [packet], invalid PushRepeatCount call when format is not 'C', format:%s, index:%d
+0x00081B70  .rdata   W  [packet], invalid PushRepeatCount call when inner format is not 'C', format:%s, index:%d, innerFormat:%s, innerIndex:%d
+0x00081C60  .rdata   W  [packet], invalid pop opertion , top:%d
+0x00081CB0  .rdata   W  [packet], invalid pop repeat operation when format's start[top] is not 'C', format:%s, top:%d, start[top]:%d
+0x00081D90  .rdata   W  [packet], invalid pop repeat operation when sub format's start[top] is not 'C', format:%s, subformat:%s, top:%d, start[top]:%d
+0x00081E90  .rdata   W  [packet], invalid buffer size, size:%d
+0x00081EE0  .rdata   W  == CRASH == [packet], invalid format index, index:%d, char:%d
+0x00081F98  .rdata   W  %s%s
+0x00081FA8  .rdata   A  ACCESS_VIOLATION
+0x00081FC0  .rdata   A  DATATYPE_MISALIGNMENT
+0x00081FD8  .rdata   A  BREAKPOINT
+0x00081FE8  .rdata   A  SINGLE_STEP
+0x00081FF8  .rdata   A  ARRAY_BOUNDS_EXCEEDED
+0x00082010  .rdata   A  FLT_DENORMAL_OPERAND
+0x00082028  .rdata   A  FLT_DIVIDE_BY_ZERO
+0x00082040  .rdata   A  FLT_INEXACT_RESULT
+0x00082058  .rdata   A  FLT_INVALID_OPERATION
+0x00082070  .rdata   A  FLT_OVERFLOW
+0x00082080  .rdata   A  FLT_STACK_CHECK
+0x00082090  .rdata   A  FLT_UNDERFLOW
+0x000820A0  .rdata   A  INT_DIVIDE_BY_ZERO
+0x000820B8  .rdata   A  INT_OVERFLOW
+0x000820C8  .rdata   A  PRIV_INSTRUCTION
+0x000820E0  .rdata   A  IN_PAGE_ERROR
+0x000820F0  .rdata   A  ILLEGAL_INSTRUCTION
+0x00082108  .rdata   A  NONCONTINUABLE_EXCEPTION
+0x00082128  .rdata   A  STACK_OVERFLOW
+0x00082138  .rdata   A  INVALID_DISPOSITION
+0x00082150  .rdata   A  GUARD_PAGE
+0x00082160  .rdata   A  INVALID_HANDLE
+0x00082170  .rdata   A  USER_ASSERT_FAILED
+0x0008218C  .rdata   A  Registers:
+0x000821A0  .rdata   A  RAX=%016I64X  RBX=%016I64X  RCX=%016I64X  RDX=%016I64X
+0x000821D8  .rdata   A  RSI=%016I64X  RDI=%016I64X  RBP=%016I64X  RSP=%016I64X
+0x00082210  .rdata   A  RIP=%016I64X  FLG=%016X   R8=%016I64X   R9=%016I64X
+0x00082245  .rdata   A  R10=%016I64X  R11=%016I64X  R12=%016I64X  R13=%016I64X
+0x0008227D  .rdata   A  R14=%016I64X  R15=%016I64X
+0x000822A0  .rdata   W  dbghelp.dll
+0x000822B8  .rdata   A  SymInitialize
+0x000822C8  .rdata   A  SymCleanup
+0x000822D8  .rdata   A  StackWalk64
+0x000822E8  .rdata   A  SymFunctionTableAccess64
+0x00082308  .rdata   A  SymGetModuleBase64
+0x00082320  .rdata   A  SymGetSymFromAddr64
+0x00082338  .rdata   A  SymGetLineFromAddr64
+0x00082350  .rdata   A  SymGetOptions
+0x00082360  .rdata   A  SymSetOptions
+0x00082370  .rdata   A  MiniDumpWriteDump
+0x0008238C  .rdata   A  Call Stacks:
+0x000823A0  .rdata   A  0x%016I64X
+0x000823B0  .rdata   A    %s() + %I64d byte(s)
+0x000823D3  .rdata   A  [0x%016I64X 0x%016I64X 0x%016I64X 0x%016I64X]
+0x0008240B  .rdata   A  {%s, line %d + %d byte(s)}
+0x0008242B  .rdata   A  {%s, line %d}
+0x00082448  .rdata   W  source\CrashHandler.cpp
+0x00082478  .rdata   A  source\CrashHandler.cpp
+0x0008248E  .rdata   W  p.\log\
+0x000824A0  .rdata   W  fatal\
+0x000824B8  .rdata   W  %Y%m%d-%H%M%S
+0x000824D8  .rdata   W  ,%d),
+0x000824F0  .rdata   W  ***************************************
+0x00082550  .rdata   W  ** EXCEPTION_STACK_OVERFLOW occurred **
+0x000825A8  .rdata   W  %s%s(%d)
+0x000825C0  .rdata   W  %sMain(%d)
+0x000825D8  .rdata   W  ,%Y%m%d-%H%M%S
+0x000825F8  .rdata   W  .log
+0x00082608  .rdata   W  ,tiny.dmp
+0x00082620  .rdata   W  .dmp
+0x00082630  .rdata   A  %Y/%m/%d %H:%M:%S
+0x00082648  .rdata   A  Time: %s
+0x00082658  .rdata   A  Code: %s [%08X]
+0x00082670  .rdata   A  Address: %016p %s [%04X:%016I64X]
+0x00082698  .rdata   A  Assert Failed: %s, %d
+0x000826B0  .rdata   A  Assert Description: %S
+0x000826D0  .rdata   A  Crashed at 
+0x000826E0  .rdata   A  %s() + %I64d byte(s)
+0x00082700  .rdata   A   {%s, line %d + %d byte(s)}
+0x00082720  .rdata   A   {%s, line %d}
+0x00082738  .rdata   A  Write to
+0x00082748  .rdata   A  Read from
+0x00082758  .rdata   A  Access Violataion: %s 0x%Ix
+0x00082780  .rdata   W  alert-sender
+0x000827A0  .rdata   W  source\AlertSender.cpp
+0x000827D0  .rdata   W  %s%s,
+0x00082838  .rdata   W  undef6
+0x00082848  .rdata   W  undef5
+0x00082858  .rdata   W  undef4
+0x00082868  .rdata   W  undef3
+0x00082878  .rdata   W  undef2
+0x00082888  .rdata   W  undef1
+0x00082898  .rdata   W  archive
+0x000828A8  .rdata   W  resource
+0x000828C0  .rdata   W  notice
+0x000828D0  .rdata   W  trace
+0x000828E0  .rdata   W  debug
+0x000828F0  .rdata   W  error
+0x00082908  .rdata   W  source\Log.cpp
+0x00082928  .rdata   W  %s, error: %d, msg: %s
+0x00082980  .rdata   W  RELOADING
+0x00082998  .rdata   W  COOLDOWNED
+0x000829B0  .rdata   W  COOLDOWNING
+0x000829C8  .rdata   W  FLUSHING
+0x000829E0  .rdata   W  INVALID
+0x000829F0  .rdata   W  RUNNING
+0x00082A00  .rdata   W  STARTING
+0x00082A18  .rdata   W  STOPPING
+0x00082A30  .rdata   W  STOPPED
+0x00082A40  .rdata   W  UNKNOWN
+0x00082A50  .rdata   W  service
+0x00082A60  .rdata   W  --conf
+0x00082A70  .rdata   W  --uninstall
+0x00082A88  .rdata   W  --install
+0x00082AA0  .rdata   W  --text
+0x00082AB0  .rdata   W  --window-exitcmd
+0x00082AD8  .rdata   W  --window
+0x00082AF0  .rdata   W  --version
+0x00082B08  .rdata   W  --help
+0x00082B18  .rdata   W  Usage: %s [<option>]
+0x00082B48  .rdata   W        %s
+0x00082B60  .rdata   W          : this screen.
+0x00082B90  .rdata   W          : version.
+0x00082BC0  .rdata   W          : window console mode. DEFAULT
+0x00082C10  .rdata   W          : window console mode and exit cmd
+0x00082C68  .rdata   W          : text console mode.
+0x00082CB0  .rdata   W        %s [<postfix>] [<confdir>]
+0x00082D00  .rdata   W          : install service [with service name <postfix>] [with config dir <confdir>].
+0x00082DB0  .rdata   W        %s [<postfix>]
+0x00082DE0  .rdata   W          : uninstall service [with service name <postfix>].
+0x00082E58  .rdata   W  source\Daemon.cpp
+0x00082E80  .rdata   W  == CRASH == [daemon], invalid run mode
+0x00082ED0  .rdata   A  source\Daemon.cpp
+0x00082EF0  .rdata   W  0.0.210.359
+0x00082F10  .rdata   W  %s %s %s / PlatformBinary server %s
+0x00082F60  .rdata   W  [%s], cannot open console, daemon: %s
+0x00082FB0  .rdata   W  [%s], cannot start, daemon: %s
+0x00082FF0  .rdata   W  [%s], reload failed; not running
+0x00083040  .rdata   W  [%s], cooldown failed; not running
+0x00083090  .rdata   W  [%s], starting, daemon: %s, version: %s
+0x000830E0  .rdata   W  [%s], log initialize failed, daemon: %s
+0x00083130  .rdata   W  [%s], Starting, daemon: %s, version: %s, desc: %s
+0x000831A0  .rdata   W  [%s], Network Configuration, daemon: %s, hostname: %s, public: %s, internal: %s
+0x00083240  .rdata   W  [%s], initialize error, daemon: %s
+0x00083290  .rdata   W  [%s], network initialize error, daemon: %s
+0x000832E8  .rdata   W  [%s], onStart fail, daemon: %s
+0x00083330  .rdata   W  [%s], start, daemon: %s, version: %s, loading time: %I64d
+0x000833B0  .rdata   W  [%s], start, daemon: %s, version: %s
+0x00083400  .rdata   W  [%s], stop, daemon: %s, version: %s
+0x00083450  .rdata   W  [%s], stopping, daemon: %s, version: %s
+0x000834A0  .rdata   W  [%s], stopped, daemon: %s, version: %s
+0x000834F0  .rdata   W  [%s], service control dispatcher faild, daemon: %s, code: %s
+0x00083570  .rdata   W  %d.%d.%d.%d
+0x00083590  .rdata   W  [%s], internal address is not found; set public address
+0x00083600  .rdata   W  [%s], public address is not found
+0x00083650  .rdata   W  [%s], no wait; wait interval is less than threshold, wait: %d, threshold: %d
+0x00083770  .rdata   W  %04d/%02d/%02d-%02d:%02d:%02d%s%s
+0x000837B8  .rdata   W  source\RefCntObject.cpp
+0x000837F0  .rdata   W  [refcnt-history], already dumped, ptr:0x%p, tag:0x%08x
+0x00083860  .rdata   W  [refcnt-history], history dump, ptr:0x%p, tag:0x%08x, history-count:%d, history-max:%d
+0x00083910  .rdata   W  unknown_file
+0x00083930  .rdata   W  none
+0x00083940  .rdata   W  addref
+0x00083950  .rdata   W  delref
+0x00083960  .rdata   W  [refcnt-history], ptr:0x%p, tag:0x%08x, time:%s, thread-id:%d, seq:%d, op:%s, ref:%d, calc-ref:%d, file:%s, line:%d
+0x00083A48  .rdata   W  source\Memory.cpp
+0x00083A70  .rdata   W  == CRASH == [memory], already initialized memory manager, section: %d
+0x00083B00  .rdata   W  source\Session.cpp
+0x00083B30  .rdata   W  [session], Connection::AsyncConnect failed, id:%I64x, this:%p, error:%d
+0x00083BC0  .rdata   W  [session], OnConnect failed, id:%I64x, this:%p
+0x00083C20  .rdata   W  [session], connect to, port id: %u, id:%I64x, this:%p, ip:%s, port:%d
+0x00083CB0  .rdata   W  [session], Connection::Accept failed, id:%I64x, this:%p, error:%d
+0x00083D40  .rdata   W  [session], OnAccept failed, id:%I64x, this:%p
+0x00083DA0  .rdata   W  [session], accepted from, port id: %u, session id:%I64x, this:%p, ip:%s, port:%d, socket:%p
+0x00083E60  .rdata   W  [session], trying to reconnect after %d msec, id:%I64x, this:%p, addr:(%s:%d)
+0x00083F00  .rdata   W  [session], network module is terminated; cancel reconnect, id:%I64x, this:%p
+0x00083FA0  .rdata   W  [session], cannot reconnect session; option is not set or no timer, id:%I64x, this:%p
+0x00084050  .rdata   W  [session], connect is alive; cannot reconnect, id:%I64x, this:%p, state:%d
+0x000840F0  .rdata   W  [session], connect timeout, id:%I64x, this:%p
+0x00084150  .rdata   W  [session], reconnect failed; add to global timer error, id:%I64x, this:%p
+0x000841F0  .rdata   W  [session], invalid state; cancel reconnect, id:%I64x, this:%p, state:%d
+0x00084280  .rdata   W  [session], reconnect failed; add to global timer error, id:%I64x, this:%p, error:%d
+0x00084330  .rdata   W  [session], something remain to send, id:%I64x, this:%p
+0x000843A0  .rdata   W  true
+0x000843B0  .rdata   W  false
+0x000843C0  .rdata   W  [session], close called; stop reconnect, id:%I64x, this:%p, state:%d, result:%s
+0x00084460  .rdata   W  [session], close called; remove session, id:%I64x, this:%p, state:%d
+0x000844F0  .rdata   W  [session], close called; don't remove session, id:%I64x, this:%p, state:%d
+0x00084590  .rdata   W  [session], recv error, not connected, id:%I64x, this:%p, state:%d
+0x00084620  .rdata   W  [session], recv error; Connection::AsyncRecv failed, id:%I64x, this:%p, error:%d
+0x000846D0  .rdata   W  [session], recv zero; socket has closed, id:%I64x, this:%p
+0x00084750  .rdata   W  [session], invalid received size, id:%I64x, this:%p, bytes:%d
+0x000847D0  .rdata   W  [session], handle packet failed, id:%I64x, this:%p
+0x00084840  .rdata   W  [session], next recv error, id:%I64x, this:%p, error:%d
+0x000848B0  .rdata   W  [session], next send error, id:%I64x, this:%p, error:%d
+0x00084920  .rdata   W  [session], CompleteAsyncConnect failed, id:%I64x, this:%p, error:%d
+0x000849B0  .rdata   W  [session], first recv error, id:%I64x, this:%p, error:%d
+0x00084A30  .rdata   W  == CRASH == [session], invalid event, id:%I64x, this:%p, context:%d
+0x00084AC0  .rdata   W  [session], packet handler failed, id:%I64x, this:%p, port-running:%s
+0x00084B50  .rdata   W  [session], clear recv buffer error, id:%I64x, this:%p
+0x00084BC0  .rdata   A  source\Session.cpp
+0x00084BE0  .rdata   W  == CRASH == [session], packet concatenater parameter is NULL, id:%I64x, this:%p
+0x00084C80  .rdata   W  == CRASH == [session], packet concatenater is already set, id:%I64x, this:%p
+0x00084D20  .rdata   W  [session], cannot send packet; not connected, id:%I64x, this:%p, state:%d, socket:%I32x
+0x00084DD0  .rdata   W  [session], cannot send packet; async send failed, id:%I64x, this:%p, state:%d, socket:%I32x, error:%d
+0x00084F18  .rdata   W  %s %s
+0x00084F30  .rdata   W  %04d/%02d/%02d-%02d:%02d:%02d.%03d%s%s
+0x00084F80  .rdata   W  source\LogFile.cpp
+0x00084FA8  .rdata   W  %04d%02d%02d-%02d_%02d
+0x00084FD8  .rdata   W  %04d%02d%02d-%02d
+0x00085000  .rdata   W  %04d%02d%02d-%02d%02d%02d
+0x00085038  .rdata   W  _%03d.log
+0x00085050  .rdata   A  source\LogFile.cpp
+0x00085070  .rdata   W  [log], file create error, fname:%s, error:%d, trycount:%d
+0x000850E8  .rdata   W  (%s),
+0x00085128  .rdata   W  source\Network.cpp
+0x00085150  .rdata   A  source\Network.cpp
+0x00085168  .rdata   W  CreateIoCompletionPort
+0x00085198  .rdata   W  Worker Thread Initialize Error
+0x000851E0  .rdata   W  Crypt Module initialized failed(%d)
+0x00085228  .rdata   W  WSAStartup
+0x00085240  .rdata   W  WSASocket()
+0x00085258  .rdata   W  WSAIoctl()
+0x000852A0  .rdata   W  source\PacketBufferHandler.cpp
+0x000852E0  .rdata   W  == CRASH == [session], TrustedPacketBufferHandler; invalid packet size, id:%I64X, header->size:%d
+0x000853A8  .rdata   W  source\Channel.cpp
+0x000853D0  .rdata   A  source\Channel.cpp
+0x000853F0  .rdata   W  [channel], cannot find port, port:%d
+0x00085440  .rdata   W  [channel], cannot make session, port:%d, ip:%s, portno:%d
+0x000854C0  .rdata   W  Channel(%p, %I64X), session(%p, %I64X), removing session(%p, %I64X)
+0x00085590  .rdata   W  %s\%s
+0x000855A0  .rdata   W  [config], cannot load xml reader library, file: %s
+0x00085610  .rdata   W  [config], xml reader check version failed, file: %s, required: %s, loaded: %s, platform binary:%d
+0x000856E0  .rdata   W  [config], xml reader library initialize failed.
+0x00085740  .rdata   A  CreateXmlConfigReader
+0x00085758  .rdata   A  DestroyXmlConfigReader
+0x00085770  .rdata   A  EncodeToConfigPacket
+0x00085788  .rdata   A  DecodeFromConfigPacket
+0x000857A0  .rdata   W  [config], cannot create xml config, file: %s
+0x00085800  .rdata   W  [config], xml config library initialize failed, file: %s, error: %s
+0x00085890  .rdata   W  [config], cannot load config, file: %s, error: %s
+0x000858F8  .rdata   W  source\DaemonConfig.cpp
+0x00085928  .rdata   W  [%s], ==== %s ====
+0x00085950  .rdata   W  [%s], %s : %d
+0x00085970  .rdata   W  [%s], %s : %I64d
+0x00085998  .rdata   W  [%s], %s : %f
+0x000859C8  .rdata   W  [%s], %s : %s
+0x000859F8  .rdata   W  Unknown type %C
+0x00085A18  .rdata   W  source\PacketBuffer.cpp
+0x00085A48  .rdata   A  source\PacketBuffer.cpp
+0x00085A5E  .rdata   W  pCompose overflow.
+0x00085A88  .rdata   W  length underflow
+0x00085AB0  .rdata   W  string buffer is too small
+0x00085AE8  .rdata   W  length overflow
+0x00085B08  .rdata   W  src size underflow
+0x00085B30  .rdata   W  not enough buffer
+0x00085B58  .rdata   W  buffer overflow
+0x00085B78  .rdata   W  invalid property type id
+0x00085BB0  .rdata   W  src count underflow
+0x00085BD8  .rdata   W  Decompose overflow.
+0x00085C00  .rdata   W  PacketBuffer, cannot ecrypt packet, error-code:%d
+0x00085C70  .rdata   W  == CRASH == [PacketBuffer], _list
+0x00085CB4  .rdata   W   NULL
+0x00085CC4  .rdata   W   _count(%d)
+0x00085D10  .rdata   W  source\Thread.cpp
+0x00085D38  .rdata   W  source\LogBuffer.cpp
+0x00085D70  .rdata   W  == CRASH == [LogBuffer], _list
+0x00085DAE  .rdata   W   NULL
+0x00085DBE  .rdata   W   _count(%d)
+0x00085E78  .rdata   W  source\LogMedia.cpp
+0x00085ED0  .rdata   W  source\DelayedRelease.cpp
+0x00085F10  .rdata   W  [delayed release], allocation failed, callback:%p, ref1:%p, ref2:%p, ref3:%p
+0x000860D0  .rdata   W  state-ok2
+0x000860E8  .rdata   W  state-req2
+0x00086100  .rdata   W  state-ok
+0x00086118  .rdata   W  state-req
+0x00086130  .rdata   W  cooldown-fail
+0x00086150  .rdata   W  cooldown-ok
+0x00086168  .rdata   W  cooldown-req
+0x00086188  .rdata   W  reload-fail
+0x000861A0  .rdata   W  reload-ok
+0x000861B8  .rdata   W  reload-req
+0x000861D0  .rdata   W  PipeCommandProcess
+0x000861F8  .rdata   W  PipeConsole
+0x00086210  .rdata   W  source\PipeConsole.cpp
+0x00086240  .rdata   W  [pipe-console], cannot start pipe command process thread, error:%d
+0x000862D0  .rdata   W  [pipe-console], cannot start pipe thread, error:%d
+0x00086338  .rdata   W  error "invalid cmd"
+0x00086360  .rdata   W  [pipe-console], invalid request, cmd:%s
+0x000863B0  .rdata   W  thread frozen, name:%s, id:0x%08x
+0x00086400  .rdata   W  [thread], thread frozen, name:%s, id:0x%08x, frozen-seconds:%d, max-frozen-seconds:%d
+0x000864B0  .rdata   A  source\PipeConsole.cpp
+0x000864C8  .rdata   W  "%s" 
+0x000864D8  .rdata   W  "%s:%s" 
+0x000864F0  .rdata   W  %s %s %s
+0x00086508  .rdata   W  %s %s %s %s
+0x00086520  .rdata   W  [pipe-console], WaitForMultipleObject error, error:%d
+0x00086590  .rdata   W  [pipe-console], connect failed, error:%d
+0x000865F0  .rdata   W  [pipe-console], invalid pipe state, state:%d
+0x00086650  .rdata   W  \\.\pipe\bns_daemon_%08x
+0x00086690  .rdata   W  [pipe-console], cannot initialize pipe; create event failed, error:%d
+0x00086720  .rdata   W  [pipe-console], cannot initialize pipe; create named pipe failed, error:%d
+0x000867C0  .rdata   W  [pipe-console], cannot connect pipe; ConnectNamedPipe failed, error:%d
+0x00086850  .rdata   W  [pipe-console], disconnect named pipe failed, error:%d
+0x00086910  .rdata   W  source\Timer.cpp
+0x00086938  .rdata   A  source\Timer.cpp
+0x00086950  .rdata   W  TimerQueue::Remove() Error, timer index = %d
+0x000869B8  .rdata   W  WinMsgHandler
+0x000869D8  .rdata   W  source\WindowConsole.cpp
+0x00086A10  .rdata   W  == CRASH == [console], already opened
+0x00086A60  .rdata   W  bsConsole_sv64.dll
+0x00086A88  .rdata   A  CreateConsoleWindow
+0x00086AA0  .rdata   A  DestroyConsoleWindow
+0x00086B50  .rdata   W  source\WinServiceConsole.cpp
+0x00086B90  .rdata   A  source\WinServiceConsole.cpp
+0x00086BB0  .rdata   W  RegisterServiceCtrlHandler failed
+0x00086C00  .rdata   W  reportStatusToSCManager(SERVICE_START_PENDING) failed
+0x00086C70  .rdata   W  Daemon Start failed
+0x00086C98  .rdata   W  SetServiceStatus failed
+0x00086CC8  .rdata   W  %s (0x%x)
+0x00086CE8  .rdata   W  %s %s: %d
+0x00086D00  .rdata   W  Unable to register [%s] - %s
+0x00086D40  .rdata   W   "--conf=%s"
+0x00086D68  .rdata   W  [%s] was registered.
+0x00086D98  .rdata   W  CreateService failed - %s
+0x00086DD0  .rdata   W  OpenSCManager failed - %s
+0x00086E08  .rdata   W  Stopping [%s]...
+0x00086E32  .rdata   W  [%s] was stopped.
+0x00086E5A  .rdata   W  Failed to stop [%s].
+0x00086E88  .rdata   W  [%s] was unregistered.
+0x00086EB8  .rdata   W  DeleteService failed - %s
+0x00086EF0  .rdata   W  OpenService failed - %s
+0x00086FA0  .rdata   W  == CRASH == [memory], do not use this function
+0x00087000  .rdata   W  E:\DailyBuild01\MarketAgent-GARENA-0.0.210\depot\Branch\210GRN\Program\Server\BloodLib\include\MemoryManager.h
+0x000870E0  .rdata   W  == CRASH == [memory], Page Pool Memory Manager already initialized
+0x00087168  .rdata   W  source\MemoryManager.cpp
+0x000871A0  .rdata   W  == CRASH == [memory], Page Pool Memory Manager initialization failed, size: %d
+0x00087240  .rdata   W  == CRASH == [memory], Page Pool Memory Manager allocation size is invalid, size: %d
+0x000872F0  .rdata   W  == CRASH == [memory], static page memory manager initialization failed, page: %p, size: %d, allocated: %d
+0x000873D0  .rdata   W  [memory], static page memory not initialized
+0x00087430  .rdata   W  [memory], static page memory full, free size: %d, size: %d
+0x000874A8  .rdata   A  deque<T> too long
+0x00087560  .rdata   W  == CRASH == [session], send parameter is invalid, count %d, pbufferList: %p
+0x000875F8  .rdata   W  source\SessionBuffer.cpp
+0x00087630  .rdata   W  == CRASH == [session], cannot remove send buffer; curSendingList is NULL, session-id:%I64X, sent-size:%u, context-buffer:0x%p, context-buffer-count:%d
+0x00087760  .rdata   W  == CRASH == [session], SessionSendBuffer Initialize error
+0x000877E0  .rdata   W  == CRASH == [port], not cleared, id: %d
+0x00087830  .rdata   W  source\Port.cpp
+0x00087850  .rdata   W  == CRASH == [port], session pool is already initialized, id: %d
+0x000878D0  .rdata   W  [port], cannot make session, id: %d
+0x00087920  .rdata   W  == CRASH == [port], invalid session in removing, id: %d
+0x00087990  .rdata   A  source\Port.cpp
+0x0008799E  .rdata   W  pInitialize first!
+0x000879D0  .rdata   W  [session], removed, port-id:%u, session-id:%I64x, session:%p
+0x00087A50  .rdata   W  Session List if full, %d
+0x00087A90  .rdata   W  [port], Cannot find empty slot in session list, id: %d
+0x00087B00  .rdata   W  [session], created, port-id:%u, session-id:%I64x, session:%p
+0x00087BC0  .rdata   W  source\Connection.cpp
+0x00087BF0  .rdata   A  source\Connection.cpp
+0x00087C10  .rdata   W  [connection], Accept failed, invalid parameter SOCKET:0x%I64x, ipaddress:%d, port:%d
+0x00087CC0  .rdata   W  ConnectEx()
+0x00087CE0  .rdata   W  [session], test, reconnect, this:%p, addr:(%s:%d)
+0x00087D48  .rdata   W  setsocketopt()
+0x00087D68  .rdata   W  WSARecv()
+0x00087D80  .rdata   W  WSASend()
+0x00087DA0  .rdata   W  setsockopt(), setup TCP_NODELAY opt failed
+0x00087DF8  .rdata   W  bind()
+0x00087E10  .rdata   W  IoWorker
+0x00087E28  .rdata   W  source\IoWorkerThread.cpp
+0x00087E60  .rdata   A  source\IoWorkerThread.cpp
+0x00087E80  .rdata   W  [worker], run flag has off; stop, id: %d
+0x00087EE0  .rdata   W  [worker], catch terminiate event, id: %d
+0x00087F40  .rdata   W  [worker], event object handle failed, id: %d
+0x00087FA0  .rdata   W  [worker], IOCP error, error: %d
+0x00087FE0  .rdata   W  [worker], stopped, id: %d
+0x00088040  .rdata   W  source\Listener.cpp
+0x00088068  .rdata   A  source\Listener.cpp
+0x00088080  .rdata   W  setsockopt(), TCP_NODELAY, TRUE
+0x000880C0  .rdata   W  CreateIoCompletionPort()
+0x00088100  .rdata   W  [listener], handle failed event received, port:%d, id:%u, socket:%I64x, internal:%I64x
+0x000881B0  .rdata   W  AcceptEx()
+0x000881D0  .rdata   W  [listener], port is not opened, id:%d, port:%d
+0x00088230  .rdata   W  setsockopt()
+0x00088250  .rdata   W  [listener], cannot make new session, port:%d, remote-address:(%s:%d)
+0x0008AB40  .rdata   A  >1%PhGeM~
+0x00092802  .rdata   A  /Ihl!n;
+0x000928AF  .rdata   A  |_/ijF
+0x000928F5  .rdata   A  sLyk@
+0x000929B2  .rdata   A  }UE?`P=
+0x00092A90  .rdata   A  fXSE/
+0x00092CBB  .rdata   A  !cLr@
+0x00092E8B  .rdata   A  *x  &2#
+0x000930F1  .rdata   A  R>o-q
+0x000931F1  .rdata   A  |91p0
+0x00093234  .rdata   A  e&H$w
+0x000932DF  .rdata   A  .q'5g
+0x00093326  .rdata   A  &TXU4B
+0x00093353  .rdata   A  OKn/!
+0x0009342A  .rdata   A  x]akzz
+0x00093435  .rdata   A  H%0!GXH
+0x00093603  .rdata   A  _LV8F
+0x00093645  .rdata   A  vM`NA
+0x00093651  .rdata   A  jQ|H+
+0x00093887  .rdata   A  0AUtx
+0x00094010  .data    A  .?AVtype_info@@
+0x00095AA8  .data    A  .?AVCrypto@@
+0x00095AC8  .data    A  .?AVCtr@@
+0x00095AE8  .data    A  .?AVCryptoMode@@
+0x00095B10  .data    A  .?AVAes128@@
+0x00095B30  .data    A  .?AVBlowfish@@
+0x00096140  .data    W  D:\log\MarketReaderAgent\fatal\
+0x00096350  .data    W  D:\log\MarketReaderAgent\fatal\marketA(20261128-111321,26748),
+0x0009E0A6  .rsrc    W  VS_VERSION_INFO
+0x0009E102  .rsrc    W  StringFileInfo
+0x0009E126  .rsrc    W  041204b0
+0x0009E13E  .rsrc    W  CompanyName
+0x0009E158  .rsrc    W  NCSoft
+0x0009E16E  .rsrc    W  FileDescription
+0x0009E190  .rsrc    W  Blade & Soul Market Agent
+0x0009E1CA  .rsrc    W  FileVersion
+0x0009E1E4  .rsrc    W  0, 0, 210, 380
+0x0009E20A  .rsrc    W  InternalName
+0x0009E224  .rsrc    W  MarketAgent
+0x0009E242  .rsrc    W  LegalCopyright
+0x0009E260  .rsrc    W  Copyright (C) 2007-2011, Team Bloodlust, NCSoft Corporation. All Rights Reserved.
+0x0009E30A  .rsrc    W  OriginalFilename
+0x0009E32C  .rsrc    W  MarketAgent.exe
+0x0009E352  .rsrc    W  ProductName
+0x0009E36C  .rsrc    W  Blade & Soul Market Agent
+0x0009E3A6  .rsrc    W  ProductVersion
+0x0009E3C4  .rsrc    W  0, 0, 210, 380
+0x0009E3EA  .rsrc    W  VarFileInfo
+0x0009E40A  .rsrc    W  Translation
+0x0009E428  .rsrc    A  <assembly xmlns="urn:schemas-microsoft-com:asm.v1" manifestVersion="1.0">
+0x0009E473  .rsrc    A    <trustInfo xmlns="urn:schemas-microsoft-com:asm.v3">
+0x0009E4AB  .rsrc    A      <security>
+0x0009E4BB  .rsrc    A        <requestedPrivileges>
+0x0009E4D8  .rsrc    A          <requestedExecutionLevel level="asInvoker" uiAccess="false"></requestedExecutionLevel>
+0x0009E538  .rsrc    A        </requestedPrivileges>
+0x0009E556  .rsrc    A      </security>
+0x0009E567  .rsrc    A    </trustInfo>
+0x0009E577  .rsrc    A  </assembly>
+0x0009F000  .imp     A  KERNEL32.dll
+0x0009F010  .imp     A  VirtualAlloc
+0x0009F020  .imp     A  SetCurrentDirectoryW
+0x0009F038  .imp     A  WaitForSingleObject
+0x0009F04E  .imp     A  ResetEvent
+0x0009F05C  .imp     A  CreateEventW
+0x0009F06C  .imp     A  SetEvent
+0x0009F078  .imp     A  FreeLibrary
+0x0009F086  .imp     A  LoadLibraryW
+0x0009F096  .imp     A  GetProcAddress
+0x0009F0A8  .imp     A  VirtualQuery
+0x0009F0B8  .imp     A  HeapAlloc
+0x0009F0C4  .imp     A  SetUnhandledExceptionFilter
+0x0009F0E2  .imp     A  GetCurrentProcess
+0x0009F0F6  .imp     A  CreateDirectoryW
+0x0009F10A  .imp     A  OutputDebugStringW
+0x0009F120  .imp     A  GetCurrentThread
+0x0009F134  .imp     A  GetProcessHeap
+0x0009F146  .imp     A  GetModuleFileNameW
+0x0009F15C  .imp     A  RaiseException
+0x0009F16E  .imp     A  GetCurrentThreadId
+0x0009F184  .imp     A  WaitForMultipleObjects
+0x0009F19E  .imp     A  SwitchToThread
+0x0009F1B0  .imp     A  FormatMessageW
+0x0009F1C2  .imp     A  GetTickCount
+0x0009F1D2  .imp     A  GetConsoleWindow
+0x0009F1E6  .imp     A  TerminateProcess
+0x0009F1FA  .imp     A  GetTickCount64
+0x0009F20C  .imp     A  MultiByteToWideChar
+0x0009F222  .imp     A  CreateIoCompletionPort
+0x0009F23C  .imp     A  GetSystemInfo
+0x0009F24C  .imp     A  InitializeCriticalSectionAndSpinCount
+0x0009F274  .imp     A  TerminateThread
+0x0009F286  .imp     A  SetConsoleTextAttribute
+0x0009F2A0  .imp     A  WriteConsoleW
+0x0009F2B0  .imp     A  GetStdHandle
+0x0009F2C0  .imp     A  GetConsoleScreenBufferInfo
+0x0009F2DE  .imp     A  SetConsoleCtrlHandler
+0x0009F2F6  .imp     A  ConnectNamedPipe
+0x0009F30A  .imp     A  CreateNamedPipeW
+0x0009F31E  .imp     A  ReadFile
+0x0009F32A  .imp     A  GetOverlappedResult
+0x0009F340  .imp     A  DisconnectNamedPipe
+0x0009F356  .imp     A  LocalFree
+0x0009F362  .imp     A  FreeConsole
+0x0009F370  .imp     A  GetCommandLineW
+0x0009F382  .imp     A  lstrlenW
+0x0009F38E  .imp     A  HeapReAlloc
+0x0009F39C  .imp     A  HeapFree
+0x0009F3A8  .imp     A  HeapDestroy
+0x0009F3B6  .imp     A  HeapCreate
+0x0009F3C4  .imp     A  HeapSetInformation
+0x0009F3DA  .imp     A  VirtualProtect
+0x0009F3EC  .imp     A  GetQueuedCompletionStatus
+0x0009F408  .imp     A  LeaveCriticalSection
+0x0009F420  .imp     A  EncodePointer
+0x0009F430  .imp     A  DecodePointer
+0x0009F440  .imp     A  GetCurrentProcessId
+0x0009F456  .imp     A  CloseHandle
+0x0009F464  .imp     A  GetLocalTime
+0x0009F474  .imp     A  GetCurrentDirectoryW
+0x0009F48C  .imp     A  GetLastError
+0x0009F49C  .imp     A  CreateFileW
+0x0009F4AA  .imp     A  WideCharToMultiByte
+0x0009F4C0  .imp     A  WriteFile
+0x0009F4CC  .imp     A  SetFilePointer
+0x0009F4DE  .imp     A  Sleep
+0x0009F4E6  .imp     A  GetSystemTimeAsFileTime
+0x0009F500  .imp     A  PostQueuedCompletionStatus
+0x0009F51E  .imp     A  DeleteCriticalSection
+0x0009F536  .imp     A  EnterCriticalSection
+0x0009F54E  .imp     A  QueryPerformanceCounter
+0x0009F568  .imp     A  RtlCaptureContext
+0x0009F57C  .imp     A  RtlLookupFunctionEntry
+0x0009F596  .imp     A  RtlVirtualUnwind
+0x0009F5AA  .imp     A  UnhandledExceptionFilter
+0x0009F5C6  .imp     A  IsDebuggerPresent
+0x0009F5DA  .imp     A  InitializeCriticalSection
+0x0009F868  .imp     A  USER32.dll
+0x0009F876  .imp     A  GetWindowTextW
+0x0009F888  .imp     A  SetWindowTextW
+0x0009F8B0  .imp     A  ADVAPI32.dll
+0x0009F8C0  .imp     A  QueryServiceStatus
+0x0009F8D6  .imp     A  CreateServiceW
+0x0009F8E8  .imp     A  ControlService
+0x0009F8FA  .imp     A  ReportEventW
+0x0009F90A  .imp     A  RegisterServiceCtrlHandlerW
+0x0009F928  .imp     A  SetServiceStatus
+0x0009F93C  .imp     A  RegisterEventSourceW
+0x0009F954  .imp     A  DeregisterEventSource
+0x0009F96C  .imp     A  OpenServiceW
+0x0009F97C  .imp     A  OpenSCManagerW
+0x0009F98E  .imp     A  DeleteService
+0x0009F99E  .imp     A  CloseServiceHandle
+0x0009F9B4  .imp     A  StartServiceCtrlDispatcherW
+0x0009FA40  .imp     A  SHELL32.dll
+0x0009FA4E  .imp     A  CommandLineToArgvW
+0x0009FA64  .imp     A  SHCreateDirectoryExW
+0x0009FA98  .imp     A  MSVCP100.dll
+0x0009FAA8  .imp     A  ??1_Container_base12@std@@QEAA@XZ
+0x0009FACC  .imp     A  ?_Xlength_error@std@@YAXPEBD@Z
+0x0009FAEE  .imp     A  ?_Xout_of_range@std@@YAXPEBD@Z
+0x0009FB30  .imp     A  MSVCR100.dll
+0x0009FB40  .imp     A  vswprintf_s
+0x0009FB4E  .imp     A  _snwprintf_s
+0x0009FB5E  .imp     A  _vsnwprintf_s
+0x0009FB6E  .imp     A  wcscpy_s
+0x0009FB7A  .imp     A  wcsncpy
+0x0009FB84  .imp     A  wprintf
+0x0009FB8E  .imp     A  _wmakepath_s
+0x0009FB9E  .imp     A  _wcsicmp
+0x0009FBAA  .imp     A  _vscwprintf
+0x0009FBB8  .imp     A  _wtoi
+0x0009FBC8  .imp     A  malloc
+0x0009FBD2  .imp     A  _wsplitpath_s
+0x0009FBE2  .imp     A  sprintf_s
+0x0009FBEE  .imp     A  wcsncat
+0x0009FBF8  .imp     A  _vswprintf_c_l
+0x0009FC0A  .imp     A  wcsftime
+0x0009FC16  .imp     A  strftime
+0x0009FC22  .imp     A  _time64
+0x0009FC2C  .imp     A  _mktime64
+0x0009FC38  .imp     A  _wcsnicmp
+0x0009FC44  .imp     A  srand
+0x0009FC54  .imp     A  strcpy_s
+0x0009FC60  .imp     A  _localtime64_s
+0x0009FC72  .imp     A  _beginthreadex
+0x0009FC84  .imp     A  vwprintf
+0x0009FC90  .imp     A  wcsncpy_s
+0x0009FC9C  .imp     A  wcscat_s
+0x0009FCA8  .imp     A  memmove
+0x0009FCBA  .imp     A  __C_specific_handler
+0x0009FCD2  .imp     A  _unlock
+0x0009FCDC  .imp     A  __dllonexit
+0x0009FCEA  .imp     A  _lock
+0x0009FCF2  .imp     A  _onexit
+0x0009FCFC  .imp     A  ?terminate@@YAXXZ
+0x0009FD10  .imp     A  _amsg_exit
+0x0009FD1E  .imp     A  __wgetmainargs
+0x0009FD30  .imp     A  _XcptFilter
+0x0009FD3E  .imp     A  _exit
+0x0009FD46  .imp     A  _cexit
+0x0009FD50  .imp     A  __winitenv
+0x0009FD5E  .imp     A  _initterm
+0x0009FD6A  .imp     A  _initterm_e
+0x0009FD78  .imp     A  _configthreadlocale
+0x0009FD8E  .imp     A  __setusermatherr
+0x0009FDA2  .imp     A  _commode
+0x0009FDAE  .imp     A  _fmode
+0x0009FDB8  .imp     A  __set_app_type
+0x0009FDCA  .imp     A  __crt_debugger_hook
+0x0009FDE0  .imp     A  ?_type_info_dtor_internal_method@type_info@@QEAAXXZ
+0x0009FE16  .imp     A  swprintf_s
+0x0009FE24  .imp     A  _purecall
+0x0009FE30  .imp     A  memmove
+0x0009FE3A  .imp     A  memset
+0x0009FE44  .imp     A  __CxxFrameHandler3
+0x0009FE5A  .imp     A  _CxxThrowException
+0x000A0048  .imp     A  SHLWAPI.dll
+0x000A0056  .imp     A  PathRemoveFileSpecW
+0x000A006C  .imp     A  PathIsFileSpecW
+0x000A007E  .imp     A  PathFindFileNameW
+0x000A0092  .imp     A  PathAddBackslashW
+0x000A00D0  .imp     A  VERSION.dll
+0x000A00DE  .imp     A  GetFileVersionInfoSizeW
+0x000A00F8  .imp     A  GetFileVersionInfoW
+0x000A010E  .imp     A  VerQueryValueW
+0x000A0140  .imp     A  WS2_32.dll
+0x000A014E  .imp     A  WSASocketW
+0x000A015C  .imp     A  WSAStartup
+0x000A016A  .imp     A  inet_ntoa
+0x000A0176  .imp     A  WSAIoctl
+0x000A0182  .imp     A  gethostbyname
+0x000A0192  .imp     A  WSACleanup
+0x000A01A0  .imp     A  htons
+0x000A01A8  .imp     A  getaddrinfo
+0x000A01B6  .imp     A  gethostname
+0x000A01CC  .imp     A  setsockopt
+0x000A01DA  .imp     A  getsockname
+0x000A01E8  .imp     A  WSARecv
+0x000A01F2  .imp     A  listen
+0x000A01FC  .imp     A  htons
+0x000A0204  .imp     A  inet_addr
+0x000A0210  .imp     A  htonl
+0x000A0218  .imp     A  WSACloseEvent
+0x000A0228  .imp     A  connect
+0x000A0232  .imp     A  WSASend
+0x000A023C  .imp     A  WSAGetLastError
+0x000A024E  .imp     A  WSAEnumNetworkEvents
+0x000A0266  .imp     A  WSAEventSelect
+0x000A0278  .imp     A  socket
+0x000A0282  .imp     A  WSACreateEvent
+0x000A0294  .imp     A  closesocket
+0x000A02A2  .imp     A  freeaddrinfo
+0x000A0390  .imp     A  IPHLPAPI.DLL
+0x000A03A0  .imp     A  GetAdaptersAddresses
+0x000A03C8  .imp     A  KERNEL32.dll
+0x000A03D8  .imp     A  LocalAlloc
+0x000A03E6  .imp     A  LocalFree
+0x000A03F2  .imp     A  GetModuleFileNameW
+0x000A0408  .imp     A  GetProcessAffinityMask
+0x000A0422  .imp     A  SetProcessAffinityMask
+0x000A043C  .imp     A  SetThreadAffinityMask
+0x000A0454  .imp     A  Sleep
+0x000A045C  .imp     A  ExitProcess
+0x000A046A  .imp     A  FreeLibrary
+0x000A0478  .imp     A  LoadLibraryA
+0x000A0488  .imp     A  GetModuleHandleA
+0x000A049C  .imp     A  GetProcAddress
+0x000A0518  .imp     A  USER32.dll
+0x000A0526  .imp     A  GetProcessWindowStation
+0x000A0540  .imp     A  GetUserObjectInformationW

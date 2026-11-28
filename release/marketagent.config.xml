@@ -1,0 +1,69 @@
+<?xml version='1.0' encoding='utf-8'?>
+<config module='marketA'>
+	<!-- ==== path ==== -->
+	<!-- [REQ] full root path -->
+	<option name='root-path' value='D:\Service\MarketDealerAgent\'/>
+	<!-- [REQ] full log path -->
+	<option name='log-path' value='D:\log\MarketDealerAgent\'/>
+	<!-- [REQ] full config path -->
+	<option name='config-path' value='D:\Service\MarketDealerAgent\config\'/>
+	<!-- [REQ] fully qualified transaction log directory -->
+	<option name='transaction-log-path' value='D:\log\MarketDealerAgent\transaction\'/>
+	<!-- ==== system configuration ==== -->
+	<!-- [OPT] 0 is system recommend -->
+	<option name='worker-thread' value='0'/>
+	<!-- [OPT] 0 is default -->
+	<option name='max-world-session-count' value='1000'/>
+	<!-- [OPT] 0 is default -->
+	<option name='max-proxy-session-count' value='0'/>
+	<!-- [OPT] transaction timeout(msec). 0 means no timeout on transactoin -->
+	<option name='transaction-timeout' value='30000'/>
+	<!-- [OPT] transaction hash count. 1 : default -->
+	<option name='transaction-hash-count' value='64'/>
+	<!-- [OPT] 0: no dump, 1: minimal dump(default), 2: full dump -->
+	<option name='dump-type' value='2'/>
+	<!-- [REQ] 1: only dealer, 2: only reader -->
+	<option name='service-mode' value='1'/>
+	<!-- ==== marketagent network configuration ==== -->
+	<!-- [REQ] internal port -->
+	<option name='internal-port' value='20601'/>
+	<!-- [REQ] manage port -->
+	<option name='manage-port' value='30600'/>
+	<!-- [REQ] service port -->
+	<option name='world-port' value='20600'/>
+	<!-- [REQ] proxy session enable -->
+	<option name='proxy-enable' value='no'/>
+	<!-- [REQ] proxy search service port -->
+	<option name='proxy-port' value='20700'/>
+	<!-- ==== postoffice network configuration ==== -->
+	<!-- [REQ] postoffice world id -->
+	<option name='postoffice-wid' value='10010'/>
+	<!-- [REQ] postoffice address -->
+	<option name='postoffice-address' value='127.0.0.1'/>
+	<!-- [OPT] postoffice port -->
+	<option name='postoffice-port' value='20500'/>
+	<!-- ==== cachegate network configuration ==== -->
+	<!-- [REQ] cachegate world id -->
+	<option name='cachegate-wid' value='10060'/>
+	<!-- [REQ] cachegate address -->
+	<option name='cachegate-address' value='127.0.0.1'/>
+	<!-- [OPT] cachegate port -->
+	<option name='cachegate-port' value='20800'/>
+	<!-- ==== marketdealer network configuration ==== -->
+	<!-- [REQ] marketdealer world id -->
+	<option name='marketdealer-wid' value='10030'/>
+	<!-- [REQ] marketdealer address -->
+	<option name='marketdealer-address' value='127.0.0.1'/>
+	<!-- [OPT] marketdealer port -->
+	<option name='marketdealer-port' value='20300'/>
+	<!-- ==== marketreader network configuration ==== -->
+	<!-- [REQ] marketreader world id -->
+	<option name='marketreader-wid' value='10040'/>
+	<!-- [REQ] marketreader address -->
+	<option name='marketreader-address' value='127.0.0.1'/>
+	<!-- [OPT] marketreader port -->
+	<option name='marketreader-port' value='20400'/>
+	<!-- ==== agent configuration ==== -->
+	<!-- [REQ] marketagent predefined agent id -->
+	<option name='agent-id' value='11030'/>
+</config>

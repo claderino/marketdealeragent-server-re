@@ -1,0 +1,13 @@
+Blade&Soul Market Agent
+MarketAgent service 0.0.210.380 / PlatformBinary server 0.0.210.359
+packet economycommon 10.0
+packet postoffice 15.0
+packet marketdealer 14.0
+packet marketreader 11.0
+packet marketagent 8.0
+packet marketservice 20.0
+packet cachegate 4.0
+packet cacheeconomy 15.0
+packet marketsearchservice 8.0
+packet proxyservice 1.0
+lib xmlreader 13.0

@@ -1,0 +1,36 @@
+# Build intermediates
+MarketAgent/build/
+bsConsole_sv64/build/
+*.obj
+*.ilk
+*.map
+*.pdb
+*.exp
+*.lib
+
+# Local analysis artifacts (regenerate from D:\service; see analysis tools)
+analysis/mem/
+analysis/decomp/
+analysis/ghidra_proj/
+analysis/functions.json
+analysis/functions.tsv
+analysis/xrefs.txt
+analysis/*.exe
+analysis/*.dll
+analysis/*.log
+__pycache__/
+*.pyc
+
+# Test runtime directories (private copies of the original binaries and logs)
+tests/orig_run/
+tests/our_run/
+*.log
+*.dmp
+*.tmp
+
+# Keep the release deliverables even though generated binaries are ignored above
+!release/
+!release/*
+# Keep the final differential evidence
+!tests/e2e/peers_orig.log
+!tests/e2e/peers_our.log
